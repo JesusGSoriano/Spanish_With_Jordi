@@ -274,6 +274,151 @@
   }
   .card-promo strong { color: var(--olive-dark); }
 
+  /* RESEÑAS DE ALUMNOS */
+  .testimonios {
+    padding-top: 10px;
+    padding-bottom: 30px;
+  }
+  .testi-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 26px;
+  }
+  @media (min-width: 760px) {
+    .testi-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  .testi {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px 20px 18px;
+    border: 1px solid rgba(90, 63, 40, 0.12);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+  }
+  .testi-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--olive-dark);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .testi-badge.espera {
+    background: var(--cream);
+    color: var(--olive-dark);
+    border: 1px solid rgba(64, 73, 42, 0.25);
+  }
+  .testi .quote-mark {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 44px;
+    line-height: 1;
+    height: 24px;
+    color: var(--terracotta);
+  }
+  .testi blockquote {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink);
+    flex-grow: 1;
+  }
+  .testi .who {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--olive-dark);
+  }
+  .testi .meta {
+    font-size: 12.5px;
+    color: #6b6252;
+  }
+
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .testi-avatar {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .av-melocoton { background: #FBE0C4; color: #B5691F; }
+  .av-salvia    { background: #E1EACB; color: #4E5E2C; }
+  .av-mostaza   { background: #F7E7A9; color: #8A6A12; }
+  .av-rosa      { background: #F8D7CC; color: #A2472F; }
+  .av-cielo     { background: #D7E6F0; color: #2F5D7C; }
+
+  /* Carrusel de reseñas: una cada vez, se desliza con el dedo o con las flechas */
+  .testi-carousel {
+    position: relative;
+    max-width: 620px;
+    margin: 26px auto 0;
+  }
+  .testi-track {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .testi-track::-webkit-scrollbar { display: none; }
+  .testi-track .testi {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+  }
+  .testi-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(64, 73, 42, 0.2);
+    background: #fff;
+    color: var(--olive-dark);
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(90, 63, 40, 0.12);
+  }
+  .testi-arrow:hover { background: var(--cream); }
+  .testi-arrow.prev { left: -58px; }
+  .testi-arrow.next { right: -58px; }
+  @media (max-width: 760px) {
+    .testi-arrow { display: none; }
+  }
+  .testi-dots {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 16px;
+  }
+  .testi-dots button {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border-radius: 50%;
+    border: none;
+    background: rgba(64, 73, 42, 0.25);
+    cursor: pointer;
+  }
+  .testi-dots button.active { background: var(--terracotta); }
+
   /* PRUEBA DE NIVEL */
   .level-test {
     display: inline-flex;
@@ -791,6 +936,51 @@
     </div>
   </div>
 
+  <div class="wrap testimonios">
+    <div class="section-title">
+      <h2 data-i18n="testiTitle">Lo que dicen mis alumnos</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="testi-carousel">
+      <button type="button" class="testi-arrow prev" aria-label="Anterior">‹</button>
+      <div class="testi-track">
+        <div class="testi">
+          <blockquote>Excelentes clases online de lengua española!! Las lecciones son súper dinámicas, interactivas y te hacen sentir muy cómodo para hablar desde el primer día. He avanzado muchísimo desde casa y siempre me quedo con ganas de la siguiente clase 💞</blockquote>
+          <div class="testi-author">
+            <span class="testi-avatar av-salvia" aria-hidden="true">TM</span>
+            <div>
+              <div class="who">Tijana M.</div>
+              <div class="meta">Austria · DELE A2</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi">
+          <blockquote>Jordi, te agradezco mucho por este curso porque me ha ayudado muchísimo a ganar confianza al hablar 🥰 Supiste hacerme sentir muy cómoda y las clases no han sido nada pesadas. Recomiendo este curso a todo el que quiera mejorar su español!!</blockquote>
+          <div class="testi-author">
+            <span class="testi-avatar av-rosa" aria-hidden="true">AN</span>
+            <div>
+              <div class="who">Alessia N.</div>
+              <div class="meta">Italia · DELE A2</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi">
+          <blockquote>Las clases de Jordi me ayudaron mucho a ganar confianza, tanto en la parte escrita como para hablar, y a ir segura al examen. Además, fue muy atento conmigo y me daba muchos ánimos, hasta el día del examen!! Muchas gracias por todo. ❤️</blockquote>
+          <div class="testi-author">
+            <span class="testi-avatar av-cielo" aria-hidden="true">FC</span>
+            <div>
+              <div class="who">Fatima C.</div>
+              <div class="meta">Guinea · DELE B1</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="testi-arrow next" aria-label="Siguiente">›</button>
+    </div>
+    <div class="testi-dots"></div>
+  </div>
+
+
   <div class="wrap">
     <div class="section-title">
       <h2 data-i18n="comoTitle">¿Cómo funcionan las clases?</h2>
@@ -970,6 +1160,51 @@
       document.getElementById('dudasThanks').style.display = 'block';
     });
 
+    // Carrusel de reseñas: flechas, puntos, deslizar con el dedo y paso automático
+    document.querySelectorAll('.testi-carousel').forEach(function (carousel) {
+      var track = carousel.querySelector('.testi-track');
+      var slides = track.children;
+      var dotsBox = carousel.parentNode.querySelector('.testi-dots');
+      var dots = [];
+      var autoplay = null;
+
+      function current() {
+        var best = 0;
+        for (var i = 0; i < slides.length; i++) {
+          if (Math.abs(slides[i].offsetLeft - track.scrollLeft) < Math.abs(slides[best].offsetLeft - track.scrollLeft)) best = i;
+        }
+        return best;
+      }
+      function go(i) {
+        i = (i + slides.length) % slides.length;
+        track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' });
+      }
+      function paintDots() {
+        var c = current();
+        dots.forEach(function (d, i) { d.classList.toggle('active', i === c); });
+      }
+      function stopAutoplay() {
+        if (autoplay) { clearInterval(autoplay); autoplay = null; }
+      }
+
+      for (var i = 0; i < slides.length; i++) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', 'Reseña ' + (i + 1));
+        dot.addEventListener('click', (function (n) { return function () { stopAutoplay(); go(n); }; })(i));
+        dotsBox.appendChild(dot);
+        dots.push(dot);
+      }
+      carousel.querySelector('.testi-arrow.prev').addEventListener('click', function () { stopAutoplay(); go(current() - 1); });
+      carousel.querySelector('.testi-arrow.next').addEventListener('click', function () { stopAutoplay(); go(current() + 1); });
+      track.addEventListener('scroll', function () { requestAnimationFrame(paintDots); });
+      track.addEventListener('touchstart', stopAutoplay, { passive: true });
+      track.addEventListener('mouseenter', stopAutoplay);
+
+      paintDots();
+      autoplay = setInterval(function () { go(current() + 1); }, 7000);
+    });
+
     var translations = {
       es: {
         pageTitle: `Charlas de sobremesa: español conversacional con Jordi`,
@@ -1014,6 +1249,7 @@
         tema3Text: `Choques culturales y costumbres que te sorprenden: comparar y dar tu opinión.`,
         tema4Title: `🔮 Tu vida dentro de 10 años`,
         tema4Text: `Planes, sueños e hipótesis para hablar del futuro con soltura.`,
+        testiTitle: `Lo que dicen mis alumnos`,
         aboutTitle: `¿Quién soy?`,
         aboutP1: `Soy Jordi, <strong>examinador oficial del DELE</strong> y profesor de español con un <strong>Máster en Enseñanza de Español como Lengua Extranjera</strong>. Además del español, hablo <strong>francés, catalán, italiano, inglés y portugués</strong>, así que sé lo que es aprender un idioma y quedarse en blanco al hablar.`,
         aboutP2: `Cada día comparto trucos de español con <strong>más de 35.000 seguidores</strong> en TikTok e Instagram (@spanish_with_jordi). En estas charlas busco lo mismo que en una buena sobremesa: que estés a gusto, que hables mucho y que te lleves <strong>frases nuevas que puedas usar ya</strong>.`,
@@ -1085,6 +1321,7 @@
         tema3Text: `Culture shocks and customs that surprise you: comparing and giving your opinion.`,
         tema4Title: `🔮 Your life in 10 years`,
         tema4Text: `Plans, dreams and hypotheses to talk about the future with ease.`,
+        testiTitle: `What my students say`,
         aboutTitle: `Who am I?`,
         aboutP1: `I'm Jordi, an <strong>official DELE examiner</strong> and Spanish teacher with a <strong>Master's in Teaching Spanish as a Foreign Language</strong>. Besides Spanish, I speak <strong>French, Catalan, Italian, English and Portuguese</strong>, so I know what it's like to learn a language and go blank when you speak.`,
         aboutP2: `Every day I share Spanish tips with <strong>over 35,000 followers</strong> on TikTok and Instagram (@spanish_with_jordi). In these chats I look for the same thing as in a good sobremesa: that you feel at ease, speak a lot and leave with <strong>new phrases you can use right away</strong>.`,
@@ -1156,6 +1393,7 @@
         tema3Text: `Chocs culturels et coutumes qui vous surprennent : comparer et donner votre avis.`,
         tema4Title: `🔮 Votre vie dans 10 ans`,
         tema4Text: `Projets, rêves et hypothèses pour parler de l'avenir avec aisance.`,
+        testiTitle: `Ce que disent mes élèves`,
         aboutTitle: `Qui suis-je ?`,
         aboutP1: `Je suis Jordi, <strong>examinateur officiel du DELE</strong> et professeur d'espagnol, titulaire d'un <strong>Master en Enseignement de l'espagnol comme langue étrangère</strong>. En plus de l'espagnol, je parle <strong>français, catalan, italien, anglais et portugais</strong> : je sais ce que c'est d'apprendre une langue et d'avoir un trou en parlant.`,
         aboutP2: `Chaque jour, je partage des astuces d'espagnol avec <strong>plus de 35 000 abonnés</strong> sur TikTok et Instagram (@spanish_with_jordi). Dans ces discussions, je cherche la même chose que dans une bonne sobremesa : que vous soyez à l'aise, que vous parliez beaucoup et que vous repartiez avec <strong>de nouvelles phrases à utiliser tout de suite</strong>.`,
@@ -1227,6 +1465,7 @@
         tema3Text: `Shock culturali e abitudini che ti sorprendono: confrontare e dare la tua opinione.`,
         tema4Title: `🔮 La tua vita tra 10 anni`,
         tema4Text: `Progetti, sogni e ipotesi per parlare del futuro con scioltezza.`,
+        testiTitle: `Cosa dicono i miei studenti`,
         aboutTitle: `Chi sono?`,
         aboutP1: `Sono Jordi, <strong>esaminatore ufficiale del DELE</strong> e insegnante di spagnolo con un <strong>Master in Insegnamento dello Spagnolo come Lingua Straniera</strong>. Oltre allo spagnolo, parlo <strong>francese, catalano, italiano, inglese e portoghese</strong>, quindi so cosa vuol dire imparare una lingua e restare senza parole quando parli.`,
         aboutP2: `Ogni giorno condivido trucchi di spagnolo con <strong>oltre 35.000 follower</strong> su TikTok e Instagram (@spanish_with_jordi). In queste chiacchierate cerco la stessa cosa di una buona sobremesa: che tu stia a tuo agio, che parli tanto e che te ne vada con <strong>frasi nuove da usare subito</strong>.`,
