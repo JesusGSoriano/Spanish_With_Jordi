@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reserva tu plaza en Español con Jordi</title>
+<title>Inscripción a los cursos DELE | Spanish with Jordi</title>
+<meta name="description" content="Reserva tu plaza en los cursos DELE online de Spanish with Jordi.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://spanishwithjordi.es/dele-inscripcion.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spanish with Jordi">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Inscripción a los cursos DELE | Spanish with Jordi">
+<meta property="og:description" content="Reserva tu plaza en los cursos DELE online de Spanish with Jordi.">
+<meta property="og:url" content="https://spanishwithjordi.es/dele-inscripcion.html">
+<meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
@@ -507,7 +518,7 @@
 
     var translations = {
       es: {
-        pageTitle: `Reserva tu plaza en Español con Jordi`,
+        pageTitle: `Inscripción a los cursos DELE | Spanish with Jordi`,
         backLink: `← Volver a los cursos`,
         h1: `Reserva tu plaza`,
         targetBadge: `🎯 Objetivo: Examen de Mayo`,
@@ -559,7 +570,7 @@
         dudasThanksText: `Te contesto lo antes posible.`,
       },
       en: {
-        pageTitle: `Reserve your spot with Spanish with Jordi`,
+        pageTitle: `Enroll in DELE courses | Spanish with Jordi`,
         backLink: `← Back to courses`,
         h1: `Reserve your spot`,
         targetBadge: `🎯 Target: May Exam`,
@@ -611,7 +622,7 @@
         dudasThanksText: `I'll get back to you as soon as possible.`,
       },
       fr: {
-        pageTitle: `Réservez votre place avec Spanish with Jordi`,
+        pageTitle: `Inscription aux cours DELE | Spanish with Jordi`,
         backLink: `← Retour aux cours`,
         h1: `Réservez votre place`,
         targetBadge: `🎯 Objectif : Examen de Mai`,
@@ -663,7 +674,7 @@
         dudasThanksText: `Je vous réponds dès que possible.`,
       },
       it: {
-        pageTitle: `Prenota il tuo posto con Spanish with Jordi`,
+        pageTitle: `Iscrizione ai corsi DELE | Spanish with Jordi`,
         backLink: `← Torna ai corsi`,
         h1: `Prenota il tuo posto`,
         targetBadge: `🎯 Obiettivo: Esame di Maggio`,
@@ -759,6 +770,7 @@
     });
 
     function detectDefaultLang() {
+      if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return 'es';
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();

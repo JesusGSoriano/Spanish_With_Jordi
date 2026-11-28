@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clases particulares de español con Jordi</title>
+<title>Clases particulares de español online | Spanish with Jordi</title>
+<meta name="description" content="Clases particulares de español online por videollamada, para preparar el DELE o mejorar tu español a tu ritmo, con un examinador acreditado. Desde 20€ la hora.">
+<link rel="canonical" href="https://spanishwithjordi.es/clases-particulares.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spanish with Jordi">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Clases particulares de español online | Spanish with Jordi">
+<meta property="og:description" content="Clases particulares de español online por videollamada, para preparar el DELE o mejorar tu español a tu ritmo, con un examinador acreditado. Desde 20€ la hora.">
+<meta property="og:url" content="https://spanishwithjordi.es/clases-particulares.html">
+<meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
@@ -503,7 +513,7 @@
 
     var translations = {
       es: {
-        pageTitle: `Clases particulares de español con Jordi`,
+        pageTitle: `Clases particulares de español online | Spanish with Jordi`,
         backLink: `← Volver al inicio`,
         avatarAlt: `Jordi, profesor de español`,
         h1: `Clases particulares, a tu ritmo`,
@@ -532,7 +542,7 @@
         footer: `© 2026 Spanish with Jordi · Clases particulares online`
       },
       en: {
-        pageTitle: `Private Spanish lessons with Jordi`,
+        pageTitle: `Online private Spanish lessons | Spanish with Jordi`,
         backLink: `← Back home`,
         avatarAlt: `Jordi, Spanish teacher`,
         h1: `Private lessons, at your own pace`,
@@ -561,7 +571,7 @@
         footer: `© 2026 Spanish with Jordi · Online private lessons`
       },
       fr: {
-        pageTitle: `Cours particuliers d'espagnol avec Jordi`,
+        pageTitle: `Cours particuliers d'espagnol en ligne | Spanish with Jordi`,
         backLink: `← Retour à l'accueil`,
         avatarAlt: `Jordi, professeur d'espagnol`,
         h1: `Cours particuliers, à votre rythme`,
@@ -590,7 +600,7 @@
         footer: `© 2026 Spanish with Jordi · Cours particuliers en ligne`
       },
       it: {
-        pageTitle: `Lezioni private di spagnolo con Jordi`,
+        pageTitle: `Lezioni private di spagnolo online | Spanish with Jordi`,
         backLink: `← Torna alla home`,
         avatarAlt: `Jordi, insegnante di spagnolo`,
         h1: `Lezioni private, al tuo ritmo`,
@@ -648,6 +658,7 @@
     });
 
     function detectDefaultLang() {
+      if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return 'es';
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();

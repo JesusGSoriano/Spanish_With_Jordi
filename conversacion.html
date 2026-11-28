@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Charlas de sobremesa: español conversacional con Jordi</title>
+<title>Clases de conversación en español online | Spanish with Jordi</title>
+<meta name="description" content="Grupos de conversación en español online (A2/B1 y B2/C1) para ganar fluidez y perder el miedo a hablar. Grupos de 3 a 5 personas, desde 49€ al mes.">
+<link rel="canonical" href="https://spanishwithjordi.es/conversacion.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spanish with Jordi">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Clases de conversación en español online | Spanish with Jordi">
+<meta property="og:description" content="Grupos de conversación en español online (A2/B1 y B2/C1) para ganar fluidez y perder el miedo a hablar. Grupos de 3 a 5 personas, desde 49€ al mes.">
+<meta property="og:url" content="https://spanishwithjordi.es/conversacion.html">
+<meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
@@ -1207,7 +1217,7 @@
 
     var translations = {
       es: {
-        pageTitle: `Charlas de sobremesa: español conversacional con Jordi`,
+        pageTitle: `Clases de conversación en español online | Spanish with Jordi`,
         backLink: `← Volver al inicio`,
         heroEyebrow: `Español conversacional`,
         targetBadge: `🗓️ Grupos en marcha: únete cuando quieras`,
@@ -1279,7 +1289,7 @@
         footer: `© 2026 Spanish with Jordi · Español conversacional online`
       },
       en: {
-        pageTitle: `Charlas de sobremesa: conversational Spanish with Jordi`,
+        pageTitle: `Online Spanish conversation classes | Spanish with Jordi`,
         backLink: `← Back to home`,
         heroEyebrow: `Conversational Spanish`,
         targetBadge: `🗓️ Groups up and running: join whenever you want`,
@@ -1351,7 +1361,7 @@
         footer: `© 2026 Spanish with Jordi · Online conversational Spanish`
       },
       fr: {
-        pageTitle: `Charlas de sobremesa : espagnol conversationnel avec Jordi`,
+        pageTitle: `Cours de conversation en espagnol en ligne | Spanish with Jordi`,
         backLink: `← Retour à l'accueil`,
         heroEyebrow: `Espagnol conversationnel`,
         targetBadge: `🗓️ Groupes en cours : rejoignez-nous quand vous voulez`,
@@ -1423,7 +1433,7 @@
         footer: `© 2026 Spanish with Jordi · Espagnol conversationnel en ligne`
       },
       it: {
-        pageTitle: `Charlas de sobremesa: spagnolo conversazionale con Jordi`,
+        pageTitle: `Lezioni di conversazione in spagnolo online | Spanish with Jordi`,
         backLink: `← Torna alla home`,
         heroEyebrow: `Spagnolo conversazionale`,
         targetBadge: `🗓️ Gruppi già avviati: unisciti quando vuoi`,
@@ -1528,6 +1538,7 @@
     });
 
     function detectDefaultLang() {
+      if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return 'es';
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();

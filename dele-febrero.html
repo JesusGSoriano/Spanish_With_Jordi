@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Español con Jordi: DELE A2 en marzo</title>
+<title>Curso DELE A2 para la nacionalidad online | Spanish with Jordi</title>
+<meta name="description" content="Curso online del DELE A2 para la nacionalidad española: prepara el examen del 5 de marzo de 2027 en un grupo reducido con un examinador acreditado. 99€/mes.">
+<link rel="canonical" href="https://spanishwithjordi.es/dele-febrero.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spanish with Jordi">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Curso DELE A2 para la nacionalidad online | Spanish with Jordi">
+<meta property="og:description" content="Curso online del DELE A2 para la nacionalidad española: prepara el examen del 5 de marzo de 2027 en un grupo reducido con un examinador acreditado. 99€/mes.">
+<meta property="og:url" content="https://spanishwithjordi.es/dele-febrero.html">
+<meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
@@ -810,6 +820,44 @@
     text-decoration: underline;
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Curso DELE A2 Exprés",
+  "description": "Preparación online del DELE A2 para la nacionalidad española, para el examen del 5 de marzo de 2027.",
+  "inLanguage": "es",
+  "provider": {
+    "@type": "Organization",
+    "name": "Spanish with Jordi",
+    "sameAs": "https://spanishwithjordi.es/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "99",
+    "priceCurrency": "EUR"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-04",
+    "courseSchedule": {
+      "@type": "Schedule",
+      "repeatFrequency": "P1W",
+      "byDay": ["https://schema.org/Tuesday", "https://schema.org/Thursday"],
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "scheduleTimezone": "Europe/Madrid"
+    },
+    "instructor": {
+      "@type": "Person",
+      "name": "Jordi Casamayor Martínez"
+    }
+  }
+}
+</script>
 </head>
 <body>
 
@@ -1070,7 +1118,7 @@
 
     var translations = {
       es: {
-        pageTitle: `Español con Jordi: DELE A2 en marzo`,
+        pageTitle: `Curso DELE A2 para la nacionalidad online | Spanish with Jordi`,
         backLink: `← Volver al inicio`,
         heroEyebrow: `Preparación oficial DELE`,
         targetBadge: `🎯 Objetivo: Examen de Marzo`,
@@ -1120,7 +1168,7 @@
         footer: `© 2026 Spanish with Jordi · Preparación DELE online`
       },
       en: {
-        pageTitle: `Spanish with Jordi: DELE A2 in March`,
+        pageTitle: `Online DELE A2 course for Spanish citizenship | Spanish with Jordi`,
         backLink: `← Back home`,
         heroEyebrow: `Official DELE Exam Prep`,
         targetBadge: `🎯 Target: March Exam`,
@@ -1170,7 +1218,7 @@
         footer: `© 2026 Spanish with Jordi · Online DELE exam prep`
       },
       fr: {
-        pageTitle: `Espagnol avec Jordi : DELE A2 en mars`,
+        pageTitle: `Cours DELE A2 pour la nationalité en ligne | Spanish with Jordi`,
         backLink: `← Retour à l'accueil`,
         heroEyebrow: `Préparation officielle au DELE`,
         targetBadge: `🎯 Objectif : Examen de Mars`,
@@ -1220,7 +1268,7 @@
         footer: `© 2026 Spanish with Jordi · Préparation DELE en ligne`
       },
       it: {
-        pageTitle: `Spagnolo con Jordi: DELE A2 a marzo`,
+        pageTitle: `Corso DELE A2 per la cittadinanza online | Spanish with Jordi`,
         backLink: `← Torna alla home`,
         heroEyebrow: `Preparazione ufficiale DELE`,
         targetBadge: `🎯 Obiettivo: Esame di Marzo`,
@@ -1303,6 +1351,7 @@
     });
 
     function detectDefaultLang() {
+      if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return 'es';
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();

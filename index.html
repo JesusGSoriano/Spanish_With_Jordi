@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Spanish with Jordi</title>
+<title>Curso DELE online y clases de español | Spanish with Jordi</title>
+<meta name="description" content="Prepara el DELE con un examinador acreditado: cursos online de A2 a C1, el A2 para la nacionalidad, clases particulares y grupos de conversación en español.">
+<link rel="canonical" href="https://spanishwithjordi.es/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spanish with Jordi">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Curso DELE online y clases de español | Spanish with Jordi">
+<meta property="og:description" content="Prepara el DELE con un examinador acreditado: cursos online de A2 a C1, el A2 para la nacionalidad, clases particulares y grupos de conversación en español.">
+<meta property="og:url" content="https://spanishwithjordi.es/">
+<meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root {
@@ -414,6 +424,27 @@
     text-decoration: underline;
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Spanish with Jordi",
+  "url": "https://spanishwithjordi.es/",
+  "image": "https://spanishwithjordi.es/jordi_preview.jpg",
+  "description": "Cursos online de preparación del DELE (A2 a C1), clases particulares y grupos de conversación en español con un examinador acreditado.",
+  "telephone": "+34656679262",
+  "availableLanguage": ["es", "en", "fr", "it"],
+  "sameAs": [
+    "https://www.tiktok.com/@spanish_with_jordi",
+    "https://www.instagram.com/spanish_with_jordi"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Jordi Casamayor Martínez",
+    "jobTitle": "Profesor de español y examinador acreditado DELE"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -611,7 +642,7 @@
 
     var translations = {
       es: {
-        pageTitle: `Spanish with Jordi`,
+        pageTitle: `Curso DELE online y clases de español | Spanish with Jordi`,
         avatarAlt: `Jordi, profesor de español`,
         h1: `¿Qué quieres conseguir con tu español?`,
         followers: `⭐ Más de <strong>35.000 seguidores</strong> en TikTok e Instagram`,
@@ -641,7 +672,7 @@
         footer: `© 2026 Spanish with Jordi`
       },
       en: {
-        pageTitle: `Spanish with Jordi`,
+        pageTitle: `Online DELE courses and Spanish lessons | Spanish with Jordi`,
         avatarAlt: `Jordi, Spanish teacher`,
         h1: `What do you want to achieve with your Spanish?`,
         followers: `⭐ Over <strong>35,000 followers</strong> on TikTok and Instagram`,
@@ -671,7 +702,7 @@
         footer: `© 2026 Spanish with Jordi`
       },
       fr: {
-        pageTitle: `Spanish with Jordi`,
+        pageTitle: `Cours DELE en ligne et cours d'espagnol | Spanish with Jordi`,
         avatarAlt: `Jordi, professeur d'espagnol`,
         h1: `Que voulez-vous accomplir avec votre espagnol ?`,
         followers: `⭐ Plus de <strong>35 000 abonnés</strong> sur TikTok et Instagram`,
@@ -701,7 +732,7 @@
         footer: `© 2026 Spanish with Jordi`
       },
       it: {
-        pageTitle: `Spanish with Jordi`,
+        pageTitle: `Corsi DELE online e lezioni di spagnolo | Spanish with Jordi`,
         avatarAlt: `Jordi, insegnante di spagnolo`,
         h1: `Cosa vuoi ottenere con il tuo spagnolo?`,
         followers: `⭐ Oltre <strong>35.000 follower</strong> su TikTok e Instagram`,
@@ -764,6 +795,7 @@
     });
 
     function detectDefaultLang() {
+      if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return 'es';
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
