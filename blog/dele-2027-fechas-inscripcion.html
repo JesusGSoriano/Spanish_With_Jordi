@@ -125,22 +125,93 @@
       <p>¿No sabes qué nivel tienes? Haz mi <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">prueba de nivel gratis</a> y te digo qué grupo encaja contigo.</p>
 
       <h2 id="examen">Cómo es el examen</h2>
-      <p>En todos los niveles se evalúa lo mismo: leer, escuchar, escribir y hablar. En C1 y C2 se añaden el uso de la lengua y la mediación. Estas son las pruebas de cada nivel y lo que dura cada una:</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Nivel</th><th>Pruebas</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><strong>A1</strong></td><td>1. Comprensión de lectura (45 min)<br>2. Comprensión auditiva (25 min)<br>3. Expresión e interacción escritas (25 min)<br>4. Expresión e interacción orales (10 min de preparación + 10 min de prueba)</td></tr>
-            <tr><td><strong>A2</strong></td><td>1. Comprensión de lectura (60 min)<br>2. Comprensión auditiva (40 min)<br>3. Expresión e interacción escritas (45 min)<br>4. Expresión e interacción orales (12 min de preparación + 12 min de prueba)</td></tr>
-            <tr><td><strong>B1</strong></td><td>1. Comprensión de lectura (70 min)<br>2. Comprensión auditiva (40 min)<br>3. Expresión e interacción escritas (60 min)<br>4. Expresión e interacción orales (15 min de preparación + 15 min de prueba)</td></tr>
-            <tr><td><strong>B2</strong></td><td>1. Comprensión de lectura (70 min)<br>2. Comprensión auditiva (40 min)<br>3. Expresión e interacción escritas (80 min)<br>4. Expresión e interacción orales (20 min de preparación + 20 min de prueba)</td></tr>
-            <tr><td><strong>C1</strong></td><td>1. Comprensión de lectura y uso de la lengua (90 min)<br>2. Comprensión auditiva y uso de la lengua (50 min)<br>3. Expresión, mediación e interacción escritas (80 min)<br>4. Expresión, mediación e interacción orales (20 min de preparación + 20 min de prueba)</td></tr>
-            <tr><td><strong>C2</strong></td><td>1. Uso de la lengua, comprensión de lectura y auditiva (105 min)<br>2. Expresión, mediación e interacción escritas (150 min)<br>3. Expresión, mediación e interacción orales (30 min de preparación + 20 min de prueba)</td></tr>
-          </tbody>
-        </table>
+      <p>En todos los niveles se evalúa lo mismo: leer, escuchar, escribir y hablar. En C1 y C2 se añaden el uso de la lengua y la mediación. Elige tu nivel para ver sus pruebas y lo que dura cada una:</p>
+      <div class="level-tabs">
+        <div class="level-buttons" role="tablist" aria-label="Nivel del DELE">
+          <button type="button" role="tab" id="tab-a1" aria-controls="panel-a1" aria-selected="false" tabindex="-1">A1</button>
+          <button type="button" role="tab" id="tab-a2" aria-controls="panel-a2" aria-selected="false" tabindex="-1">A2</button>
+          <button type="button" role="tab" id="tab-b1" aria-controls="panel-b1" aria-selected="false" tabindex="-1">B1</button>
+          <button type="button" role="tab" id="tab-b2" aria-controls="panel-b2" aria-selected="true">B2</button>
+          <button type="button" role="tab" id="tab-c1" aria-controls="panel-c1" aria-selected="false" tabindex="-1">C1</button>
+          <button type="button" role="tab" id="tab-c2" aria-controls="panel-c2" aria-selected="false" tabindex="-1">C2</button>
+        </div>
+        <div class="level-panel" role="tabpanel" id="panel-a1" aria-labelledby="tab-a1" hidden>
+          <h3>DELE A1 · 4 pruebas</h3>
+          <ol>
+            <li><span class="prueba">Comprensión de lectura</span><span class="min">45 min</span></li>
+            <li><span class="prueba">Comprensión auditiva</span><span class="min">25 min</span></li>
+            <li><span class="prueba">Expresión e interacción escritas</span><span class="min">25 min</span></li>
+            <li><span class="prueba">Expresión e interacción orales</span><span class="min">10 min <span>+ 10 de preparación</span></span></li>
+          </ol>
+        </div>
+        <div class="level-panel" role="tabpanel" id="panel-a2" aria-labelledby="tab-a2" hidden>
+          <h3>DELE A2 · 4 pruebas</h3>
+          <ol>
+            <li><span class="prueba">Comprensión de lectura</span><span class="min">60 min</span></li>
+            <li><span class="prueba">Comprensión auditiva</span><span class="min">40 min</span></li>
+            <li><span class="prueba">Expresión e interacción escritas</span><span class="min">45 min</span></li>
+            <li><span class="prueba">Expresión e interacción orales</span><span class="min">12 min <span>+ 12 de preparación</span></span></li>
+          </ol>
+        </div>
+        <div class="level-panel" role="tabpanel" id="panel-b1" aria-labelledby="tab-b1" hidden>
+          <h3>DELE B1 · 4 pruebas</h3>
+          <ol>
+            <li><span class="prueba">Comprensión de lectura</span><span class="min">70 min</span></li>
+            <li><span class="prueba">Comprensión auditiva</span><span class="min">40 min</span></li>
+            <li><span class="prueba">Expresión e interacción escritas</span><span class="min">60 min</span></li>
+            <li><span class="prueba">Expresión e interacción orales</span><span class="min">15 min <span>+ 15 de preparación</span></span></li>
+          </ol>
+        </div>
+        <div class="level-panel" role="tabpanel" id="panel-b2" aria-labelledby="tab-b2">
+          <h3>DELE B2 · 4 pruebas</h3>
+          <ol>
+            <li><span class="prueba">Comprensión de lectura</span><span class="min">70 min</span></li>
+            <li><span class="prueba">Comprensión auditiva</span><span class="min">40 min</span></li>
+            <li><span class="prueba">Expresión e interacción escritas</span><span class="min">80 min</span></li>
+            <li><span class="prueba">Expresión e interacción orales</span><span class="min">20 min <span>+ 20 de preparación</span></span></li>
+          </ol>
+        </div>
+        <div class="level-panel" role="tabpanel" id="panel-c1" aria-labelledby="tab-c1" hidden>
+          <h3>DELE C1 · 4 pruebas</h3>
+          <ol>
+            <li><span class="prueba">Comprensión de lectura y uso de la lengua</span><span class="min">90 min</span></li>
+            <li><span class="prueba">Comprensión auditiva y uso de la lengua</span><span class="min">50 min</span></li>
+            <li><span class="prueba">Expresión, mediación e interacción escritas</span><span class="min">80 min</span></li>
+            <li><span class="prueba">Expresión, mediación e interacción orales</span><span class="min">20 min <span>+ 20 de preparación</span></span></li>
+          </ol>
+        </div>
+        <div class="level-panel" role="tabpanel" id="panel-c2" aria-labelledby="tab-c2" hidden>
+          <h3>DELE C2 · 3 pruebas</h3>
+          <ol>
+            <li><span class="prueba">Uso de la lengua, comprensión de lectura y auditiva</span><span class="min">105 min</span></li>
+            <li><span class="prueba">Expresión, mediación e interacción escritas</span><span class="min">150 min</span></li>
+            <li><span class="prueba">Expresión, mediación e interacción orales</span><span class="min">20 min <span>+ 30 de preparación</span></span></li>
+          </ol>
+        </div>
       </div>
+      <script>
+        (function () {
+          var tabs = document.querySelectorAll('.level-buttons [role="tab"]');
+          function show(tab) {
+            tabs.forEach(function (t) {
+              var on = t === tab;
+              t.setAttribute('aria-selected', on ? 'true' : 'false');
+              t.tabIndex = on ? 0 : -1;
+              document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+            });
+          }
+          tabs.forEach(function (t, i) {
+            t.addEventListener('click', function () { show(t); });
+            t.addEventListener('keydown', function (e) {
+              var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+              if (!d) return;
+              var n = tabs[(i + d + tabs.length) % tabs.length];
+              n.focus(); show(n);
+            });
+          });
+        })();
+      </script>
+
       <p><strong>¿Cómo se aprueba?</strong> De A1 a C1, las pruebas se agrupan de dos en dos: las de lectura y escritura por un lado, y las de audición y expresión oral por otro. Necesitas al menos <strong>30 de 50 puntos en cada grupo</strong>, así que no basta con hacerlo muy bien en una parte. En C2 no hay grupos: tienes que aprobar cada una de las tres pruebas.</p>
 
       <div class="tip">
