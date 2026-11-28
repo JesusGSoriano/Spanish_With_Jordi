@@ -301,6 +301,23 @@
     display: flex;
     flex-direction: column;
   }
+  /* Reseña destacada: alumno que ya ha aprobado */
+  .testi.destacada {
+    grid-column: 1 / -1;
+    border: 2px solid var(--terracotta);
+  }
+  .testi.destacada blockquote { font-size: 15px; }
+  .testi-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--olive-dark);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
   .testi .quote-mark {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 44px;
@@ -851,6 +868,12 @@
       <div class="divider"></div>
     </div>
     <div class="testi-grid cuatro">
+      <div class="testi destacada">
+        <span class="testi-badge" data-i18n="testiPassed">✅ Aprobó el DELE B2</span>
+        <blockquote>Gracias a Jordi, he conseguido el certificado DELE B2 en poco tiempo. Las clases siempre han sido muy agradables e interesantes. He aprendido mucho y, sobre todo, he disfrutado del camino.</blockquote>
+        <div class="who">Luca P.</div>
+        <div class="meta">Italia · DELE B2</div>
+      </div>
       <div class="testi">
         <div class="quote-mark">“</div>
         <blockquote>Las lecciones son súper dinámicas e interactivas, y te hacen sentir muy cómodo para hablar desde el primer día. Jordi explica todo con mucha claridad y paciencia. 💞</blockquote>
@@ -1111,6 +1134,7 @@
         mayLi1: `A1, A2, B1, B2, C1, C2`,
         mayLi2: `Inscripción hasta el 7 de abril`,
         examSource: `Fechas y plazos según el calendario oficial del <a href="https://examenes.cervantes.es/es/dele/cuando" target="_blank" rel="noopener">Instituto Cervantes</a>.`,
+        testiPassed: `✅ Aprobó el DELE B2`,
         testiTitle: `Lo que dicen mis alumnos`,
         aboutTitle: `¿Quién te va a preparar?`,
         aboutP1: `Soy Jordi, <strong>examinador oficial del DELE</strong> y un apasionado de los idiomas desde siempre. Tengo el <strong>Máster en Enseñanza de Español como Lengua Extranjera</strong> por la Universidad Internacional de Valencia, y antes estudié Traducción y Mediación Interlingüística. Llevo años rodeado de lenguas: además del español, hablo <strong>francés, catalán, italiano, inglés y portugués</strong>.`,
@@ -1191,6 +1215,7 @@
         mayLi1: `A1, A2, B1, B2, C1, C2`,
         mayLi2: `Registration until April 7`,
         examSource: `Dates and deadlines according to the official <a href="https://examenes.cervantes.es/es/dele/cuando" target="_blank" rel="noopener">Instituto Cervantes</a> calendar.`,
+        testiPassed: `✅ Passed the DELE B2`,
         testiTitle: `What my students say`,
         aboutTitle: `Who will be preparing you?`,
         aboutP1: `I'm Jordi, an <strong>official DELE examiner</strong> and a lifelong language enthusiast. I hold a <strong>Master's in Teaching Spanish as a Foreign Language</strong> from the Universidad Internacional de Valencia, and before that I studied Translation and Interlingual Mediation. I've spent years surrounded by languages: besides Spanish, I speak <strong>French, Catalan, Italian, English and Portuguese</strong>.`,
@@ -1271,6 +1296,7 @@
         mayLi1: `A1, A2, B1, B2, C1, C2`,
         mayLi2: `Inscription jusqu'au 7 avril`,
         examSource: `Dates et délais selon le calendrier officiel de l'<a href="https://examenes.cervantes.es/es/dele/cuando" target="_blank" rel="noopener">Instituto Cervantes</a>.`,
+        testiPassed: `✅ A réussi le DELE B2`,
         testiTitle: `Ce que disent mes élèves`,
         aboutTitle: `Qui va vous préparer ?`,
         aboutP1: `Je suis Jordi, <strong>examinateur officiel du DELE</strong> et passionné de langues depuis toujours. Je suis titulaire d'un <strong>Master en Enseignement de l'espagnol comme langue étrangère</strong> de l'Universidad Internacional de Valencia, et j'ai auparavant étudié la Traduction et la Médiation Interlinguistique. Je baigne depuis des années dans les langues : en plus de l'espagnol, je parle <strong>français, catalan, italien, anglais et portugais</strong>.`,
@@ -1351,6 +1377,7 @@
         mayLi1: `A1, A2, B1, B2, C1, C2`,
         mayLi2: `Iscrizione entro il 7 aprile`,
         examSource: `Date e scadenze secondo il calendario ufficiale dell'<a href="https://examenes.cervantes.es/es/dele/cuando" target="_blank" rel="noopener">Instituto Cervantes</a>.`,
+        testiPassed: `✅ Ha superato il DELE B2`,
         testiTitle: `Cosa dicono i miei studenti`,
         aboutTitle: `Chi ti preparerà?`,
         aboutP1: `Sono Jordi, <strong>esaminatore ufficiale del DELE</strong> e un appassionato di lingue da sempre. Ho conseguito il <strong>Master in Insegnamento dello Spagnolo come Lingua Straniera</strong> presso l'Universidad Internacional de Valencia, e in precedenza ho studiato Traduzione e Mediazione Interlinguistica. Sono circondato dalle lingue da anni: oltre allo spagnolo, parlo <strong>francese, catalano, italiano, inglese e portoghese</strong>.`,
