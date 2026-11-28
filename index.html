@@ -234,31 +234,40 @@
   .av-rosa      { background: #F8D7CC; color: #A2472F; }
   .av-cielo     { background: #D7E6F0; color: #2F5D7C; }
 
-  /* Carrusel de reseñas: una cada vez, se desliza con el dedo o con las flechas */
+  /* Carrusel de reseñas: tarjetas cuadradas; 3 a la vez en pantallas grandes, 2 en medianas y 1 en el móvil */
   .testi-carousel {
     position: relative;
-    max-width: 620px;
     margin: 26px auto 0;
   }
   .testi-track {
     position: relative;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 16px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
+    padding: 2px;
   }
   .testi-track::-webkit-scrollbar { display: none; }
   .testi-track .testi {
-    flex: 0 0 100%;
-    scroll-snap-align: center;
+    flex: 0 0 85%;
+    aspect-ratio: 1 / 1;
+    scroll-snap-align: start;
+  }
+  .testi-track .testi blockquote { font-size: 13.5px; }
+  @media (min-width: 640px) {
+    .testi-track .testi { flex-basis: calc((100% - 16px) / 2); }
+  }
+  @media (min-width: 900px) {
+    .testi-carousel.tres .testi-track .testi { flex-basis: calc((100% - 32px) / 3); }
   }
   .testi-arrow {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
+    z-index: 2;
     width: 42px;
     height: 42px;
     border-radius: 50%;
@@ -268,11 +277,11 @@
     font-size: 26px;
     line-height: 1;
     cursor: pointer;
-    box-shadow: 0 4px 10px rgba(90, 63, 40, 0.12);
+    box-shadow: 0 4px 10px rgba(90, 63, 40, 0.15);
   }
   .testi-arrow:hover { background: var(--cream); }
-  .testi-arrow.prev { left: -58px; }
-  .testi-arrow.next { right: -58px; }
+  .testi-arrow.prev { left: -20px; }
+  .testi-arrow.next { right: -20px; }
   @media (max-width: 760px) {
     .testi-arrow { display: none; }
   }
@@ -471,7 +480,7 @@
 
     <div class="testimonios">
       <h2 data-i18n="testiTitle">Lo que dicen mis alumnos</h2>
-      <div class="testi-carousel">
+      <div class="testi-carousel tres">
         <button type="button" class="testi-arrow prev" aria-label="Anterior">‹</button>
         <div class="testi-track">
           <div class="testi destacada">
@@ -552,7 +561,8 @@
   </a>
 
   <script>
-    // Carrusel de reseñas: flechas, puntos, deslizar con el dedo y paso automático
+    // Carrusel de reseñas: flechas, puntos, deslizar con el dedo y paso automático.
+    // Puede haber varias tarjetas a la vez, así que hay un punto por cada posición posible.
     document.querySelectorAll('.testi-carousel').forEach(function (carousel) {
       var track = carousel.querySelector('.testi-track');
       var slides = track.children;
@@ -560,40 +570,55 @@
       var dots = [];
       var autoplay = null;
 
+      function perView() {
+        return Math.max(1, Math.round(track.clientWidth / slides[0].offsetWidth));
+      }
+      function positions() {
+        return slides.length - perView() + 1;
+      }
       function current() {
         var best = 0;
-        for (var i = 0; i < slides.length; i++) {
+        for (var i = 0; i < positions(); i++) {
           if (Math.abs(slides[i].offsetLeft - track.scrollLeft) < Math.abs(slides[best].offsetLeft - track.scrollLeft)) best = i;
         }
         return best;
       }
       function go(i) {
-        i = (i + slides.length) % slides.length;
+        var n = positions();
+        i = (i + n) % n;
         track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' });
       }
       function paintDots() {
         var c = current();
         dots.forEach(function (d, i) { d.classList.toggle('active', i === c); });
       }
+      function buildDots() {
+        dotsBox.innerHTML = '';
+        dots = [];
+        var n = positions();
+        for (var i = 0; i < n; i++) {
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.setAttribute('aria-label', 'Reseña ' + (i + 1));
+          dot.addEventListener('click', (function (k) { return function () { stopAutoplay(); go(k); }; })(i));
+          dotsBox.appendChild(dot);
+          dots.push(dot);
+        }
+        dotsBox.style.display = n > 1 ? '' : 'none';
+        paintDots();
+      }
       function stopAutoplay() {
         if (autoplay) { clearInterval(autoplay); autoplay = null; }
       }
 
-      for (var i = 0; i < slides.length; i++) {
-        var dot = document.createElement('button');
-        dot.type = 'button';
-        dot.setAttribute('aria-label', 'Reseña ' + (i + 1));
-        dot.addEventListener('click', (function (n) { return function () { stopAutoplay(); go(n); }; })(i));
-        dotsBox.appendChild(dot);
-        dots.push(dot);
-      }
       carousel.querySelector('.testi-arrow.prev').addEventListener('click', function () { stopAutoplay(); go(current() - 1); });
       carousel.querySelector('.testi-arrow.next').addEventListener('click', function () { stopAutoplay(); go(current() + 1); });
       track.addEventListener('scroll', function () { requestAnimationFrame(paintDots); });
       track.addEventListener('touchstart', stopAutoplay, { passive: true });
       track.addEventListener('mouseenter', stopAutoplay);
+      window.addEventListener('resize', buildDots);
 
-      paintDots();
+      buildDots();
       autoplay = setInterval(function () { go(current() + 1); }, 7000);
     });
 
