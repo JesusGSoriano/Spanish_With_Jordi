@@ -423,7 +423,7 @@ article h2[id] { scroll-margin-top: 16px; }
 .pass-badge.ko { background: #B5452B; }
 .pass-row {
   display: grid;
-  grid-template-columns: 62px 1fr 52px;
+  grid-template-columns: 112px 1fr 52px;
   align-items: center;
   gap: 10px;
   margin: 8px 0;
@@ -454,3 +454,34 @@ article h2[id] { scroll-margin-top: 16px; }
 .pass-pts.ko { color: #B5452B; }
 .pass-note { margin: 8px 0 2px; font-size: 13px !important; color: #5A5340; }
 .pass-legend { font-size: 13px !important; color: #7a705c; margin: 4px 0 14px; }
+.pass-label { font-weight: 700; color: var(--olive-dark); line-height: 1.25; }
+.pass-label small { display: block; font-weight: 400; font-size: 12px; color: #7a705c; }
+.groups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+@media (max-width: 600px) { .groups { grid-template-columns: 1fr; } }
+.group-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--cream-dark);
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+.group-tag {
+  align-self: flex-start;
+  background: var(--olive-dark);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.group-parts { font-size: 15px; color: var(--ink); }
+.group-parts b { color: var(--terracotta-dark); margin: 0 2px; }
+.group-total { font-size: 13px; font-weight: 700; color: var(--olive-dark); }
