@@ -182,6 +182,11 @@
     border-radius: 999px;
     margin-bottom: 10px;
   }
+  .testi-badge.espera {
+    background: var(--cream);
+    color: var(--olive-dark);
+    border: 1px solid rgba(64, 73, 42, 0.25);
+  }
   .testi .quote-mark {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 44px;
@@ -386,31 +391,31 @@
       <h2 data-i18n="testiTitle">Lo que dicen mis alumnos</h2>
       <div class="testi-grid cuatro">
         <div class="testi destacada">
-          <span class="testi-badge" data-i18n="testiPassed">✅ Aprobó el DELE B2</span>
+          <span class="testi-badge" data-i18n="testiPassed">Aprobó el DELE B2</span>
           <blockquote>Gracias a Jordi, he conseguido el certificado DELE B2 en poco tiempo. Las clases siempre han sido muy agradables e interesantes. He aprendido mucho y, sobre todo, he disfrutado del camino.</blockquote>
           <div class="who">Luca P.</div>
           <div class="meta">Italia · DELE B2</div>
         </div>
         <div class="testi">
-          <div class="quote-mark">“</div>
+          <span class="testi-badge espera" data-i18n="testiWaitA2">Esperando resultados del DELE A2</span>
           <blockquote>Las lecciones son súper dinámicas e interactivas, y te hacen sentir muy cómodo para hablar desde el primer día. Jordi explica todo con mucha claridad y paciencia. 💞</blockquote>
           <div class="who">Tijana M.</div>
           <div class="meta">Austria · DELE A2</div>
         </div>
         <div class="testi">
-          <div class="quote-mark">“</div>
+          <span class="testi-badge espera" data-i18n="testiWaitA2">Esperando resultados del DELE A2</span>
           <blockquote>Las clases de 90 minutos son muy divertidas y el tiempo pasa muy rápido. Jordi te ayuda mucho para entender todo. ¡Lo recomiendo!</blockquote>
           <div class="who">Ley V.</div>
           <div class="meta">Filipinas · DELE A2</div>
         </div>
         <div class="testi">
-          <div class="quote-mark">“</div>
+          <span class="testi-badge espera" data-i18n="testiWaitA2">Esperando resultados del DELE A2</span>
           <blockquote>Jordi me ha ayudado muchísimo a mejorar el idioma y, sobre todo, a ganar confianza al hablar. Me sentí muy cómoda y las clases no han sido nada pesadas. ❤️</blockquote>
           <div class="who">Alessia N.</div>
           <div class="meta">Italia · DELE A2</div>
         </div>
         <div class="testi">
-          <div class="quote-mark">“</div>
+          <span class="testi-badge espera" data-i18n="testiWaitB1">Esperando resultados del DELE B1</span>
           <blockquote>Jordi fue muy atento conmigo y me daba muchos ánimos, ¡hasta el día del examen! Muchas gracias por todo. ❤️</blockquote>
           <div class="who">Fatima C.</div>
           <div class="meta">Guinea · DELE B1</div>
@@ -458,7 +463,9 @@
         convText: `Grupos de conversación A2/B1 y B2/C1 para ganar fluidez y perder el miedo a hablar. Una o dos horas a la semana.`,
         convBtn: `Ver grupos`,
         levelTest: `Y si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí`,
-        testiPassed: `✅ Aprobó el DELE B2`,
+        testiPassed: `Aprobó el DELE B2`,
+        testiWaitA2: `Esperando resultados del DELE A2`,
+        testiWaitB1: `Esperando resultados del DELE B1`,
         testiTitle: `Lo que dicen mis alumnos`,
         waBtn: `Escríbeme por WhatsApp`,
         footer: `© 2026 Spanish with Jordi`
@@ -485,7 +492,9 @@
         convText: `A2/B1 and B2/C1 conversation groups to gain fluency and lose your fear of speaking. One or two hours a week.`,
         convBtn: `See groups`,
         levelTest: `Don't know your level?<br class="br-narrow"> Take the free test here`,
-        testiPassed: `✅ Passed the DELE B2`,
+        testiPassed: `Passed the DELE B2`,
+        testiWaitA2: `Awaiting DELE A2 results`,
+        testiWaitB1: `Awaiting DELE B1 results`,
         testiTitle: `What my students say`,
         waBtn: `Message me on WhatsApp`,
         footer: `© 2026 Spanish with Jordi`
@@ -512,7 +521,9 @@
         convText: `Groupes de conversation A2/B1 et B2/C1 pour gagner en aisance et perdre la peur de parler. Une ou deux heures par semaine.`,
         convBtn: `Voir les groupes`,
         levelTest: `Et si vous ne connaissez pas votre niveau,<br class="br-narrow"> faites le test gratuit ici`,
-        testiPassed: `✅ A réussi le DELE B2`,
+        testiPassed: `A réussi le DELE B2`,
+        testiWaitA2: `En attente des résultats du DELE A2`,
+        testiWaitB1: `En attente des résultats du DELE B1`,
         testiTitle: `Ce que disent mes élèves`,
         waBtn: `Écrivez-moi sur WhatsApp`,
         footer: `© 2026 Spanish with Jordi`
@@ -539,7 +550,9 @@
         convText: `Gruppi di conversazione A2/B1 e B2/C1 per acquistare scioltezza e perdere la paura di parlare. Una o due ore a settimana.`,
         convBtn: `Vedi i gruppi`,
         levelTest: `E se non conosci il tuo livello,<br class="br-narrow"> fai il test gratuito qui`,
-        testiPassed: `✅ Ha superato il DELE B2`,
+        testiPassed: `Ha superato il DELE B2`,
+        testiWaitA2: `In attesa dei risultati del DELE A2`,
+        testiWaitB1: `In attesa dei risultati del DELE B1`,
         testiTitle: `Cosa dicono i miei studenti`,
         waBtn: `Scrivimi su WhatsApp`,
         footer: `© 2026 Spanish with Jordi`
