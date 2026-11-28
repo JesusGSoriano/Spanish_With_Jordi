@@ -386,3 +386,71 @@ article h2[id] { scroll-margin-top: 16px; }
   .level-head { padding: 14px 16px; }
   .level-panel li { gap: 10px; font-size: 14px; }
 }
+
+/* CÓMO SE APRUEBA */
+.pass-title { font-size: 20px; margin: 28px 0 8px; }
+.pass-examples {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 16px 0 8px;
+}
+@media (max-width: 600px) { .pass-examples { grid-template-columns: 1fr; } }
+.pass-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid rgba(90, 63, 40, 0.12);
+  padding: 14px 16px 10px;
+}
+.pass-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  color: var(--olive-dark);
+  margin-bottom: 10px;
+}
+.pass-badge {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #fff;
+}
+.pass-badge.ok { background: var(--olive); }
+.pass-badge.ko { background: #B5452B; }
+.pass-row {
+  display: grid;
+  grid-template-columns: 62px 1fr 52px;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+.pass-label { color: #5A5340; }
+.pass-bar {
+  position: relative;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--cream-dark);
+}
+.pass-fill { height: 100%; border-radius: 999px; }
+.pass-fill.ok { background: var(--olive); }
+.pass-fill.ko { background: #D9734F; }
+.pass-mark,
+.pass-legend-mark {
+  width: 3px;
+  height: 20px;
+  background: var(--ink);
+  border-radius: 2px;
+}
+.pass-mark { position: absolute; left: 60%; top: -4px; }
+.pass-legend-mark { display: inline-block; height: 14px; vertical-align: -2px; margin-right: 4px; }
+.pass-pts { font-weight: 800; text-align: right; font-size: 15px; }
+.pass-pts small { font-weight: 400; font-size: 12px; color: #7a705c; }
+.pass-pts.ok { color: var(--olive-dark); }
+.pass-pts.ko { color: #B5452B; }
+.pass-note { margin: 8px 0 2px; font-size: 13px !important; color: #5A5340; }
+.pass-legend { font-size: 13px !important; color: #7a705c; margin: 4px 0 14px; }
