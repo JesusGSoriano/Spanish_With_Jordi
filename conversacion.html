@@ -832,6 +832,9 @@
   }
 
   .price-box + .price-box { margin-top: 10px; }
+  .price-box.waitlist { background: #fff; border: 2px dashed #D9822E; color: #40492A; box-shadow: none; }
+  .price-box.waitlist .amount, .price-box.waitlist .cta-label { color: #B5691F; }
+  .price-box.waitlist .note { color: #5A5340; }
 
   /* CÓMO FUNCIONA */
   .steps {
@@ -902,8 +905,8 @@
         <h3 data-i18n="g1Level">Grupo A2/B1</h3>
         <div class="tagline" data-i18n="g1Tagline">Pierde el miedo a hablar</div>
         <ul>
-          <li data-i18n="g1Clase">Lunes de 19:30 a 20:30 (hora de Madrid)</li>
-          <li data-i18n="g1Extra">Miércoles de 19:30 a 20:30 (solo plan Plus)</li>
+          <li data-i18n="g1Clase">Lunes de 20:00 a 21:00 (hora de Madrid)</li>
+          <li data-i18n="g1Extra">Miércoles de 20:00 a 21:00 (solo plan Plus)</li>
           <li data-i18n="liReducidos">Grupos de 3 a 5 personas</li>
           <li data-i18n="liOnline">100% online</li>
         </ul>
@@ -925,20 +928,14 @@
         <h3 data-i18n="g2Level">Grupo B2/C1</h3>
         <div class="tagline" data-i18n="g2Tagline">Habla con soltura y matices</div>
         <ul>
-          <li data-i18n="g2Clase">Miércoles de 15:00 a 16:00 (hora de Madrid)</li>
-          <li data-i18n="g2Extra">Viernes de 15:00 a 16:00 (solo plan Plus)</li>
+          <li data-i18n="g2Clase">Lista de espera: abrimos el grupo en cuanto haya suficientes personas</li>
           <li data-i18n="liReducidos">Grupos de 3 a 5 personas</li>
           <li data-i18n="liOnline">100% online</li>
         </ul>
-        <a href="https://buy.stripe.com/8x228teb111cdse6ku3ZK0f" class="price-box">
-          <div class="amount" data-i18n="plan1Price">49€/mes</div>
-          <div class="note" data-i18n="plan1Note">1 hora a la semana</div>
-          <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
-        </a>
-        <a href="https://buy.stripe.com/8x228t5EvcJU2NA38i3ZK0e" class="price-box">
-          <div class="amount" data-i18n="plan2Price">89€/mes</div>
-          <div class="note" data-i18n="plan2Note">Plus: 2 horas a la semana</div>
-          <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
+        <a href="#reserva" class="price-box waitlist">
+          <div class="amount" data-i18n="waitAmount">Lista de espera</div>
+          <div class="note" data-i18n="waitNote">Sin pagar nada: te aviso cuando abra</div>
+          <div class="cta-label" data-i18n="waitCta">Apuntarme →</div>
         </a>
         <p class="card-promo" data-i18n-html="friendPromo">👫 ¿Vienes con un amigo?<br>Tenéis descuento los dos.<br><strong>Avísame y te mando el código.</strong></p>
       </div>
@@ -1230,12 +1227,14 @@
         levelTest: `Si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí`,
         g1Level: `Grupo A2/B1`,
         g1Tagline: `Pierde el miedo a hablar`,
-        g1Clase: `Lunes de 19:30 a 20:30 (hora de Madrid)`,
-        g1Extra: `Miércoles de 19:30 a 20:30 (solo plan Plus)`,
+        g1Clase: `Lunes de 20:00 a 21:00 (hora de Madrid)`,
+        g1Extra: `Miércoles de 20:00 a 21:00 (solo plan Plus)`,
         g2Level: `Grupo B2/C1`,
         g2Tagline: `Habla con soltura y matices`,
-        g2Clase: `Miércoles de 15:00 a 16:00 (hora de Madrid)`,
-        g2Extra: `Viernes de 15:00 a 16:00 (solo plan Plus)`,
+        g2Clase: `Lista de espera: abrimos el grupo en cuanto haya suficientes personas`,
+        waitAmount: `Lista de espera`,
+        waitNote: `Sin pagar nada: te aviso cuando abra`,
+        waitCta: `Apuntarme →`,
         liReducidos: `Grupos de 3 a 5 personas`,
         liOnline: `100% online`,
         plan1Price: `49€/mes`,
@@ -1302,12 +1301,14 @@
         levelTest: `Don't know your level?<br class="br-narrow"> Take the free test here`,
         g1Level: `A2/B1 group`,
         g1Tagline: `Lose your fear of speaking`,
-        g1Clase: `Mondays, 19:30-20:30 (Madrid time)`,
-        g1Extra: `Wednesdays, 19:30-20:30 (Plus plan only)`,
+        g1Clase: `Mondays, 20:00-21:00 (Madrid time)`,
+        g1Extra: `Wednesdays, 20:00-21:00 (Plus plan only)`,
         g2Level: `B2/C1 group`,
         g2Tagline: `Speak fluently and with nuance`,
-        g2Clase: `Wednesdays, 15:00-16:00 (Madrid time)`,
-        g2Extra: `Fridays, 15:00-16:00 (Plus plan only)`,
+        g2Clase: `Waiting list: the group opens as soon as there are enough people`,
+        waitAmount: `Waiting list`,
+        waitNote: `No payment: I'll let you know when it opens`,
+        waitCta: `Join the list →`,
         liReducidos: `Groups of 3 to 5 people`,
         liOnline: `100% online`,
         plan1Price: `49€/month`,
@@ -1374,12 +1375,14 @@
         levelTest: `Si vous ne connaissez pas votre niveau,<br class="br-narrow"> faites le test gratuit ici`,
         g1Level: `Groupe A2/B1`,
         g1Tagline: `Perdez la peur de parler`,
-        g1Clase: `Lundi de 19h30 à 20h30 (heure de Madrid)`,
-        g1Extra: `Mercredi de 19h30 à 20h30 (formule Plus uniquement)`,
+        g1Clase: `Lundi de 20h00 à 21h00 (heure de Madrid)`,
+        g1Extra: `Mercredi de 20h00 à 21h00 (formule Plus uniquement)`,
         g2Level: `Groupe B2/C1`,
         g2Tagline: `Parlez avec aisance et nuance`,
-        g2Clase: `Mercredi de 15h00 à 16h00 (heure de Madrid)`,
-        g2Extra: `Vendredi de 15h00 à 16h00 (formule Plus uniquement)`,
+        g2Clase: `Liste d'attente : le groupe ouvre dès qu'il y a assez de personnes`,
+        waitAmount: `Liste d'attente`,
+        waitNote: `Sans rien payer : je te préviens à l'ouverture`,
+        waitCta: `M'inscrire →`,
         liReducidos: `Groupes de 3 à 5 personnes`,
         liOnline: `100 % en ligne`,
         plan1Price: `49€/mois`,
@@ -1446,12 +1449,14 @@
         levelTest: `Se non conosci il tuo livello,<br class="br-narrow"> fai il test gratuito qui`,
         g1Level: `Gruppo A2/B1`,
         g1Tagline: `Perdi la paura di parlare`,
-        g1Clase: `Lunedì dalle 19:30 alle 20:30 (ora di Madrid)`,
-        g1Extra: `Mercoledì dalle 19:30 alle 20:30 (solo piano Plus)`,
+        g1Clase: `Lunedì dalle 20:00 alle 21:00 (ora di Madrid)`,
+        g1Extra: `Mercoledì dalle 20:00 alle 21:00 (solo piano Plus)`,
         g2Level: `Gruppo B2/C1`,
         g2Tagline: `Parla con scioltezza e sfumature`,
-        g2Clase: `Mercoledì dalle 15:00 alle 16:00 (ora di Madrid)`,
-        g2Extra: `Venerdì dalle 15:00 alle 16:00 (solo piano Plus)`,
+        g2Clase: `Lista d'attesa: apriamo il gruppo appena ci sono abbastanza persone`,
+        waitAmount: `Lista d'attesa`,
+        waitNote: `Senza pagare nulla: ti avviso quando apre`,
+        waitCta: `Iscrivermi →`,
         liReducidos: `Gruppi da 3 a 5 persone`,
         liOnline: `100% online`,
         plan1Price: `49€/mese`,
