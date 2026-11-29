@@ -480,7 +480,7 @@
     var params = new URLSearchParams(window.location.search);
     var nivelParam = (params.get('nivel') || '').toUpperCase();
     var currentCourse = courseData[nivelParam] || null;
-    if (nivelParam === 'A2F') document.querySelector('a.back').href = 'dele-febrero.html';
+    if (nivelParam === 'A2F') document.querySelector('a.back').href = 'dele-marzo.html';
 
     if (currentCourse) {
       document.getElementById('courseIcon').textContent = currentCourse.icon;
