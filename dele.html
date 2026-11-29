@@ -241,6 +241,9 @@
     flex-shrink: 0;
   }
 
+  .price-box.waitlist { background: #fff; border: 2px dashed #D9822E; color: #40492A; box-shadow: none; }
+  .price-box.waitlist .amount, .price-box.waitlist .cta-label { color: #B5691F; }
+  .price-box.waitlist .note { color: #5A5340; }
   .price-box {
     display: block;
     background: var(--terracotta);
@@ -949,16 +952,16 @@
         <h3 data-i18n="c1Level">Nivel C1</h3>
         <div class="tagline" data-i18n="c1Tagline">El dominio absoluto del español</div>
         <ul>
-          <li data-i18n="c1Schedule">Horario a concretar con el grupo: escríbeme y lo cuadramos</li>
+          <li data-i18n="c1Schedule">Lista de espera: abrimos el grupo en cuanto haya suficientes personas</li>
           <li data-i18n="liClases">Clases de 1h 30min (se graban por si faltas)</li>
           <li data-i18n="liTrucos">Trucos directos de examinador</li>
           <li data-i18n="liGrupos">Grupos de 3 a 5 personas</li>
           <li data-i18n="liOnline">100% online</li>
-          <li data-i18n="c1Duration">De febrero a mayo</li>
         </ul>
-        <a href="dele-inscripcion.html?nivel=C1" class="price-box">
-          <div class="amount" data-i18n="c1Price">159€/mes</div>
-          <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
+        <a href="#reserva" class="price-box waitlist">
+          <div class="amount" data-i18n="waitAmount">Lista de espera</div>
+          <div class="note" data-i18n="waitNote">Sin pagar nada: te aviso cuando abra (159€/mes)</div>
+          <div class="cta-label" data-i18n="waitCta">Apuntarme →</div>
         </a>
         <p class="card-promo" data-i18n-html="friendPromo">👫 ¿Vienes con un amigo?<br>15€ menos el primer mes cada uno.<br><strong>Pídeme el código.</strong></p>
       </div>
@@ -1286,7 +1289,10 @@
         b2Tagline: `El salto definitivo a la fluidez`,
         b2Schedule: `Martes y jueves, de 16:00 a 17:30 (hora de Madrid)`,
         c1Tagline: `El dominio absoluto del español`,
-        c1Schedule: `Horario a concretar con el grupo: escríbeme y lo cuadramos`,
+        c1Schedule: `Lista de espera: abrimos el grupo en cuanto haya suficientes personas`,
+        waitAmount: `Lista de espera`,
+        waitNote: `Sin pagar nada: te aviso cuando abra (159€/mes)`,
+        waitCta: `Apuntarme →`,
         a2Price: `129€/mes`,
         b1Price: `139€/mes`,
         b2Price: `149€/mes`,
@@ -1371,7 +1377,10 @@
         b2Tagline: `The definitive leap to fluency`,
         b2Schedule: `Tuesdays and Thursdays, 16:00-17:30 (Madrid time)`,
         c1Tagline: `Total mastery of Spanish`,
-        c1Schedule: `Schedule to be agreed with the group: message me and we'll set it`,
+        c1Schedule: `Waiting list: the group opens as soon as there are enough people`,
+        waitAmount: `Waiting list`,
+        waitNote: `No payment: I'll let you know when it opens (€159/month)`,
+        waitCta: `Join the list →`,
         a2Price: `129€/month`,
         b1Price: `139€/month`,
         b2Price: `149€/month`,
@@ -1456,7 +1465,10 @@
         b2Tagline: `Le saut décisif vers l'aisance`,
         b2Schedule: `Mardi et jeudi, de 16h00 à 17h30 (heure de Madrid)`,
         c1Tagline: `La maîtrise totale de l'espagnol`,
-        c1Schedule: `Horaire à fixer avec le groupe : écris-moi et on l'organise`,
+        c1Schedule: `Liste d'attente : le groupe ouvre dès qu'il y a assez de personnes`,
+        waitAmount: `Liste d'attente`,
+        waitNote: `Sans rien payer : je te préviens à l'ouverture (159 €/mois)`,
+        waitCta: `M'inscrire →`,
         a2Price: `129€/mois`,
         b1Price: `139€/mois`,
         b2Price: `149€/mois`,
@@ -1541,7 +1553,10 @@
         b2Tagline: `Il salto decisivo verso la scioltezza`,
         b2Schedule: `Martedì e giovedì, dalle 16:00 alle 17:30 (ora di Madrid)`,
         c1Tagline: `Il dominio assoluto dello spagnolo`,
-        c1Schedule: `Orario da concordare con il gruppo: scrivimi e lo organizziamo`,
+        c1Schedule: `Lista d'attesa: apriamo il gruppo appena ci sono abbastanza persone`,
+        waitAmount: `Lista d'attesa`,
+        waitNote: `Senza pagare nulla: ti avviso quando apre (159€/mese)`,
+        waitCta: `Iscrivermi →`,
         a2Price: `129€/mese`,
         b1Price: `139€/mese`,
         b2Price: `149€/mese`,
