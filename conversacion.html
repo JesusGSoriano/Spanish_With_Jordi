@@ -832,6 +832,44 @@
   }
 
   .price-box + .price-box { margin-top: 10px; }
+  .programa {
+    list-style: none;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(90, 63, 40, 0.10);
+    overflow: hidden;
+  }
+  .programa li {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 14px;
+    align-items: baseline;
+    padding: 14px 22px;
+    border-top: 1px solid rgba(90, 63, 40, 0.10);
+  }
+  .programa li:first-child { border-top: 0; }
+  .programa li[hidden] { display: none; }
+  #programa { padding-bottom: 36px; }
+  .programa .p-date { font-size: 13px; font-weight: 700; color: #B5691F; }
+  .programa .p-topic { font-size: 16px; font-weight: 700; color: #40492A; }
+  .programa .p-plus {
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #fff;
+    background: #40492A;
+    padding: 2px 8px;
+    border-radius: 999px;
+    vertical-align: 2px;
+  }
+  @media (max-width: 560px) {
+    .programa li { grid-template-columns: 1fr; gap: 2px; padding: 12px 18px; }
+  }
   .price-box.waitlist { background: #fff; border: 2px dashed #D9822E; color: #40492A; box-shadow: none; }
   .price-box.waitlist .amount, .price-box.waitlist .cta-label { color: #B5691F; }
   .price-box.waitlist .note { color: #5A5340; }
@@ -1004,6 +1042,30 @@
         <p data-i18n="step2Text">Una segunda hora solo con los alumnos Plus: más tiempo para hablar, para poner en práctica lo de la semana y para corregir tus errores.</p>
       </div>
     </div>
+  </div>
+
+  <div class="wrap" id="programa">
+    <div class="section-title">
+      <h2 data-i18n="progTitle">Próximas clases</h2>
+      <div class="divider"></div>
+      <p class="cursos-subtitle" data-i18n="progSubtitle">Grupo A2/B1. Cada lunes, un tema nuevo; el miércoles (plan Plus), lo ponemos en práctica.</p>
+    </div>
+    <ol class="programa">
+      <li data-date="2026-11-16"><span class="p-date">Lunes 16 de noviembre</span><span class="p-topic"><span data-i18n="prog01">Comida y sobremesa</span></span></li>
+      <li data-date="2026-11-18"><span class="p-date">Miércoles 18 de noviembre</span><span class="p-topic"><span data-i18n="prog02">Comemos fuera</span> <span class="p-plus">Plus</span></span></li>
+      <li data-date="2026-11-23"><span class="p-date">Lunes 23 de noviembre</span><span class="p-topic"><span data-i18n="prog03">El viaje que salió fatal</span></span></li>
+      <li data-date="2026-11-25"><span class="p-date">Miércoles 25 de noviembre</span><span class="p-topic"><span data-i18n="prog04">Problemas de viaje</span> <span class="p-plus">Plus</span></span></li>
+      <li data-date="2026-11-30"><span class="p-date">Lunes 30 de noviembre</span><span class="p-topic"><span data-i18n="prog05">Mi casa ideal (y la real)</span></span></li>
+      <li data-date="2026-12-02"><span class="p-date">Miércoles 2 de diciembre</span><span class="p-topic"><span data-i18n="prog06">La mudanza</span> <span class="p-plus">Plus</span></span></li>
+      <li data-date="2026-12-07"><span class="p-date">Lunes 7 de diciembre</span><span class="p-topic"><span data-i18n="prog07">De compras</span></span></li>
+      <li data-date="2026-12-09"><span class="p-date">Miércoles 9 de diciembre</span><span class="p-topic"><span data-i18n="prog08">En la tienda</span> <span class="p-plus">Plus</span></span></li>
+      <li data-date="2026-12-14"><span class="p-date">Lunes 14 de diciembre</span><span class="p-topic"><span data-i18n="prog09">Cuando era pequeño</span></span></li>
+      <li data-date="2026-12-16"><span class="p-date">Miércoles 16 de diciembre</span><span class="p-topic"><span data-i18n="prog10">Antes y ahora</span> <span class="p-plus">Plus</span></span></li>
+      <li data-date="2026-12-21"><span class="p-date">Lunes 21 de diciembre</span><span class="p-topic"><span data-i18n="prog11">La Navidad en tu país</span></span></li>
+      <li data-date="2026-12-23"><span class="p-date">Miércoles 23 de diciembre</span><span class="p-topic"><span data-i18n="prog12">La cena de Nochebuena</span> <span class="p-plus">Plus</span></span></li>
+      <li data-date="2026-12-28"><span class="p-date">Lunes 28 de diciembre</span><span class="p-topic"><span data-i18n="prog13">El Día de los Inocentes</span></span></li>
+      <li data-date="2026-12-30"><span class="p-date">Miércoles 30 de diciembre</span><span class="p-topic"><span data-i18n="prog14">Nochevieja y propósitos</span> <span class="p-plus">Plus</span></span></li>
+    </ol>
   </div>
 
   <div class="wrap">
@@ -1250,6 +1312,22 @@
         step1Text: `Cada semana elegimos un tema de conversación y una estructura gramatical en la que nos vamos a fijar. Unos minutos de explicación y el resto del tiempo, ¡a hablar!`,
         step2Title: `➕ Práctica extra (Plus)`,
         step2Text: `Una segunda hora solo con los alumnos Plus: más tiempo para hablar, para poner en práctica lo de la semana y para corregir tus errores.`,
+        progTitle: `Próximas clases`,
+        progSubtitle: `Grupo A2/B1. Cada lunes, un tema nuevo; el miércoles (plan Plus), lo ponemos en práctica.`,
+        prog01: `Comida y sobremesa`,
+        prog02: `Comemos fuera`,
+        prog03: `El viaje que salió fatal`,
+        prog04: `Problemas de viaje`,
+        prog05: `Mi casa ideal (y la real)`,
+        prog06: `La mudanza`,
+        prog07: `De compras`,
+        prog08: `En la tienda`,
+        prog09: `Cuando era pequeño`,
+        prog10: `Antes y ahora`,
+        prog11: `La Navidad en tu país`,
+        prog12: `La cena de Nochebuena`,
+        prog13: `El Día de los Inocentes`,
+        prog14: `Nochevieja y propósitos`,
         temasTitle: `Algunos temas de ejemplo`,
         temasSubtitle: `Cada tema va con la gramática que necesitas para hablar de él.`,
         tema1Title: `🍽️ Comida y sobremesa`,
@@ -1325,6 +1403,22 @@
         step1Text: `Every week we pick a conversation topic and a grammar structure to focus on. A few minutes of explanation and the rest of the time, we talk!`,
         step2Title: `➕ Extra practice (Plus)`,
         step2Text: `A second hour just with Plus students: more time to speak, to put the week's grammar into practice and to correct your mistakes.`,
+        progTitle: `Upcoming classes`,
+        progSubtitle: `A2/B1 group. Every Monday, a new topic; on Wednesday (Plus plan), we put it into practice.`,
+        prog01: `Food and table talk`,
+        prog02: `Eating out`,
+        prog03: `The trip that went wrong`,
+        prog04: `Travel problems`,
+        prog05: `My dream home (and the real one)`,
+        prog06: `Moving house`,
+        prog07: `Going shopping`,
+        prog08: `At the shop`,
+        prog09: `When I was little`,
+        prog10: `Then and now`,
+        prog11: `Christmas in your country`,
+        prog12: `Christmas Eve dinner`,
+        prog13: `Día de los Inocentes: Spain's April Fools' Day`,
+        prog14: `New Year's Eve and resolutions`,
         temasTitle: `Some example topics`,
         temasSubtitle: `Each topic comes with the grammar you need to talk about it.`,
         tema1Title: `🍽️ Food and sobremesa`,
@@ -1400,6 +1494,22 @@
         step1Text: `Chaque semaine, nous choisissons un thème de conversation et une structure grammaticale sur laquelle nous concentrer. Quelques minutes d'explication et le reste du temps, on parle !`,
         step2Title: `➕ Pratique en plus (Plus)`,
         step2Text: `Une deuxième heure uniquement avec les élèves Plus : plus de temps pour parler, pour mettre en pratique la grammaire de la semaine et pour corriger vos erreurs.`,
+        progTitle: `Prochains cours`,
+        progSubtitle: `Groupe A2/B1. Chaque lundi, un nouveau thème ; le mercredi (formule Plus), on le met en pratique.`,
+        prog01: `Repas et discussions à table`,
+        prog02: `On mange dehors`,
+        prog03: `Le voyage qui a mal tourné`,
+        prog04: `Problèmes en voyage`,
+        prog05: `Ma maison idéale (et la vraie)`,
+        prog06: `Le déménagement`,
+        prog07: `Faire du shopping`,
+        prog08: `Au magasin`,
+        prog09: `Quand j'étais petit`,
+        prog10: `Avant et maintenant`,
+        prog11: `Noël dans ton pays`,
+        prog12: `Le dîner du réveillon de Noël`,
+        prog13: `Le Día de los Inocentes : le poisson d'avril espagnol`,
+        prog14: `Le réveillon du Nouvel An et les bonnes résolutions`,
         temasTitle: `Quelques exemples de thèmes`,
         temasSubtitle: `Chaque thème s'accompagne de la grammaire dont vous avez besoin pour en parler.`,
         tema1Title: `🍽️ Cuisine et sobremesa`,
@@ -1475,6 +1585,22 @@
         step1Text: `Ogni settimana scegliamo un tema di conversazione e una struttura grammaticale su cui concentrarci. Qualche minuto di spiegazione e il resto del tempo, si parla!`,
         step2Title: `➕ Pratica extra (Plus)`,
         step2Text: `Una seconda ora solo con gli studenti Plus: più tempo per parlare, per mettere in pratica la grammatica della settimana e per correggere i tuoi errori.`,
+        progTitle: `Prossime lezioni`,
+        progSubtitle: `Gruppo A2/B1. Ogni lunedì un tema nuovo; il mercoledì (piano Plus) lo mettiamo in pratica.`,
+        prog01: `Cibo e chiacchiere a tavola`,
+        prog02: `Mangiamo fuori`,
+        prog03: `Il viaggio andato storto`,
+        prog04: `Problemi in viaggio`,
+        prog05: `La mia casa ideale (e quella vera)`,
+        prog06: `Il trasloco`,
+        prog07: `Fare shopping`,
+        prog08: `In negozio`,
+        prog09: `Quando ero piccolo`,
+        prog10: `Prima e adesso`,
+        prog11: `Il Natale nel tuo paese`,
+        prog12: `La cena della Vigilia`,
+        prog13: `Il Día de los Inocentes: il pesce d'aprile spagnolo`,
+        prog14: `Capodanno e buoni propositi`,
         temasTitle: `Alcuni temi di esempio`,
         temasSubtitle: `Ogni tema viene con la grammatica che ti serve per parlarne.`,
         tema1Title: `🍽️ Cibo e sobremesa`,
@@ -1516,6 +1642,25 @@
       }
     };
 
+    function renderPrograma(lang) {
+      var locales = { es: 'es-ES', en: 'en-GB', fr: 'fr-FR', it: 'it-IT' };
+      var fmt = new Intl.DateTimeFormat(locales[lang] || 'es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+      var now = new Date();
+      var today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      var visibles = 0;
+      document.querySelectorAll('.programa li').forEach(function (li) {
+        var d = li.getAttribute('data-date');
+        var p = d.split('-');
+        var txt = fmt.format(new Date(+p[0], +p[1] - 1, +p[2], 12));
+        li.querySelector('.p-date').textContent = txt.charAt(0).toUpperCase() + txt.slice(1);
+        var pasado = d < today;
+        li.hidden = pasado;
+        if (!pasado) visibles++;
+      });
+      var sec = document.getElementById('programa');
+      if (sec) sec.hidden = visibles === 0;
+    }
+
     function applyLanguage(lang) {
       var dict = translations[lang] || translations.es;
       document.documentElement.lang = lang;
@@ -1538,6 +1683,7 @@
         btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
       });
 
+      renderPrograma(lang);
       localStorage.setItem('siteLang', lang);
     }
 
