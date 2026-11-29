@@ -832,43 +832,75 @@
   }
 
   .price-box + .price-box { margin-top: 10px; }
-  .programa {
-    list-style: none;
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 0;
+  #programa { padding-bottom: 36px; }
+  .prog-carousel { position: relative; max-width: 760px; margin: 0 auto; }
+  .prog-track {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 6px 4px 14px;
+    scrollbar-width: none;
+  }
+  .prog-track::-webkit-scrollbar { display: none; }
+  .week {
+    flex: 0 0 calc(50% - 8px);
+    scroll-snap-align: start;
     background: #fff;
     border-radius: 16px;
-    box-shadow: 0 8px 24px rgba(90, 63, 40, 0.10);
+    box-shadow: 0 8px 22px rgba(90, 63, 40, 0.10);
     overflow: hidden;
   }
-  .programa li {
-    display: grid;
-    grid-template-columns: 210px 1fr;
-    gap: 14px;
-    align-items: baseline;
-    padding: 14px 22px;
-    border-top: 1px solid rgba(90, 63, 40, 0.10);
+  .week[hidden] { display: none; }
+  .week-head {
+    background: #40492A;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    padding: 10px 18px;
   }
-  .programa li:first-child { border-top: 0; }
-  .programa li[hidden] { display: none; }
-  #programa { padding-bottom: 36px; }
-  .programa .p-date { font-size: 13px; font-weight: 700; color: #B5691F; }
-  .programa .p-topic { font-size: 16px; font-weight: 700; color: #40492A; }
-  .programa .p-plus {
+  .week-class { padding: 14px 18px 12px; }
+  .week-class + .week-class { border-top: 1px dashed rgba(90, 63, 40, 0.2); }
+  .wc-day { display: inline-block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #B5691F; }
+  .wc-plus {
     display: inline-block;
-    margin-left: 6px;
-    font-size: 11px;
+    margin-left: 8px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 0.5px;
     color: #fff;
-    background: #40492A;
+    background: #D9822E;
     padding: 2px 8px;
     border-radius: 999px;
-    vertical-align: 2px;
+    vertical-align: 1px;
+  }
+  .wc-topic { display: block; margin-top: 4px; font-size: 17px; font-weight: 700; color: #40492A; line-height: 1.3; }
+  .prog-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-60%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(64, 73, 42, 0.2);
+    background: #fff;
+    color: #40492A;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(90, 63, 40, 0.15);
+    z-index: 2;
+  }
+  .prog-arrow.prev { left: -52px; }
+  .prog-arrow.next { right: -52px; }
+  .prog-arrow:disabled { opacity: 0.3; cursor: default; }
+  @media (max-width: 880px) {
+    .prog-arrow { display: none; }
   }
   @media (max-width: 560px) {
-    .programa li { grid-template-columns: 1fr; gap: 2px; padding: 12px 18px; }
+    .week { flex-basis: 84%; }
   }
   .price-box.waitlist { background: #fff; border: 2px dashed #D9822E; color: #40492A; box-shadow: none; }
   .price-box.waitlist .amount, .price-box.waitlist .cta-label { color: #B5691F; }
@@ -1050,22 +1082,47 @@
       <div class="divider"></div>
       <p class="cursos-subtitle" data-i18n="progSubtitle">Grupo A2/B1. Cada lunes, un tema nuevo; el miércoles (plan Plus), lo ponemos en práctica.</p>
     </div>
-    <ol class="programa">
-      <li data-date="2026-11-16"><span class="p-date">Lunes 16 de noviembre</span><span class="p-topic"><span data-i18n="prog01">Comida y sobremesa</span></span></li>
-      <li data-date="2026-11-18"><span class="p-date">Miércoles 18 de noviembre</span><span class="p-topic"><span data-i18n="prog02">Comemos fuera</span> <span class="p-plus">Plus</span></span></li>
-      <li data-date="2026-11-23"><span class="p-date">Lunes 23 de noviembre</span><span class="p-topic"><span data-i18n="prog03">El viaje que salió fatal</span></span></li>
-      <li data-date="2026-11-25"><span class="p-date">Miércoles 25 de noviembre</span><span class="p-topic"><span data-i18n="prog04">Problemas de viaje</span> <span class="p-plus">Plus</span></span></li>
-      <li data-date="2026-11-30"><span class="p-date">Lunes 30 de noviembre</span><span class="p-topic"><span data-i18n="prog05">Mi casa ideal (y la real)</span></span></li>
-      <li data-date="2026-12-02"><span class="p-date">Miércoles 2 de diciembre</span><span class="p-topic"><span data-i18n="prog06">La mudanza</span> <span class="p-plus">Plus</span></span></li>
-      <li data-date="2026-12-07"><span class="p-date">Lunes 7 de diciembre</span><span class="p-topic"><span data-i18n="prog07">De compras</span></span></li>
-      <li data-date="2026-12-09"><span class="p-date">Miércoles 9 de diciembre</span><span class="p-topic"><span data-i18n="prog08">En la tienda</span> <span class="p-plus">Plus</span></span></li>
-      <li data-date="2026-12-14"><span class="p-date">Lunes 14 de diciembre</span><span class="p-topic"><span data-i18n="prog09">Cuando era pequeño</span></span></li>
-      <li data-date="2026-12-16"><span class="p-date">Miércoles 16 de diciembre</span><span class="p-topic"><span data-i18n="prog10">Antes y ahora</span> <span class="p-plus">Plus</span></span></li>
-      <li data-date="2026-12-21"><span class="p-date">Lunes 21 de diciembre</span><span class="p-topic"><span data-i18n="prog11">La Navidad en tu país</span></span></li>
-      <li data-date="2026-12-23"><span class="p-date">Miércoles 23 de diciembre</span><span class="p-topic"><span data-i18n="prog12">La cena de Nochebuena</span> <span class="p-plus">Plus</span></span></li>
-      <li data-date="2026-12-28"><span class="p-date">Lunes 28 de diciembre</span><span class="p-topic"><span data-i18n="prog13">El Día de los Inocentes</span></span></li>
-      <li data-date="2026-12-30"><span class="p-date">Miércoles 30 de diciembre</span><span class="p-topic"><span data-i18n="prog14">Nochevieja y propósitos</span> <span class="p-plus">Plus</span></span></li>
-    </ol>
+    <div class="prog-carousel">
+      <button type="button" class="prog-arrow prev" aria-label="Anterior">‹</button>
+      <div class="prog-track">
+        <div class="week" data-start="2026-11-16" data-end="2026-11-18">
+          <div class="week-head">Semana del 16 de noviembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-11-16">Lunes 16</span><span class="wc-topic" data-i18n="prog01">Comida y sobremesa</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-11-18">Miércoles 18</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog02">Comemos fuera</span></div>
+        </div>
+        <div class="week" data-start="2026-11-23" data-end="2026-11-25">
+          <div class="week-head">Semana del 23 de noviembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-11-23">Lunes 23</span><span class="wc-topic" data-i18n="prog03">El viaje que salió fatal</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-11-25">Miércoles 25</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog04">Problemas de viaje</span></div>
+        </div>
+        <div class="week" data-start="2026-11-30" data-end="2026-12-02">
+          <div class="week-head">Semana del 30 de noviembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-11-30">Lunes 30</span><span class="wc-topic" data-i18n="prog05">Mi casa ideal (y la real)</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-12-02">Miércoles 2</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog06">La mudanza</span></div>
+        </div>
+        <div class="week" data-start="2026-12-07" data-end="2026-12-09">
+          <div class="week-head">Semana del 7 de diciembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-12-07">Lunes 7</span><span class="wc-topic" data-i18n="prog07">De compras</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-12-09">Miércoles 9</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog08">En la tienda</span></div>
+        </div>
+        <div class="week" data-start="2026-12-14" data-end="2026-12-16">
+          <div class="week-head">Semana del 14 de diciembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-12-14">Lunes 14</span><span class="wc-topic" data-i18n="prog09">Cuando era pequeño</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-12-16">Miércoles 16</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog10">Antes y ahora</span></div>
+        </div>
+        <div class="week" data-start="2026-12-21" data-end="2026-12-23">
+          <div class="week-head">Semana del 21 de diciembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-12-21">Lunes 21</span><span class="wc-topic" data-i18n="prog11">La Navidad en tu país</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-12-23">Miércoles 23</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog12">La cena de Nochebuena</span></div>
+        </div>
+        <div class="week" data-start="2026-12-28" data-end="2026-12-30">
+          <div class="week-head">Semana del 28 de diciembre</div>
+          <div class="week-class"><span class="wc-day" data-date="2026-12-28">Lunes 28</span><span class="wc-topic" data-i18n="prog13">El Día de los Inocentes</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2026-12-30">Miércoles 30</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog14">Nochevieja y propósitos</span></div>
+        </div>
+      </div>
+      <button type="button" class="prog-arrow next" aria-label="Siguiente">›</button>
+    </div>
   </div>
 
   <div class="wrap">
@@ -1644,22 +1701,49 @@
 
     function renderPrograma(lang) {
       var locales = { es: 'es-ES', en: 'en-GB', fr: 'fr-FR', it: 'it-IT' };
-      var fmt = new Intl.DateTimeFormat(locales[lang] || 'es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+      var loc = locales[lang] || 'es-ES';
+      var wd = new Intl.DateTimeFormat(loc, { weekday: 'long' });
+      var dm = new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long' });
+      var prefix = { es: 'Semana del ', en: 'Week of ', fr: 'Semaine du ', it: 'Settimana del ' }[lang] || 'Semana del ';
+      function parse(d) { var p = d.split('-'); return new Date(+p[0], +p[1] - 1, +p[2], 12); }
+      function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
       var now = new Date();
       var today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
       var visibles = 0;
-      document.querySelectorAll('.programa li').forEach(function (li) {
-        var d = li.getAttribute('data-date');
-        var p = d.split('-');
-        var txt = fmt.format(new Date(+p[0], +p[1] - 1, +p[2], 12));
-        li.querySelector('.p-date').textContent = txt.charAt(0).toUpperCase() + txt.slice(1);
-        var pasado = d < today;
-        li.hidden = pasado;
-        if (!pasado) visibles++;
+      document.querySelectorAll('.prog-track .week').forEach(function (w) {
+        var start = parse(w.getAttribute('data-start'));
+        w.querySelector('.week-head').textContent = prefix + dm.format(start);
+        w.querySelectorAll('.wc-day').forEach(function (el) {
+          var d = parse(el.getAttribute('data-date'));
+          el.textContent = cap(wd.format(d)) + ' ' + d.getDate();
+        });
+        var pasada = w.getAttribute('data-end') < today;
+        w.hidden = pasada;
+        if (!pasada) visibles++;
       });
       var sec = document.getElementById('programa');
       if (sec) sec.hidden = visibles === 0;
+      updateProgArrows();
     }
+
+    function updateProgArrows() {
+      var track = document.querySelector('.prog-track');
+      if (!track) return;
+      var prev = document.querySelector('.prog-arrow.prev');
+      var next = document.querySelector('.prog-arrow.next');
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+    }
+
+    (function () {
+      var track = document.querySelector('.prog-track');
+      if (!track) return;
+      function step() { var w = track.querySelector('.week:not([hidden])'); return w ? w.offsetWidth + 16 : 300; }
+      document.querySelector('.prog-arrow.prev').addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+      document.querySelector('.prog-arrow.next').addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+      track.addEventListener('scroll', updateProgArrows, { passive: true });
+      window.addEventListener('resize', updateProgArrows);
+    })();
 
     function applyLanguage(lang) {
       var dict = translations[lang] || translations.es;
