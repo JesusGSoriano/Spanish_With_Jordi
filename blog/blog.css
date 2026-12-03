@@ -543,3 +543,19 @@ article h2[id] { scroll-margin-top: 16px; }
   font-size: 15px !important;
   margin: 0 0 18px;
 }
+
+/* ENLACE A LA OTRA VERSIÓN DEL ARTÍCULO */
+.lang-switch { margin: -14px 0 20px; }
+.lang-switch a {
+  display: inline-block;
+  font-size: 13px !important;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--olive-dark);
+  background: #fff;
+  border: 1px solid rgba(64, 73, 42, 0.25);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+.lang-switch a:hover { border-color: var(--olive-dark); }
+.post-card .tag.en { background: var(--terracotta-dark); }
