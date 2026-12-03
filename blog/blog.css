@@ -485,3 +485,49 @@ article h2[id] { scroll-margin-top: 16px; }
 .group-parts { font-size: 15px; color: var(--ink); }
 .group-parts b { color: var(--terracotta-dark); margin: 0 2px; }
 .group-total { font-size: 13px; font-weight: 700; color: var(--olive-dark); }
+
+/* PREGUNTAS FRECUENTES (ACORDEÓN) */
+.faq { display: grid; gap: 10px; margin: 16px 0 10px; }
+.faq details {
+  background: #fff;
+  border: 1px solid rgba(90, 63, 40, 0.12);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(90, 63, 40, 0.06);
+  overflow: hidden;
+  transition: box-shadow 0.15s ease;
+}
+.faq details[open] { box-shadow: 0 8px 22px rgba(90, 63, 40, 0.12); }
+.faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--olive-dark);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #F6E3CC;
+  color: var(--terracotta-dark);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.faq details[open] summary::after { content: "−"; background: var(--olive-dark); color: #fff; }
+.faq summary:hover { background: rgba(247, 239, 220, 0.5); }
+.faq details p {
+  margin: 0;
+  padding: 0 20px 16px;
+  font-size: 15px;
+  color: #4A4333;
+}
