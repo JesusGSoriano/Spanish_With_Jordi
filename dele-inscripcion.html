@@ -386,6 +386,7 @@
     <button type="button" class="lang-btn" data-lang="en">EN</button>
     <button type="button" class="lang-btn" data-lang="fr">FR</button>
     <button type="button" class="lang-btn" data-lang="it">IT</button>
+    <button type="button" class="lang-btn" data-lang="pt">PT</button>
   </div>
 
   <div class="wrap">
@@ -723,6 +724,58 @@
         dudasSubmit: `Invia`,
         dudasThanksTitle: `Grazie!`,
         dudasThanksText: `Ti rispondo il prima possibile.`,
+      },
+      pt: {
+        pageTitle: `Inscrição nos cursos DELE | Spanish with Jordi`,
+        backLink: `← Voltar aos cursos`,
+        h1: `Reserve a sua vaga`,
+        targetBadge: `🎯 Objetivo: prova de maio`,
+        lead: `Confira os detalhes do seu curso e conclua a sua inscrição com segurança.`,
+        a2Level: `Nível A2`,
+        b1Level: `Nível B1`,
+        b2Level: `Nível B2`,
+        c1Level: `Nível C1`,
+        a2Tagline: `Necessário para a sua cidadania`,
+        b1Tagline: `Domine as bases sem estresse`,
+        b2Tagline: `O salto definitivo para a fluência`,
+        c1Tagline: `O domínio total do espanhol`,
+        a2Schedule: `Terças e quintas, das 16h às 17h30 (horário de Madri)`,
+        b1Schedule: `Segundas e quartas, das 19h30 às 21h (horário de Madri)`,
+        b2Schedule: `Terças e quintas, das 17h30 às 19h (horário de Madri)`,
+        c1Schedule: `Horário a combinar com o grupo: me escreva e a gente ajusta`,
+        a2Price: `129€/mês`,
+        b1Price: `139€/mês`,
+        b2Price: `149€/mês`,
+        c1Price: `159€/mês`,
+        b1Duration: `De 1º de fevereiro a 19 de maio`,
+        liClases: `Aulas de 1h30 (gravadas caso você falte)`,
+        liTrucos: `Dicas diretas de examinador`,
+        liGrupos: `Grupos de 3 a 5 pessoas`,
+        liOnline: `100% online`,
+        a2Duration: `De 9 de março a 20 de maio`,
+        b2Duration: `De 2 de fevereiro a 20 de maio`,
+        c1Duration: `De fevereiro a maio`,
+        a2fBadge: `🎯 Objetivo: prova de março`,
+        a2fLevel: `A2 Express`,
+        a2fTagline: `Prepare-se a tempo para a prova de março`,
+        a2fSchedule: `Terças e quintas, das 16h30 às 17h30 (horário de Madri)`,
+        a2fDuration: `De 1º de dezembro a 4 de março<br>(as aulas de 24 e 31 de dezembro serão remarcadas para outro dia que combinarmos juntos)`,
+        a2fPrice: `99€/mês`,
+        a2fClases: `Aulas de 1 hora (gravadas caso você falte)`,
+        a2fOneOff: `ou 279€ em um único pagamento (você economiza 18€)`,
+        payBtn: `Quero me inscrever agora →`,
+        a2fPayMonthly: `Pagar 99€ por mês →`,
+        a2fPayOneOff: `Pagar 279€ em um único pagamento →`,
+        friendPromo: `👫 Vai vir com um amigo?<br>15€ de desconto no primeiro mês para cada um. <strong>É só me pedir o código.</strong>`,
+        noStripeNote: `Este nível é confirmado por WhatsApp ou e-mail. Me escreva aqui embaixo para reservar a sua vaga.`,
+        pickLevel: `Escolha um nível para continuar com o pagamento:`,
+        waBtn: `Fale comigo no WhatsApp`,
+        dudasLead: `Tem alguma dúvida antes de se inscrever? Escreva aqui e eu respondo o mais rápido possível.`,
+        dudaLabel: `Alguma dúvida?`,
+        dudaContactoLabel: `Número de WhatsApp ou e-mail para eu entrar em contato com você`,
+        dudasSubmit: `Enviar dúvida`,
+        dudasThanksTitle: `Obrigado!`,
+        dudasThanksText: `Respondo o mais rápido possível.`
       }
     };
 
@@ -773,7 +826,7 @@
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-      var supported = ['en', 'fr', 'it'];
+      var supported = ['en', 'fr', 'it', 'pt'];
       for (var i = 0; i < supported.length; i++) {
         if (browserLang.indexOf(supported[i]) === 0) return supported[i];
       }

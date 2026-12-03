@@ -505,6 +505,7 @@
     <button type="button" class="lang-btn" data-lang="en">EN</button>
     <button type="button" class="lang-btn" data-lang="fr">FR</button>
     <button type="button" class="lang-btn" data-lang="it">IT</button>
+    <button type="button" class="lang-btn" data-lang="pt">PT</button>
   </div>
 
   <div class="wrap">
@@ -844,6 +845,44 @@
         blogTitle: `Impara con il blog`,
         waBtn: `Scrivimi su WhatsApp`,
         footer: `© 2026 Spanish with Jordi`
+      },
+      pt: {
+        pageTitle: `Curso DELE online e aulas de espanhol | Spanish with Jordi`,
+        avatarAlt: `Jordi, professor de espanhol`,
+        h1: `O que você quer conquistar com o seu espanhol?`,
+        followers: `⭐ Mais de <strong>35.000 seguidores</strong> no TikTok e no Instagram`,
+        lead: `Escolha o seu caminho e eu preparo um plano sob medida para você.`,
+        febTitle: `DELE Março (A2)`,
+        febStart: `Já começamos: ainda há vagas!`,
+        febText: `Curso A2 Express para a prova de 5 de março de 2027. Ideal se você precisa do A2 para a cidadania espanhola.`,
+        mayTitle: `DELE Maio (A2 a C1)`,
+        mayStart: `As aulas começam em fevereiro (A2: 9 de março)`,
+        mayText: `Cursos de A2, B1, B2 e C1 para a prova de 22 de maio de 2027. Grupos pequenos e aulas ao vivo.`,
+        privTitle: `Aulas particulares`,
+        privStart: `Comece quando quiser`,
+        privText: `Aulas individuais por videochamada, para se preparar para o DELE ou melhorar o seu espanhol, no seu ritmo.`,
+        cardBtn: `Ver curso`,
+        privBtn: `Ver preços`,
+        convTitle: `Charlas de sobremesa`,
+        convStart: `Grupos em andamento: entre quando quiser`,
+        convText: `Grupos de conversação A2/B1 e B2/C1 para ganhar fluência e perder o medo de falar. Uma ou duas horas por semana.`,
+        convBtn: `Ver grupos`,
+        levelTest: `E se você não sabe o seu nível,<br class="br-narrow"> faça o teste grátis aqui`,
+        testiPassed: `Aprovado no DELE B2`,
+        testiGeneral: `Aulas de espanhol geral`,
+        testiWaitA2: `Aguardando o resultado do DELE A2`,
+        testiWaitB1: `Aguardando o resultado do DELE B1`,
+        testiWaitB2: `Aguardando o resultado do DELE B2`,
+        testiTitle: `O que dizem os meus alunos`,
+        blogAll: `Ver todos os artigos`,
+        blogPostTitle: `DELE 2027: fechas, plazos y cómo inscribirte`,
+        blogPost2Title: `DELE A2 para la nacionalidad española: guía completa 2027`,
+        blogPostText: `Todas as datas de 2027, qual delas combina com o seu nível e como se inscrever, passo a passo (em espanhol).`,
+        blogPost2Text: `Quem precisa, quem está isento, como é a prova, o CCSE e dicas de examinador para passar de primeira (em espanhol).`,
+        blogRead: `Ler →`,
+        blogTitle: `Aprenda com o blog`,
+        waBtn: `Fale comigo no WhatsApp`,
+        footer: `© 2026 Spanish with Jordi`
       }
     };
 
@@ -887,7 +926,7 @@
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-      var supported = ['en', 'fr', 'it'];
+      var supported = ['en', 'fr', 'it', 'pt'];
       for (var i = 0; i < supported.length; i++) {
         if (browserLang.indexOf(supported[i]) === 0) return supported[i];
       }

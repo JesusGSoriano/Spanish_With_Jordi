@@ -875,6 +875,7 @@
     <button type="button" class="lang-btn" data-lang="en">EN</button>
     <button type="button" class="lang-btn" data-lang="fr">FR</button>
     <button type="button" class="lang-btn" data-lang="it">IT</button>
+    <button type="button" class="lang-btn" data-lang="pt">PT</button>
   </div>
 
   <section class="hero">
@@ -1323,6 +1324,56 @@
         linkInscribirme: `Iscrivimi`,
         linkVolver: `Torna alla home`,
         footer: `© 2026 Spanish with Jordi · Preparazione DELE online`
+      },
+      pt: {
+        pageTitle: `Curso DELE A2 para a cidadania espanhola online | Spanish with Jordi`,
+        backLink: `← Voltar ao início`,
+        heroEyebrow: `Preparação oficial para o DELE`,
+        targetBadge: `🟢 Curso em andamento: ainda há vagas!`,
+        avatarAlt: `Jordi, professor de espanhol`,
+        heroH1: `Passe no DELE A2 em março!`,
+        heroLead: `Um curso para chegar bem preparado à prova de 5 de março. Ideal se você precisa do A2 para a cidadania espanhola.<br class="br-wide"> Aulas sempre ao vivo, gravadas caso você falte,<br class="br-wide"> e em grupos pequenos.`,
+        heroCta: `Reserve a sua vaga`,
+        cursosTitle: `O seu curso`,
+        cursosSubtitle: `Começamos em 1º de dezembro e ainda há vagas: você pode entrar agora. Todas as aulas são gravadas, então você recupera as que perdeu.`,
+        a2Price: `99€/mês`,
+        a2fOneOff: `ou 279€ em um único pagamento (você economiza 18€)`,
+        a2fLevel: `A2 Express`,
+        a2fTagline: `Prepare-se a tempo para a prova de março`,
+        a2fSchedule: `Terças e quintas, das 16h30 às 17h30 (horário de Madri)`,
+        a2fDuration: `De 1º de dezembro a 4 de março<br>(as aulas de 24 e 31 de dezembro serão remarcadas para outro dia que combinarmos juntos)`,
+        liClases: `Aulas de 1 hora (gravadas caso você falte)`,
+        liTrucos: `Dicas diretas de examinador`,
+        liGrupos: `Grupos de 3 a 5 pessoas`,
+        liOnline: `100% online`,
+        ctaInscribirme: `Quero me inscrever →`,
+        friendPromo: `👫 Vai vir com um amigo?<br>15€ de desconto no primeiro mês para cada um. <strong>É só me pedir o código.</strong>`,
+        levelTest: `Se você não sabe o seu nível,<br class="br-narrow"> faça o teste grátis aqui`,
+        examTitle: `Prova de março`,
+        febMonth: `Março de 2027`,
+        febDate: `5 de março`,
+        febLi1: `Gerais: A2`,
+        febLi2: `Inscrição para a prova até 20 de janeiro`,
+        examGuide: `Como me inscrevo na prova? Leia o guia passo a passo (em espanhol) →`,
+        examSource: `Datas e prazos segundo o calendário oficial do <a href="https://examenes.cervantes.es/es/dele/cuando" target="_blank" rel="noopener">Instituto Cervantes</a>.`,
+        testiWaitA2: `Aguardando o resultado do DELE A2`,
+        testiTitle: `O que dizem os meus alunos`,
+        aboutTitle: `Quem vai preparar você?`,
+        aboutP1: `Sou o Jordi, <strong>examinador oficial do DELE</strong> e apaixonado por idiomas desde sempre. Tenho o <strong>Mestrado em Ensino de Espanhol como Língua Estrangeira</strong> pela Universidad Internacional de Valencia e, antes disso, estudei Tradução e Mediação Interlinguística. Vivo cercado de idiomas há anos: além do espanhol, falo <strong>francês, catalão, italiano, inglês e português</strong>.`,
+        aboutP2: `Isso significa que não só conheço o idioma por dentro: também sei o que é se preparar para uma prova oficial, porque eu mesmo passei por isso em várias dessas línguas. Fiz parte de <strong>academias de prestígio em Valência</strong> e, como examinador oficial, conheço de perto <strong>o que a banca procura em cada prova</strong>.`,
+        aboutP3: `Compartilho essa mesma paixão por ensinar todos os dias na minha <strong>conta do TikTok e do Instagram</strong> (@spanish_with_jordi), com <strong>mais de 35.000 seguidores</strong>, onde ajudo <strong>estudantes do mundo todo</strong> a melhorar o espanhol e a se preparar para o DELE.`,
+        aboutP4: `Cada curso foi pensado para que você chegue à prova <strong>com segurança</strong>, e não só com gramática decorada. Ver meus alunos <strong>passarem no DELE</strong> depois de semanas de trabalho juntos é a parte da profissão que mais me realiza.`,
+        contactTitle: `Vamos conversar?`,
+        contactLead: `Ainda está em dúvida ou o horário não funciona para você?<br>Me conte o seu nível e a sua disponibilidade, e eu digo qual grupo combina mais com você, ou buscamos outras opções.<br><br>Você também pode me deixar qualquer outra dúvida<br class="br-wide"> e eu respondo rapidinho.`,
+        waBtn: `Fale comigo no WhatsApp`,
+        dudaLabel: `Alguma dúvida?`,
+        dudaContactoLabel: `Número de WhatsApp ou e-mail para eu entrar em contato com você`,
+        dudasSubmit: `Enviar dúvida`,
+        dudasThanksTitle: `Obrigado!`,
+        dudasThanksText: `Respondo o mais rápido possível.`,
+        linkInscribirme: `Inscrição`,
+        linkVolver: `Voltar ao início`,
+        footer: `© 2026 Spanish with Jordi · Preparação para o DELE online`
       }
     };
 
@@ -1362,7 +1413,7 @@
       var saved = localStorage.getItem('siteLang');
       if (saved) return saved;
       var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-      var supported = ['en', 'fr', 'it'];
+      var supported = ['en', 'fr', 'it', 'pt'];
       for (var i = 0; i < supported.length; i++) {
         if (browserLang.indexOf(supported[i]) === 0) return supported[i];
       }
