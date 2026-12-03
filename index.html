@@ -323,9 +323,17 @@
     font-size: 24px;
     margin: 0 0 22px;
   }
-  .blog-home .path-card {
-    max-width: 460px;
+  .blog-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-width: 940px;
     margin: 0 auto;
+  }
+  @media (min-width: 640px) {
+    .blog-cards { grid-template-columns: 1fr 1fr; }
+  }
+  .blog-home .path-card {
     text-decoration: none;
     color: inherit;
   }
@@ -605,12 +613,20 @@
 
     <div class="blog-home">
       <h2 data-i18n="blogTitle">Aprende con el blog</h2>
+      <div class="blog-cards">
+      <a class="path-card" href="blog/dele-a2-nacionalidad-espanola.html">
+        <span class="start-badge">DELE A2</span>
+        <h3>DELE A2 para la nacionalidad española: guía completa 2027</h3>
+        <p data-i18n="blogPost2Text">Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.</p>
+        <span class="read-more" data-i18n="blogRead">Leer →</span>
+      </a>
       <a class="path-card" href="blog/dele-2027-fechas-inscripcion.html">
         <span class="start-badge">DELE</span>
         <h3>DELE 2027: fechas, plazos y cómo inscribirte</h3>
         <p data-i18n="blogPostText">Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.</p>
         <span class="read-more" data-i18n="blogRead">Leer →</span>
       </a>
+      </div>
       <a class="all-posts" href="blog/" data-i18n="blogAll">Ver todos los artículos</a>
     </div>
 
@@ -707,6 +723,7 @@
         testiTitle: `Lo que dicen mis alumnos`,
         blogAll: `Ver todos los artículos`,
         blogPostText: `Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.`,
+        blogPost2Text: `Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.`,
         blogRead: `Leer →`,
         blogTitle: `Aprende con el blog`,
         waBtn: `Escríbeme por WhatsApp`,
@@ -742,6 +759,7 @@
         testiTitle: `What my students say`,
         blogAll: `See all articles`,
         blogPostText: `All the 2027 exam sessions, which date suits your level and how to register, step by step (in Spanish).`,
+        blogPost2Text: `Who needs it, who is exempt, what the exam is like, the CCSE and an examiner's tips to pass first time (in Spanish).`,
         blogRead: `Read →`,
         blogTitle: `Learn with the blog`,
         waBtn: `Message me on WhatsApp`,
@@ -777,6 +795,7 @@
         testiTitle: `Ce que disent mes élèves`,
         blogAll: `Voir tous les articles`,
         blogPostText: `Toutes les sessions 2027, la date qui convient à votre niveau et comment vous inscrire, étape par étape (en espagnol).`,
+        blogPost2Text: `Qui en a besoin, qui en est dispensé, comment se déroule l'examen, le CCSE et les conseils d'un examinateur pour réussir du premier coup (en espagnol).`,
         blogRead: `Lire →`,
         blogTitle: `Apprenez avec le blog`,
         waBtn: `Écrivez-moi sur WhatsApp`,
@@ -812,6 +831,7 @@
         testiTitle: `Cosa dicono i miei studenti`,
         blogAll: `Vedi tutti gli articoli`,
         blogPostText: `Tutte le sessioni del 2027, la data giusta per il tuo livello e come iscriverti, passo dopo passo (in spagnolo).`,
+        blogPost2Text: `Chi ne ha bisogno, chi è esente, com'è l'esame, il CCSE e i consigli di un esaminatore per superarlo al primo colpo (in spagnolo).`,
         blogRead: `Leggi →`,
         blogTitle: `Impara con il blog`,
         waBtn: `Scrivimi su WhatsApp`,
