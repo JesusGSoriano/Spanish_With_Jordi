@@ -558,6 +558,6 @@ article h2[id] { scroll-margin-top: 16px; }
   padding: 5px 12px;
 }
 .lang-switch a:hover { border-color: var(--olive-dark); }
-.post-card .tag.en, .post-card .tag.fr, .post-card .tag.it { background: var(--terracotta-dark); }
+.post-card .tag.en, .post-card .tag.fr, .post-card .tag.it, .post-card .tag.pt { background: var(--terracotta-dark); }
 .lang-switch a + a { margin-left: 6px; }
 .lang-switch a { margin-bottom: 6px; }
