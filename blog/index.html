@@ -15,80 +15,96 @@
 <meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="blog.css?v=11">
+<link rel="stylesheet" href="blog.css?v=12">
 </head>
 <body>
 
   <div class="wrap">
-    <a class="back" href="../">← Volver al inicio</a>
+    <a class="back" href="../" id="backLink">← Volver al inicio</a>
 
     <header class="blog-hero">
       <div class="avatar-frame"><img src="jordi-blog.png" alt="Jordi, profesor de español"></div>
       <h1>Blog de Spanish with Jordi</h1>
-      <p>Consejos de un examinador para aprobar el DELE y hablar español con confianza.</p>
+      <p id="heroText">Consejos de un examinador para aprobar el DELE y hablar español con confianza.</p>
     </header>
 
+    <div class="lang-picker">
+      <p class="lang-picker-label" id="pickLabel">Lee el blog en</p>
+      <div class="seg" role="radiogroup" aria-labelledby="pickLabel">
+        <span class="seg-thumb" aria-hidden="true"></span>
+        <button type="button" role="radio" data-lang="es" aria-checked="true"><b>ES</b><small>Español</small></button>
+        <button type="button" role="radio" data-lang="en" aria-checked="false"><b>EN</b><small>English</small></button>
+        <button type="button" role="radio" data-lang="fr" aria-checked="false"><b>FR</b><small>Français</small></button>
+        <button type="button" role="radio" data-lang="it" aria-checked="false"><b>IT</b><small>Italiano</small></button>
+        <button type="button" role="radio" data-lang="pt" aria-checked="false"><b>PT</b><small>Português</small></button>
+      </div>
+    </div>
+
     <div class="posts">
-      <a class="post-card" href="dele-a2-nacionalidad-espanola.html">
-        <span class="tag">DELE A2</span>
-        <h2>DELE A2 para la nacionalidad española: guía completa 2027</h2>
-        <p>Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.</p>
-        <span class="read">Leer →</span>
-      </a>
-      <a class="post-card" href="dele-2027-fechas-inscripcion.html">
-        <span class="tag">DELE</span>
-        <h2>DELE 2027: fechas, plazos y cómo inscribirte</h2>
-        <p>Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.</p>
-        <span class="read">Leer →</span>
-      </a>
-      <a class="post-card" href="en/dele-a2-spanish-citizenship.html" lang="en">
-        <span class="tag en">In English</span>
-        <h2>DELE A2 for Spanish citizenship: the complete 2027 guide</h2>
-        <p>Who needs it, who is exempt, what the exam is like, the CCSE and an examiner's tips to pass first time.</p>
-        <span class="read">Read →</span>
-      </a>
-      <a class="post-card" href="en/dele-2027-dates-registration.html" lang="en">
-        <span class="tag en">In English</span>
-        <h2>DELE 2027: exam dates, deadlines and how to register</h2>
-        <p>All the 2027 exam sessions, which date suits your level and how to register, step by step.</p>
-        <span class="read">Read →</span>
-      </a>
-      <a class="post-card" href="fr/dele-a2-nationalite-espagnole.html" lang="fr">
-        <span class="tag fr">En français</span>
-        <h2>DELE A2 pour la nationalité espagnole : le guide complet 2027</h2>
-        <p>Qui doit le passer, qui en est dispensé, comment se déroule l'examen, le CCSE et les conseils d'un examinateur pour réussir du premier coup.</p>
-        <span class="read">Lire →</span>
-      </a>
-      <a class="post-card" href="fr/dele-2027-dates-inscription.html" lang="fr">
-        <span class="tag fr">En français</span>
-        <h2>DELE 2027 : dates, délais et comment s'inscrire</h2>
-        <p>Toutes les sessions de 2027, la date qui convient à votre niveau et comment vous inscrire, étape par étape.</p>
-        <span class="read">Lire →</span>
-      </a>
-      <a class="post-card" href="it/dele-a2-cittadinanza-spagnola.html" lang="it">
-        <span class="tag it">In italiano</span>
-        <h2>DELE A2 per la cittadinanza spagnola: la guida completa 2027</h2>
-        <p>Chi deve farlo, chi è esente, com'è l'esame, il CCSE e i consigli di un esaminatore per superarlo al primo colpo.</p>
-        <span class="read">Leggi →</span>
-      </a>
-      <a class="post-card" href="it/dele-2027-date-iscrizione.html" lang="it">
-        <span class="tag it">In italiano</span>
-        <h2>DELE 2027: date, scadenze e come iscriversi</h2>
-        <p>Tutte le sessioni del 2027, la data giusta per il tuo livello e come iscriverti, passo dopo passo.</p>
-        <span class="read">Leggi →</span>
-      </a>
-      <a class="post-card" href="pt/dele-a2-cidadania-espanhola.html" lang="pt-BR">
-        <span class="tag pt">Em português</span>
-        <h2>DELE A2 para a cidadania espanhola: guia completo 2027</h2>
-        <p>Quem precisa, quem está dispensado, como é a prova, o CCSE e dicas de examinador para passar de primeira.</p>
-        <span class="read">Ler →</span>
-      </a>
-      <a class="post-card" href="pt/dele-2027-datas-inscricao.html" lang="pt-BR">
-        <span class="tag pt">Em português</span>
-        <h2>DELE 2027: datas, prazos e como se inscrever</h2>
-        <p>Todas as datas de 2027, qual delas combina com o seu nível e como se inscrever, passo a passo.</p>
-        <span class="read">Ler →</span>
-      </a>
+      <div class="post-stack" data-post="a2">
+        <a class="post-card on" data-lang="es" lang="es" href="dele-a2-nacionalidad-espanola.html">
+          <span class="card-top"><span class="tag">DELE A2</span><span class="card-num">01</span></span>
+          <h2>DELE A2 para la nacionalidad española: guía completa 2027</h2>
+          <p>Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.</p>
+          <span class="read">Leer →</span>
+        </a>
+        <a class="post-card" data-lang="en" lang="en" href="en/dele-a2-spanish-citizenship.html">
+          <span class="card-top"><span class="tag">DELE A2</span><span class="card-num">01</span></span>
+          <h2>DELE A2 for Spanish citizenship: the complete 2027 guide</h2>
+          <p>Who needs it, who is exempt, what the exam is like, the CCSE and an examiner's tips to pass first time.</p>
+          <span class="read">Read →</span>
+        </a>
+        <a class="post-card" data-lang="fr" lang="fr" href="fr/dele-a2-nationalite-espagnole.html">
+          <span class="card-top"><span class="tag">DELE A2</span><span class="card-num">01</span></span>
+          <h2>DELE A2 pour la nationalité espagnole : le guide complet 2027</h2>
+          <p>Qui doit le passer, qui en est dispensé, comment se déroule l'examen, le CCSE et les conseils d'un examinateur pour réussir du premier coup.</p>
+          <span class="read">Lire →</span>
+        </a>
+        <a class="post-card" data-lang="it" lang="it" href="it/dele-a2-cittadinanza-spagnola.html">
+          <span class="card-top"><span class="tag">DELE A2</span><span class="card-num">01</span></span>
+          <h2>DELE A2 per la cittadinanza spagnola: la guida completa 2027</h2>
+          <p>Chi deve farlo, chi è esente, com'è l'esame, il CCSE e i consigli di un esaminatore per superarlo al primo colpo.</p>
+          <span class="read">Leggi →</span>
+        </a>
+        <a class="post-card" data-lang="pt" lang="pt-BR" href="pt/dele-a2-cidadania-espanhola.html">
+          <span class="card-top"><span class="tag">DELE A2</span><span class="card-num">01</span></span>
+          <h2>DELE A2 para a cidadania espanhola: guia completo 2027</h2>
+          <p>Quem precisa, quem está dispensado, como é a prova, o CCSE e dicas de examinador para passar de primeira.</p>
+          <span class="read">Ler →</span>
+        </a>
+      </div>
+      <div class="post-stack" data-post="d27">
+        <a class="post-card on" data-lang="es" lang="es" href="dele-2027-fechas-inscripcion.html">
+          <span class="card-top"><span class="tag">DELE 2027</span><span class="card-num">02</span></span>
+          <h2>DELE 2027: fechas, plazos y cómo inscribirte</h2>
+          <p>Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.</p>
+          <span class="read">Leer →</span>
+        </a>
+        <a class="post-card" data-lang="en" lang="en" href="en/dele-2027-dates-registration.html">
+          <span class="card-top"><span class="tag">DELE 2027</span><span class="card-num">02</span></span>
+          <h2>DELE 2027: exam dates, deadlines and how to register</h2>
+          <p>All the 2027 exam sessions, which date suits your level and how to register, step by step.</p>
+          <span class="read">Read →</span>
+        </a>
+        <a class="post-card" data-lang="fr" lang="fr" href="fr/dele-2027-dates-inscription.html">
+          <span class="card-top"><span class="tag">DELE 2027</span><span class="card-num">02</span></span>
+          <h2>DELE 2027 : dates, délais et comment s'inscrire</h2>
+          <p>Toutes les sessions de 2027, la date qui convient à votre niveau et comment vous inscrire, étape par étape.</p>
+          <span class="read">Lire →</span>
+        </a>
+        <a class="post-card" data-lang="it" lang="it" href="it/dele-2027-date-iscrizione.html">
+          <span class="card-top"><span class="tag">DELE 2027</span><span class="card-num">02</span></span>
+          <h2>DELE 2027: date, scadenze e come iscriversi</h2>
+          <p>Tutte le sessioni del 2027, la data giusta per il tuo livello e come iscriverti, passo dopo passo.</p>
+          <span class="read">Leggi →</span>
+        </a>
+        <a class="post-card" data-lang="pt" lang="pt-BR" href="pt/dele-2027-datas-inscricao.html">
+          <span class="card-top"><span class="tag">DELE 2027</span><span class="card-num">02</span></span>
+          <h2>DELE 2027: datas, prazos e como se inscrever</h2>
+          <p>Todas as datas de 2027, qual delas combina com o seu nível e como se inscrever, passo a passo.</p>
+          <span class="read">Ler →</span>
+        </a>
+      </div>
     </div>
   </div>
 
@@ -99,6 +115,64 @@
   <a class="wa-float" href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20clases%20%3A%29" target="_blank" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
+
+  <script>
+    (function () {
+      var T = {
+        es: { back: '← Volver al inicio', hero: 'Consejos de un examinador para aprobar el DELE y hablar español con confianza.', pick: 'Lee el blog en' },
+        en: { back: '← Back to home', hero: 'Tips from an examiner to pass the DELE and speak Spanish with confidence.', pick: 'Read the blog in' },
+        fr: { back: '← Retour à l\'accueil', hero: 'Les conseils d\'un examinateur pour réussir le DELE et parler espagnol avec assurance.', pick: 'Lire le blog en' },
+        it: { back: '← Torna alla home', hero: 'I consigli di un esaminatore per superare il DELE e parlare spagnolo con sicurezza.', pick: 'Leggi il blog in' },
+        pt: { back: '← Voltar ao início', hero: 'Dicas de um examinador para passar no DELE e falar espanhol com confiança.', pick: 'Leia o blog em' }
+      };
+      var order = ['es', 'en', 'fr', 'it', 'pt'];
+      var seg = document.querySelector('.seg');
+      var btns = seg.querySelectorAll('button');
+
+      function setLang(lang, animate) {
+        var i = order.indexOf(lang);
+        if (i < 0) { lang = 'es'; i = 0; }
+        seg.style.setProperty('--i', i);
+        btns.forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
+        document.querySelectorAll('.post-stack').forEach(function (stack) {
+          stack.querySelectorAll('.post-card').forEach(function (card) {
+            var on = card.getAttribute('data-lang') === lang;
+            card.classList.toggle('on', on);
+            if (on && animate) { card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap'); }
+          });
+        });
+        document.getElementById('backLink').textContent = T[lang].back;
+        document.getElementById('heroText').textContent = T[lang].hero;
+        document.getElementById('pickLabel').textContent = T[lang].pick;
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+      }
+
+      btns.forEach(function (b, i) {
+        b.addEventListener('click', function () {
+          var lang = b.getAttribute('data-lang');
+          try { localStorage.setItem('siteLang', lang); } catch (e) {}
+          setLang(lang, true);
+        });
+        b.addEventListener('keydown', function (e) {
+          var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (!d) return;
+          var n = btns[(i + d + btns.length) % btns.length];
+          n.focus(); n.click();
+        });
+      });
+
+      function detect() {
+        if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return 'es';
+        var saved = null;
+        try { saved = localStorage.getItem('siteLang'); } catch (e) {}
+        if (saved) return saved;
+        var b = (navigator.language || '').toLowerCase();
+        for (var k = 1; k < order.length; k++) if (b.indexOf(order[k]) === 0) return order[k];
+        return 'es';
+      }
+      setLang(detect(), false);
+    })();
+  </script>
 
 </body>
 </html>
