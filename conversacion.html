@@ -982,6 +982,16 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .faq-sec { padding: 48px 20px 44px; }
+  .faq-list { max-width: 720px; margin: 26px auto 0; display: grid; gap: 12px; }
+  .faq-list details { background: #fff; border: 1px solid rgba(90, 63, 40, 0.12); border-radius: 14px; padding: 0 20px; box-shadow: 0 2px 8px rgba(90, 63, 40, 0.06); transition: box-shadow 0.2s; }
+  .faq-list details[open] { box-shadow: 0 6px 18px rgba(90, 63, 40, 0.12); }
+  .faq-list summary { list-style: none; cursor: pointer; padding: 17px 38px 17px 0; font-weight: 700; color: #40492A; position: relative; line-height: 1.4; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; border-radius: 50%; background: #EFE1BE; color: #B5691F; font-size: 18px; line-height: 26px; text-align: center; transition: transform 0.25s; }
+  .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  .faq-list details p { margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: #5A5340; text-align: left; }
+  .faq-list details p a { color: #B5691F; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -1197,6 +1207,24 @@
     </div>
   </div>
 
+  <section class="faq-sec" id="preguntas">
+    <div class="wrap">
+      <div class="section-title">
+        <h2 data-i18n="faqTitle">Preguntas frecuentes</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="faq-list">
+        <details><summary data-i18n="faq1Q">¿Por dónde son las clases?</summary><p data-i18n-html="faq1A">Por <strong>Google Meet</strong>. Puedes conectarte desde el ordenador, la tablet o el móvil: solo necesitas una buena conexión a internet.</p></details>
+        <details><summary data-i18n="faq2Q">¿Se graban las clases?</summary><p data-i18n-html="faq2A">No. Son conversaciones en directo y sin grabar, para que hables con confianza y sin miedo a equivocarte.</p></details>
+        <details><summary data-i18n="faq3Q">¿Y si un día no puedo ir?</summary><p data-i18n-html="faq3A">No pasa nada: cada semana hay un tema nuevo, así que la semana siguiente sigues sin problema.</p></details>
+        <details><summary data-i18n="faq4Q">¿Cómo se paga?</summary><p data-i18n-html="faq4A">Con una <strong>suscripción mensual</strong>: te apuntas con tarjeta y el pago se cobra automáticamente cada mes.</p></details>
+        <details><summary data-i18n="faq5Q">¿Puedo dejarlo cuando quiera?</summary><p data-i18n-html="faq5A">Sí, no hay permanencia. Solo tienes que cancelar la suscripción antes del siguiente cobro.</p></details>
+        <details><summary data-i18n="faq6Q">¿Tengo que comprar libros o material?</summary><p data-i18n-html="faq6A">No. Todo el material está incluido en el precio.</p></details>
+        <details><summary data-i18n="faq7Q">¿Cómo sé si el grupo es de mi nivel?</summary><p data-i18n-html="faq7A">El grupo es para los niveles <strong>A2 y B1</strong>. Si no lo tienes claro, haz la <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">prueba de nivel gratis</a> o <a href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20me%20gustar%C3%ADa%20hacer%20la%20videollamada%20gratis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">escríbeme por WhatsApp</a> y hacemos una <strong>videollamada de 15 minutos, gratis y sin compromiso</strong>. Así te digo si el grupo es para ti.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="about">
     <div class="wrap about-grid">
       <img class="about-avatar" src="jordi_preview.jpg" alt="Jordi, profesor de español" data-i18n-attr-alt="avatarAlt">
@@ -1383,6 +1411,21 @@
 
     var translations = {
       es: {
+        faqTitle: `Preguntas frecuentes`,
+        faq1Q: `¿Por dónde son las clases?`,
+        faq1A: `Por <strong>Google Meet</strong>. Puedes conectarte desde el ordenador, la tablet o el móvil: solo necesitas una buena conexión a internet.`,
+        faq2Q: `¿Se graban las clases?`,
+        faq2A: `No. Son conversaciones en directo y sin grabar, para que hables con confianza y sin miedo a equivocarte.`,
+        faq3Q: `¿Y si un día no puedo ir?`,
+        faq3A: `No pasa nada: cada semana hay un tema nuevo, así que la semana siguiente sigues sin problema.`,
+        faq4Q: `¿Cómo se paga?`,
+        faq4A: `Con una <strong>suscripción mensual</strong>: te apuntas con tarjeta y el pago se cobra automáticamente cada mes.`,
+        faq5Q: `¿Puedo dejarlo cuando quiera?`,
+        faq5A: `Sí, no hay permanencia. Solo tienes que cancelar la suscripción antes del siguiente cobro.`,
+        faq6Q: `¿Tengo que comprar libros o material?`,
+        faq6A: `No. Todo el material está incluido en el precio.`,
+        faq7Q: `¿Cómo sé si el grupo es de mi nivel?`,
+        faq7A: `El grupo es para los niveles <strong>A2 y B1</strong>. Si no lo tienes claro, haz la <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">prueba de nivel gratis</a> o <a href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20me%20gustar%C3%ADa%20hacer%20la%20videollamada%20gratis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">escríbeme por WhatsApp</a> y hacemos una <strong>videollamada de 15 minutos, gratis y sin compromiso</strong>. Así te digo si el grupo es para ti.`,
         legalNotice: `Aviso legal`,
         privacyLink: `Privacidad`,
         consentText: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.`,
@@ -1477,6 +1520,21 @@
         footer: `© 2026 Spanish with Jordi · Español conversacional online`
       },
       en: {
+        faqTitle: `Frequently asked questions`,
+        faq1Q: `Where do the classes take place?`,
+        faq1A: `On <strong>Google Meet</strong>. You can join from your computer, tablet or phone: all you need is a good internet connection.`,
+        faq2Q: `Are the classes recorded?`,
+        faq2A: `No. They're live conversations and they aren't recorded, so you can speak with confidence and without worrying about making mistakes.`,
+        faq3Q: `What if I can't make it one week?`,
+        faq3A: `No problem: there's a new topic every week, so you can simply pick up again the following week.`,
+        faq4Q: `How do I pay?`,
+        faq4A: `With a <strong>monthly subscription</strong>: you sign up with your card and the payment is taken automatically each month.`,
+        faq5Q: `Can I stop whenever I want?`,
+        faq5A: `Yes, there's no minimum commitment. Just cancel your subscription before the next payment.`,
+        faq6Q: `Do I need to buy books or materials?`,
+        faq6A: `No. All materials are included in the price.`,
+        faq7Q: `How do I know if the group is my level?`,
+        faq7A: `The group is for <strong>A2 and B1</strong> levels. If you're not sure, take the <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">free level test</a> or <a href="https://wa.me/34656679262?text=Hi%20Jordi%2C%20I%27d%20like%20to%20book%20the%20free%2015-minute%20video%20call%20%3A%29" target="_blank" rel="noopener">message me on WhatsApp</a> and we'll have a <strong>free 15-minute video call, with no commitment</strong>. I'll tell you whether the group is right for you.`,
         legalNotice: `Legal notice`,
         privacyLink: `Privacy`,
         consentText: `I have read and accept the <a href="privacidad.html" target="_blank">privacy policy</a> (in Spanish): I will only use your details to reply to you.`,
@@ -1571,6 +1629,21 @@
         footer: `© 2026 Spanish with Jordi · Online conversational Spanish`
       },
       fr: {
+        faqTitle: `Questions fréquentes`,
+        faq1Q: `Où se déroulent les cours ?`,
+        faq1A: `Sur <strong>Google Meet</strong>. Tu peux te connecter depuis ton ordinateur, ta tablette ou ton téléphone : il te faut juste une bonne connexion internet.`,
+        faq2Q: `Les cours sont-ils enregistrés ?`,
+        faq2A: `Non. Ce sont des conversations en direct, sans enregistrement, pour que tu parles en confiance, sans avoir peur de te tromper.`,
+        faq3Q: `Et si je ne peux pas venir une semaine ?`,
+        faq3A: `Pas de souci : chaque semaine, il y a un nouveau thème, donc tu reprends tranquillement la semaine suivante.`,
+        faq4Q: `Comment se fait le paiement ?`,
+        faq4A: `Par <strong>abonnement mensuel</strong> : tu t'inscris avec ta carte et le paiement est prélevé automatiquement chaque mois.`,
+        faq5Q: `Est-ce que je peux arrêter quand je veux ?`,
+        faq5A: `Oui, sans engagement. Il suffit d'annuler ton abonnement avant le prochain prélèvement.`,
+        faq6Q: `Est-ce que je dois acheter des livres ou du matériel ?`,
+        faq6A: `Non. Tout le matériel est inclus dans le prix.`,
+        faq7Q: `Comment savoir si le groupe est de mon niveau ?`,
+        faq7A: `Le groupe est pour les niveaux <strong>A2 et B1</strong>. Si tu as un doute, fais le <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">test de niveau gratuit</a> ou <a href="https://wa.me/34656679262?text=Bonjour%20Jordi%2C%20j%27aimerais%20faire%20l%27appel%20vid%C3%A9o%20gratuit%20de%2015%20minutes%20%3A%29" target="_blank" rel="noopener">écris-moi sur WhatsApp</a> et on fait un <strong>appel vidéo de 15 minutes, gratuit et sans engagement</strong>. Je te dirai si le groupe est fait pour toi.`,
         legalNotice: `Mentions légales`,
         privacyLink: `Confidentialité`,
         consentText: `J'ai lu et j'accepte la <a href="privacidad.html" target="_blank">politique de confidentialité</a> (en espagnol) : je n'utiliserai tes données que pour te répondre.`,
@@ -1665,6 +1738,21 @@
         footer: `© 2026 Spanish with Jordi · Espagnol conversationnel en ligne`
       },
       it: {
+        faqTitle: `Domande frequenti`,
+        faq1Q: `Dove si svolgono le lezioni?`,
+        faq1A: `Su <strong>Google Meet</strong>. Puoi collegarti dal computer, dal tablet o dal telefono: ti serve solo una buona connessione a internet.`,
+        faq2Q: `Le lezioni vengono registrate?`,
+        faq2A: `No. Sono conversazioni dal vivo e non registrate, così puoi parlare con fiducia e senza paura di sbagliare.`,
+        faq3Q: `E se una settimana non posso venire?`,
+        faq3A: `Nessun problema: ogni settimana c'è un tema nuovo, quindi la settimana dopo riprendi senza difficoltà.`,
+        faq4Q: `Come si paga?`,
+        faq4A: `Con un <strong>abbonamento mensile</strong>: ti iscrivi con la carta e il pagamento viene addebitato automaticamente ogni mese.`,
+        faq5Q: `Posso smettere quando voglio?`,
+        faq5A: `Sì, senza vincoli. Basta disdire l'abbonamento prima del pagamento successivo.`,
+        faq6Q: `Devo comprare libri o materiale?`,
+        faq6A: `No. Tutto il materiale è incluso nel prezzo.`,
+        faq7Q: `Come faccio a sapere se il gruppo è del mio livello?`,
+        faq7A: `Il gruppo è per i livelli <strong>A2 e B1</strong>. Se hai dubbi, fai il <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">test di livello gratuito</a> oppure <a href="https://wa.me/34656679262?text=Ciao%20Jordi%2C%20vorrei%20fare%20la%20videochiamata%20gratuita%20di%2015%20minuti%20%3A%29" target="_blank" rel="noopener">scrivimi su WhatsApp</a> e facciamo una <strong>videochiamata di 15 minuti, gratuita e senza impegno</strong>. Così ti dico se il gruppo fa per te.`,
         legalNotice: `Note legali`,
         privacyLink: `Privacy`,
         consentText: `Ho letto e accetto l'<a href="privacidad.html" target="_blank">informativa sulla privacy</a> (in spagnolo): userò i tuoi dati solo per risponderti.`,
@@ -1759,6 +1847,21 @@
         footer: `© 2026 Spanish with Jordi · Spagnolo conversazionale online`
       },
       pt: {
+        faqTitle: `Perguntas frequentes`,
+        faq1Q: `Onde são as aulas?`,
+        faq1A: `No <strong>Google Meet</strong>. Você pode entrar pelo computador, tablet ou celular: só precisa de uma boa conexão à internet.`,
+        faq2Q: `As aulas são gravadas?`,
+        faq2A: `Não. São conversas ao vivo e sem gravação, para você falar com confiança e sem medo de errar.`,
+        faq3Q: `E se eu não puder ir em uma semana?`,
+        faq3A: `Sem problema: toda semana tem um tema novo, então na semana seguinte você continua normalmente.`,
+        faq4Q: `Como é o pagamento?`,
+        faq4A: `Por <strong>assinatura mensal</strong>: você se inscreve com o cartão e o pagamento é cobrado automaticamente todo mês.`,
+        faq5Q: `Posso desistir quando quiser?`,
+        faq5A: `Pode, não há fidelidade. É só cancelar a assinatura antes da próxima cobrança.`,
+        faq6Q: `Preciso comprar livros ou material?`,
+        faq6A: `Não. Todo o material está incluído no preço.`,
+        faq7Q: `Como sei se o grupo é do meu nível?`,
+        faq7A: `O grupo é para os níveis <strong>A2 e B1</strong>. Se tiver dúvidas, faça o <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">teste de nível grátis</a> ou <a href="https://wa.me/34656679262?text=Ol%C3%A1%20Jordi%2C%20quero%20fazer%20a%20videochamada%20gr%C3%A1tis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">me chame no WhatsApp</a> e fazemos uma <strong>videochamada de 15 minutos, grátis e sem compromisso</strong>. Assim eu te digo se o grupo é para você.`,
         legalNotice: `Aviso legal`,
         privacyLink: `Privacidade`,
         consentText: `Li e aceito a <a href="privacidad.html" target="_blank">política de privacidade</a> (em espanhol): só vou usar os seus dados para responder a você.`,
