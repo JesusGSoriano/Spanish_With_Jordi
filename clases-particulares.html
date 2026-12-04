@@ -380,6 +380,12 @@
     text-decoration: underline;
   }
 </style>
+<style>
+  .dudas-form .consent, .consent { display: flex; font-weight: 400; gap: 9px; align-items: flex-start; text-align: left; font-size: 13px; line-height: 1.45; margin: 2px 0 14px; cursor: pointer; }
+  .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
+  .consent a { color: inherit; text-decoration: underline; }
+  .legal-links a { color: inherit; }
+</style>
 </head>
 <body>
 
@@ -469,6 +475,7 @@
         <label for="dudaContacto" data-i18n="dudaContactoLabel">Número de WhatsApp o email para contactar contigo</label>
         <input type="text" id="dudaContacto" required>
       </div>
+      <label class="consent"><input type="checkbox" required> <span data-i18n-html="consentText">He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.</span></label>
       <button type="submit" class="dudas-submit" data-i18n="dudasSubmit">Enviar duda</button>
     </form>
 
@@ -495,6 +502,7 @@
 
   <footer class="legal">
     <span data-i18n="footer">© 2026 Spanish with Jordi · Clases particulares online</span>
+    <span class="legal-links">· <a href="aviso-legal.html" data-i18n="legalNotice">Aviso legal</a> · <a href="privacidad.html" data-i18n="privacyLink">Privacidad</a></span>
   </footer>
 
   <a class="wa-float" href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20clases%20%3A%29" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -514,6 +522,9 @@
 
     var translations = {
       es: {
+        legalNotice: `Aviso legal`,
+        privacyLink: `Privacidad`,
+        consentText: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.`,
         pageTitle: `Clases particulares de español online | Spanish with Jordi`,
         backLink: `← Volver al inicio`,
         avatarAlt: `Jordi, profesor de español`,
@@ -543,6 +554,9 @@
         footer: `© 2026 Spanish with Jordi · Clases particulares online`
       },
       en: {
+        legalNotice: `Legal notice`,
+        privacyLink: `Privacy`,
+        consentText: `I have read and accept the <a href="privacidad.html" target="_blank">privacy policy</a> (in Spanish): I will only use your details to reply to you.`,
         pageTitle: `Online private Spanish lessons | Spanish with Jordi`,
         backLink: `← Back home`,
         avatarAlt: `Jordi, Spanish teacher`,
@@ -572,6 +586,9 @@
         footer: `© 2026 Spanish with Jordi · Online private lessons`
       },
       fr: {
+        legalNotice: `Mentions légales`,
+        privacyLink: `Confidentialité`,
+        consentText: `J'ai lu et j'accepte la <a href="privacidad.html" target="_blank">politique de confidentialité</a> (en espagnol) : je n'utiliserai tes données que pour te répondre.`,
         pageTitle: `Cours particuliers d'espagnol en ligne | Spanish with Jordi`,
         backLink: `← Retour à l'accueil`,
         avatarAlt: `Jordi, professeur d'espagnol`,
@@ -601,6 +618,9 @@
         footer: `© 2026 Spanish with Jordi · Cours particuliers en ligne`
       },
       it: {
+        legalNotice: `Note legali`,
+        privacyLink: `Privacy`,
+        consentText: `Ho letto e accetto l'<a href="privacidad.html" target="_blank">informativa sulla privacy</a> (in spagnolo): userò i tuoi dati solo per risponderti.`,
         pageTitle: `Lezioni private di spagnolo online | Spanish with Jordi`,
         backLink: `← Torna alla home`,
         avatarAlt: `Jordi, insegnante di spagnolo`,

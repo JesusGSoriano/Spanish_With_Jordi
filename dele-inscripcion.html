@@ -378,6 +378,12 @@
     text-decoration: underline;
   }
 </style>
+<style>
+  .dudas-form .consent, .consent { display: flex; font-weight: 400; gap: 9px; align-items: flex-start; text-align: left; font-size: 13px; line-height: 1.45; margin: 2px 0 14px; cursor: pointer; }
+  .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
+  .consent a { color: inherit; text-decoration: underline; }
+  .legal-links a { color: inherit; }
+</style>
 </head>
 <body>
 
@@ -442,6 +448,7 @@
           <label for="dudaContacto" data-i18n="dudaContactoLabel">Número de WhatsApp o email para contactar contigo</label>
           <input type="text" id="dudaContacto" required>
         </div>
+        <label class="consent"><input type="checkbox" required> <span data-i18n-html="consentText">He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.</span></label>
         <button type="submit" class="dudas-submit" data-i18n="dudasSubmit">Enviar duda</button>
       </form>
 
@@ -454,6 +461,7 @@
 
   <footer class="legal">
     <span>© 2026 Spanish with Jordi</span>
+    <span class="legal-links">· <a href="aviso-legal.html" data-i18n="legalNotice">Aviso legal</a> · <a href="privacidad.html" data-i18n="privacyLink">Privacidad</a></span>
   </footer>
 
   <a class="wa-float" href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20clases%20%3A%29" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -518,6 +526,9 @@
 
     var translations = {
       es: {
+        legalNotice: `Aviso legal`,
+        privacyLink: `Privacidad`,
+        consentText: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.`,
         pageTitle: `Inscripción a los cursos DELE | Spanish with Jordi`,
         backLink: `← Volver a los cursos`,
         h1: `Reserva tu plaza`,
@@ -570,6 +581,9 @@
         dudasThanksText: `Te contesto lo antes posible.`,
       },
       en: {
+        legalNotice: `Legal notice`,
+        privacyLink: `Privacy`,
+        consentText: `I have read and accept the <a href="privacidad.html" target="_blank">privacy policy</a> (in Spanish): I will only use your details to reply to you.`,
         pageTitle: `Enroll in DELE courses | Spanish with Jordi`,
         backLink: `← Back to courses`,
         h1: `Reserve your spot`,
@@ -622,6 +636,9 @@
         dudasThanksText: `I'll get back to you as soon as possible.`,
       },
       fr: {
+        legalNotice: `Mentions légales`,
+        privacyLink: `Confidentialité`,
+        consentText: `J'ai lu et j'accepte la <a href="privacidad.html" target="_blank">politique de confidentialité</a> (en espagnol) : je n'utiliserai tes données que pour te répondre.`,
         pageTitle: `Inscription aux cours DELE | Spanish with Jordi`,
         backLink: `← Retour aux cours`,
         h1: `Réservez votre place`,
@@ -674,6 +691,9 @@
         dudasThanksText: `Je vous réponds dès que possible.`,
       },
       it: {
+        legalNotice: `Note legali`,
+        privacyLink: `Privacy`,
+        consentText: `Ho letto e accetto l'<a href="privacidad.html" target="_blank">informativa sulla privacy</a> (in spagnolo): userò i tuoi dati solo per risponderti.`,
         pageTitle: `Iscrizione ai corsi DELE | Spanish with Jordi`,
         backLink: `← Torna ai corsi`,
         h1: `Prenota il tuo posto`,
@@ -726,6 +746,9 @@
         dudasThanksText: `Ti rispondo il prima possibile.`,
       },
       pt: {
+        legalNotice: `Aviso legal`,
+        privacyLink: `Privacidade`,
+        consentText: `Li e aceito a <a href="privacidad.html" target="_blank">política de privacidade</a> (em espanhol): só vou usar os seus dados para responder a você.`,
         pageTitle: `Inscrição nos cursos DELE | Spanish with Jordi`,
         backLink: `← Voltar aos cursos`,
         h1: `Reserve a sua vaga`,

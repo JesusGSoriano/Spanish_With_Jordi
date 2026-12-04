@@ -497,6 +497,12 @@
   }
 }
 </script>
+<style>
+  .dudas-form .consent, .consent { display: flex; font-weight: 400; gap: 9px; align-items: flex-start; text-align: left; font-size: 13px; line-height: 1.45; margin: 2px 0 14px; cursor: pointer; }
+  .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
+  .consent a { color: inherit; text-decoration: underline; }
+  .legal-links a { color: inherit; }
+</style>
 </head>
 <body>
 
@@ -641,6 +647,7 @@
 
   <footer class="legal">
     <span data-i18n="footer">© 2026 Spanish with Jordi</span>
+    <span class="legal-links">· <a href="aviso-legal.html" data-i18n="legalNotice">Aviso legal</a> · <a href="privacidad.html" data-i18n="privacyLink">Privacidad</a></span>
   </footer>
 
   <a class="wa-float" href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20clases%20%3A%29" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -695,6 +702,9 @@
 
     var translations = {
       es: {
+        legalNotice: `Aviso legal`,
+        privacyLink: `Privacidad`,
+        consentText: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.`,
         pageTitle: `Curso DELE online y clases de español | Spanish with Jordi`,
         avatarAlt: `Jordi, profesor de español`,
         h1: `¿Qué quieres conseguir con tu español?`,
@@ -733,6 +743,9 @@
         footer: `© 2026 Spanish with Jordi`
       },
       en: {
+        legalNotice: `Legal notice`,
+        privacyLink: `Privacy`,
+        consentText: `I have read and accept the <a href="privacidad.html" target="_blank">privacy policy</a> (in Spanish): I will only use your details to reply to you.`,
         pageTitle: `Online DELE courses and Spanish lessons | Spanish with Jordi`,
         avatarAlt: `Jordi, Spanish teacher`,
         h1: `What do you want to achieve with your Spanish?`,
@@ -771,6 +784,9 @@
         footer: `© 2026 Spanish with Jordi`
       },
       fr: {
+        legalNotice: `Mentions légales`,
+        privacyLink: `Confidentialité`,
+        consentText: `J'ai lu et j'accepte la <a href="privacidad.html" target="_blank">politique de confidentialité</a> (en espagnol) : je n'utiliserai tes données que pour te répondre.`,
         pageTitle: `Cours DELE en ligne et cours d'espagnol | Spanish with Jordi`,
         avatarAlt: `Jordi, professeur d'espagnol`,
         h1: `Que voulez-vous accomplir avec votre espagnol ?`,
@@ -809,6 +825,9 @@
         footer: `© 2026 Spanish with Jordi`
       },
       it: {
+        legalNotice: `Note legali`,
+        privacyLink: `Privacy`,
+        consentText: `Ho letto e accetto l'<a href="privacidad.html" target="_blank">informativa sulla privacy</a> (in spagnolo): userò i tuoi dati solo per risponderti.`,
         pageTitle: `Corsi DELE online e lezioni di spagnolo | Spanish with Jordi`,
         avatarAlt: `Jordi, insegnante di spagnolo`,
         h1: `Cosa vuoi ottenere con il tuo spagnolo?`,
@@ -847,6 +866,9 @@
         footer: `© 2026 Spanish with Jordi`
       },
       pt: {
+        legalNotice: `Aviso legal`,
+        privacyLink: `Privacidade`,
+        consentText: `Li e aceito a <a href="privacidad.html" target="_blank">política de privacidade</a> (em espanhol): só vou usar os seus dados para responder a você.`,
         pageTitle: `Curso DELE online e aulas de espanhol | Spanish with Jordi`,
         avatarAlt: `Jordi, professor de espanhol`,
         h1: `O que você quer conquistar com o seu espanhol?`,
