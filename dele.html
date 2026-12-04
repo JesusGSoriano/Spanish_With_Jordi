@@ -981,6 +981,16 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .faq-sec { padding: 48px 20px 44px; }
+  .faq-list { max-width: 720px; margin: 26px auto 0; display: grid; gap: 12px; }
+  .faq-list details { background: #fff; border: 1px solid rgba(90, 63, 40, 0.12); border-radius: 14px; padding: 0 20px; box-shadow: 0 2px 8px rgba(90, 63, 40, 0.06); transition: box-shadow 0.2s; }
+  .faq-list details[open] { box-shadow: 0 6px 18px rgba(90, 63, 40, 0.12); }
+  .faq-list summary { list-style: none; cursor: pointer; padding: 17px 38px 17px 0; font-weight: 700; color: #40492A; position: relative; line-height: 1.4; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; border-radius: 50%; background: #EFE1BE; color: #B5691F; font-size: 18px; line-height: 26px; text-align: center; transition: transform 0.25s; }
+  .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  .faq-list details p { margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: #5A5340; text-align: left; }
+  .faq-list details p a { color: #B5691F; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -998,7 +1008,7 @@
   <section class="hero">
     <div class="wrap">
       <a href="index.html" style="display:inline-block; margin-bottom:14px; font-size:13px; font-weight:700; color:var(--olive-dark); text-decoration:none;" data-i18n="backLink">← Volver al inicio</a><br>
-      <span class="eyebrow" data-i18n="heroEyebrow">Preparación oficial DELE</span>
+      <span class="eyebrow" data-i18n="heroEyebrow">Preparación DELE con examinador acreditado</span>
       <span class="target-badge" data-i18n="targetBadge">🎯 Objetivo: Examen de Mayo</span>
       <div class="avatar-frame">
         <img class="avatar" src="jordi_preview.jpg" alt="Jordi, profesor de español" data-i18n-attr-alt="avatarAlt">
@@ -1255,8 +1265,27 @@
     </div>
 
     <p class="exam-source" data-i18n-html="examSource">Fechas y plazos según el calendario oficial del <a href="https://examenes.cervantes.es/es/dele/cuando" target="_blank" rel="noopener">Instituto Cervantes</a>.</p>
-    <p class="exam-guide"><a href="blog/dele-2027-fechas-inscripcion.html" data-i18n="examGuide">¿Cómo me inscribo al examen? Lee la guía paso a paso →</a></p>
+    <p class="exam-guide" data-i18n-html="examGuideHtml"><a href="blog/dele-2027-fechas-inscripcion.html#inscripcion">¿Cómo me inscribo al examen? Lee la guía paso a paso →</a></p>
   </div>
+
+  <section class="faq-sec" id="preguntas">
+    <div class="wrap">
+      <div class="section-title">
+        <h2 data-i18n="faqTitle">Preguntas frecuentes</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="faq-list">
+        <details><summary data-i18n="faq1Q">¿Por dónde son las clases?</summary><p data-i18n-html="faq1A">Por <strong>Google Meet</strong>. Puedes conectarte desde el ordenador, la tablet o el móvil: solo necesitas una buena conexión a internet.</p></details>
+        <details><summary data-i18n="faq2Q">¿Y si un día no puedo ir a clase?</summary><p data-i18n-html="faq2A">No pasa nada. Todas las clases se graban y las subo a <strong>Google Classroom</strong>, para que puedas verlas cuando quieras.</p></details>
+        <details><summary data-i18n="faq3Q">¿Cómo se paga?</summary><p data-i18n-html="faq3A">Con una <strong>suscripción mensual</strong>: te apuntas con tarjeta y el pago se cobra automáticamente cada mes.</p></details>
+        <details><summary data-i18n="faq4Q">¿Puedo dejarlo cuando quiera?</summary><p data-i18n-html="faq4A">Sí, no hay permanencia. Solo tienes que cancelar la suscripción antes del siguiente cobro.</p></details>
+        <details><summary data-i18n="faq5Q">¿Tengo que comprar libros o material?</summary><p data-i18n-html="faq5A">No. Todo el material está incluido en el precio.</p></details>
+        <details><summary data-i18n="faq6Q">¿El precio incluye el examen?</summary><p data-i18n-html="faq6A">No. La inscripción al DELE se paga aparte al Instituto Cervantes. Te explico cómo hacerla en <a href="blog/dele-2027-fechas-inscripcion.html#inscripcion">esta guía paso a paso</a>.</p></details>
+        <details><summary data-i18n="faq7Q">¿Y si el grupo no se llena?</summary><p data-i18n-html="faq7A">El curso empieza igualmente, aunque seamos pocos. Y el grupo sigue abierto: si alguien se une más tarde, tiene todas las clases anteriores grabadas.</p></details>
+        <details><summary data-i18n="faq8Q">No sé qué nivel tengo. ¿Qué hago?</summary><p data-i18n-html="faq8A">Haz la <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">prueba de nivel gratis</a> o <a href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20me%20gustar%C3%ADa%20hacer%20la%20videollamada%20gratis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">escríbeme por WhatsApp</a> y hacemos una <strong>videollamada de 15 minutos, gratis y sin compromiso</strong>. Así te digo qué grupo es el tuyo.</p></details>
+      </div>
+    </div>
+  </section>
 
   <section class="about">
     <div class="wrap about-grid">
@@ -1402,12 +1431,30 @@
 
     var translations = {
       es: {
+        faqTitle: `Preguntas frecuentes`,
+        faq1Q: `¿Por dónde son las clases?`,
+        faq1A: `Por <strong>Google Meet</strong>. Puedes conectarte desde el ordenador, la tablet o el móvil: solo necesitas una buena conexión a internet.`,
+        faq2Q: `¿Y si un día no puedo ir a clase?`,
+        faq2A: `No pasa nada. Todas las clases se graban y las subo a <strong>Google Classroom</strong>, para que puedas verlas cuando quieras.`,
+        faq3Q: `¿Cómo se paga?`,
+        faq3A: `Con una <strong>suscripción mensual</strong>: te apuntas con tarjeta y el pago se cobra automáticamente cada mes.`,
+        faq4Q: `¿Puedo dejarlo cuando quiera?`,
+        faq4A: `Sí, no hay permanencia. Solo tienes que cancelar la suscripción antes del siguiente cobro.`,
+        faq5Q: `¿Tengo que comprar libros o material?`,
+        faq5A: `No. Todo el material está incluido en el precio.`,
+        faq6Q: `¿El precio incluye el examen?`,
+        faq6A: `No. La inscripción al DELE se paga aparte al Instituto Cervantes. Te explico cómo hacerla en <a href="blog/dele-2027-fechas-inscripcion.html#inscripcion">esta guía paso a paso</a>.`,
+        faq7Q: `¿Y si el grupo no se llena?`,
+        faq7A: `El curso empieza igualmente, aunque seamos pocos. Y el grupo sigue abierto: si alguien se une más tarde, tiene todas las clases anteriores grabadas.`,
+        faq8Q: `No sé qué nivel tengo. ¿Qué hago?`,
+        faq8A: `Haz la <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">prueba de nivel gratis</a> o <a href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20me%20gustar%C3%ADa%20hacer%20la%20videollamada%20gratis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">escríbeme por WhatsApp</a> y hacemos una <strong>videollamada de 15 minutos, gratis y sin compromiso</strong>. Así te digo qué grupo es el tuyo.`,
+        examGuideHtml: `<a href="blog/dele-2027-fechas-inscripcion.html#inscripcion">¿Cómo me inscribo al examen? Lee la guía paso a paso →</a>`,
         legalNotice: `Aviso legal`,
         privacyLink: `Privacidad`,
         consentText: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.`,
         pageTitle: `Preparación DELE A2, B1, B2 y C1 online | Spanish with Jordi`,
         backLink: `← Volver al inicio`,
-        heroEyebrow: `Preparación oficial DELE`,
+        heroEyebrow: `Preparación DELE con examinador acreditado`,
         targetBadge: `🎯 Objetivo: Examen de Mayo`,
         avatarAlt: `Jordi, profesor de español`,
         heroH1: `¡Aprueba el DELE a la primera!`,
@@ -1493,12 +1540,30 @@
         footer: `© 2026 Spanish with Jordi · Preparación DELE online`
       },
       en: {
+        faqTitle: `Frequently asked questions`,
+        faq1Q: `Where do the classes take place?`,
+        faq1A: `On <strong>Google Meet</strong>. You can join from your computer, tablet or phone: all you need is a good internet connection.`,
+        faq2Q: `What if I miss a class?`,
+        faq2A: `No problem. Every class is recorded and uploaded to <strong>Google Classroom</strong>, so you can watch it whenever you like.`,
+        faq3Q: `How do I pay?`,
+        faq3A: `With a <strong>monthly subscription</strong>: you sign up with your card and the payment is taken automatically each month.`,
+        faq4Q: `Can I stop whenever I want?`,
+        faq4A: `Yes, there's no minimum commitment. Just cancel your subscription before the next payment.`,
+        faq5Q: `Do I need to buy books or materials?`,
+        faq5A: `No. All materials are included in the price.`,
+        faq6Q: `Does the price include the exam?`,
+        faq6A: `No. You register and pay for the DELE separately with the Instituto Cervantes. I explain how in <a href="blog/en/dele-2027-dates-registration.html">this step-by-step guide</a>.`,
+        faq7Q: `What if the group doesn't fill up?`,
+        faq7A: `The course starts anyway, even if there are only a few of us. And the group stays open: anyone who joins later has all the previous classes recorded.`,
+        faq8Q: `I'm not sure what my level is. What should I do?`,
+        faq8A: `Take the <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">free level test</a> or <a href="https://wa.me/34656679262?text=Hi%20Jordi%2C%20I%27d%20like%20to%20book%20the%20free%2015-minute%20video%20call%20%3A%29" target="_blank" rel="noopener">message me on WhatsApp</a> and we'll have a <strong>free 15-minute video call, with no commitment</strong>. I'll tell you which group is right for you.`,
+        examGuideHtml: `<a href="blog/en/dele-2027-dates-registration.html">How do I register for the exam? Read the step-by-step guide →</a>`,
         legalNotice: `Legal notice`,
         privacyLink: `Privacy`,
         consentText: `I have read and accept the <a href="privacidad.html" target="_blank">privacy policy</a> (in Spanish): I will only use your details to reply to you.`,
         pageTitle: `Online DELE A2, B1, B2 and C1 preparation | Spanish with Jordi`,
         backLink: `← Back home`,
-        heroEyebrow: `Official DELE Exam Prep`,
+        heroEyebrow: `DELE prep with an accredited examiner`,
         targetBadge: `🎯 Target: May Exam`,
         avatarAlt: `Jordi, Spanish teacher`,
         heroH1: `Pass the DELE on your first try!`,
@@ -1584,12 +1649,30 @@
         footer: `© 2026 Spanish with Jordi · Online DELE exam prep`
       },
       fr: {
+        faqTitle: `Questions fréquentes`,
+        faq1Q: `Où se déroulent les cours ?`,
+        faq1A: `Sur <strong>Google Meet</strong>. Tu peux te connecter depuis ton ordinateur, ta tablette ou ton téléphone : il te faut juste une bonne connexion internet.`,
+        faq2Q: `Et si je ne peux pas assister à un cours ?`,
+        faq2A: `Pas de souci. Tous les cours sont enregistrés et mis en ligne sur <strong>Google Classroom</strong> : tu peux les regarder quand tu veux.`,
+        faq3Q: `Comment se fait le paiement ?`,
+        faq3A: `Par <strong>abonnement mensuel</strong> : tu t'inscris avec ta carte et le paiement est prélevé automatiquement chaque mois.`,
+        faq4Q: `Est-ce que je peux arrêter quand je veux ?`,
+        faq4A: `Oui, sans engagement. Il suffit d'annuler ton abonnement avant le prochain prélèvement.`,
+        faq5Q: `Est-ce que je dois acheter des livres ou du matériel ?`,
+        faq5A: `Non. Tout le matériel est inclus dans le prix.`,
+        faq6Q: `Le prix comprend-il l'examen ?`,
+        faq6A: `Non. L'inscription au DELE se paie à part auprès de l'Instituto Cervantes. Je t'explique comment faire dans <a href="blog/fr/dele-2027-dates-inscription.html">ce guide étape par étape</a>.`,
+        faq7Q: `Et si le groupe n'est pas complet ?`,
+        faq7A: `Le cours commence quand même, même si nous sommes peu nombreux. Et le groupe reste ouvert : si quelqu'un nous rejoint plus tard, il a tous les cours précédents enregistrés.`,
+        faq8Q: `Je ne connais pas mon niveau. Que faire ?`,
+        faq8A: `Fais le <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">test de niveau gratuit</a> ou <a href="https://wa.me/34656679262?text=Bonjour%20Jordi%2C%20j%27aimerais%20faire%20l%27appel%20vid%C3%A9o%20gratuit%20de%2015%20minutes%20%3A%29" target="_blank" rel="noopener">écris-moi sur WhatsApp</a> et on fait un <strong>appel vidéo de 15 minutes, gratuit et sans engagement</strong>. Je te dirai quel groupe te correspond.`,
+        examGuideHtml: `<a href="blog/fr/dele-2027-dates-inscription.html">Comment s'inscrire à l'examen ? Lis le guide étape par étape →</a>`,
         legalNotice: `Mentions légales`,
         privacyLink: `Confidentialité`,
         consentText: `J'ai lu et j'accepte la <a href="privacidad.html" target="_blank">politique de confidentialité</a> (en espagnol) : je n'utiliserai tes données que pour te répondre.`,
         pageTitle: `Préparation DELE A2, B1, B2 et C1 en ligne | Spanish with Jordi`,
         backLink: `← Retour à l'accueil`,
-        heroEyebrow: `Préparation officielle au DELE`,
+        heroEyebrow: `Préparation au DELE avec un examinateur habilité`,
         targetBadge: `🎯 Objectif : Examen de Mai`,
         avatarAlt: `Jordi, professeur d'espagnol`,
         heroH1: `Réussissez le DELE du premier coup !`,
@@ -1675,12 +1758,30 @@
         footer: `© 2026 Spanish with Jordi · Préparation DELE en ligne`
       },
       it: {
+        faqTitle: `Domande frequenti`,
+        faq1Q: `Dove si svolgono le lezioni?`,
+        faq1A: `Su <strong>Google Meet</strong>. Puoi collegarti dal computer, dal tablet o dal telefono: ti serve solo una buona connessione a internet.`,
+        faq2Q: `E se un giorno non posso venire a lezione?`,
+        faq2A: `Nessun problema. Tutte le lezioni vengono registrate e caricate su <strong>Google Classroom</strong>, così puoi guardarle quando vuoi.`,
+        faq3Q: `Come si paga?`,
+        faq3A: `Con un <strong>abbonamento mensile</strong>: ti iscrivi con la carta e il pagamento viene addebitato automaticamente ogni mese.`,
+        faq4Q: `Posso smettere quando voglio?`,
+        faq4A: `Sì, senza vincoli. Basta disdire l'abbonamento prima del pagamento successivo.`,
+        faq5Q: `Devo comprare libri o materiale?`,
+        faq5A: `No. Tutto il materiale è incluso nel prezzo.`,
+        faq6Q: `Il prezzo include l'esame?`,
+        faq6A: `No. L'iscrizione al DELE si paga a parte all'Instituto Cervantes. Ti spiego come fare in <a href="blog/it/dele-2027-date-iscrizione.html">questa guida passo dopo passo</a>.`,
+        faq7Q: `E se il gruppo non si riempie?`,
+        faq7A: `Il corso inizia comunque, anche se siamo in pochi. E il gruppo resta aperto: chi si unisce più tardi ha tutte le lezioni precedenti registrate.`,
+        faq8Q: `Non so qual è il mio livello. Cosa faccio?`,
+        faq8A: `Fai il <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">test di livello gratuito</a> oppure <a href="https://wa.me/34656679262?text=Ciao%20Jordi%2C%20vorrei%20fare%20la%20videochiamata%20gratuita%20di%2015%20minuti%20%3A%29" target="_blank" rel="noopener">scrivimi su WhatsApp</a> e facciamo una <strong>videochiamata di 15 minuti, gratuita e senza impegno</strong>. Così ti dico qual è il gruppo giusto per te.`,
+        examGuideHtml: `<a href="blog/it/dele-2027-date-iscrizione.html">Come mi iscrivo all'esame? Leggi la guida passo dopo passo →</a>`,
         legalNotice: `Note legali`,
         privacyLink: `Privacy`,
         consentText: `Ho letto e accetto l'<a href="privacidad.html" target="_blank">informativa sulla privacy</a> (in spagnolo): userò i tuoi dati solo per risponderti.`,
         pageTitle: `Preparazione DELE A2, B1, B2 e C1 online | Spanish with Jordi`,
         backLink: `← Torna alla home`,
-        heroEyebrow: `Preparazione ufficiale DELE`,
+        heroEyebrow: `Preparazione DELE con un esaminatore accreditato`,
         targetBadge: `🎯 Obiettivo: Esame di Maggio`,
         avatarAlt: `Jordi, insegnante di spagnolo`,
         heroH1: `Supera il DELE al primo tentativo!`,
@@ -1766,12 +1867,30 @@
         footer: `© 2026 Spanish with Jordi · Preparazione DELE online`
       },
       pt: {
+        faqTitle: `Perguntas frequentes`,
+        faq1Q: `Onde são as aulas?`,
+        faq1A: `No <strong>Google Meet</strong>. Você pode entrar pelo computador, tablet ou celular: só precisa de uma boa conexão à internet.`,
+        faq2Q: `E se eu faltar a uma aula?`,
+        faq2A: `Sem problema. Todas as aulas são gravadas e ficam no <strong>Google Classroom</strong>, para você assistir quando quiser.`,
+        faq3Q: `Como é o pagamento?`,
+        faq3A: `Por <strong>assinatura mensal</strong>: você se inscreve com o cartão e o pagamento é cobrado automaticamente todo mês.`,
+        faq4Q: `Posso desistir quando quiser?`,
+        faq4A: `Pode, não há fidelidade. É só cancelar a assinatura antes da próxima cobrança.`,
+        faq5Q: `Preciso comprar livros ou material?`,
+        faq5A: `Não. Todo o material está incluído no preço.`,
+        faq6Q: `O preço inclui a prova?`,
+        faq6A: `Não. A inscrição no DELE é paga à parte ao Instituto Cervantes. Eu explico como fazer <a href="blog/pt/dele-2027-datas-inscricao.html#inscricao">neste guia passo a passo</a>.`,
+        faq7Q: `E se o grupo não completar?`,
+        faq7A: `O curso começa mesmo assim, ainda que sejamos poucos. E o grupo continua aberto: quem entrar depois tem todas as aulas anteriores gravadas.`,
+        faq8Q: `Não sei qual é o meu nível. O que eu faço?`,
+        faq8A: `Faça o <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">teste de nível grátis</a> ou <a href="https://wa.me/34656679262?text=Ol%C3%A1%20Jordi%2C%20quero%20fazer%20a%20videochamada%20gr%C3%A1tis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">me chame no WhatsApp</a> e fazemos uma <strong>videochamada de 15 minutos, grátis e sem compromisso</strong>. Assim eu te digo qual grupo é o seu.`,
+        examGuideHtml: `<a href="blog/pt/dele-2027-datas-inscricao.html#inscricao">Como me inscrevo na prova? Leia o guia passo a passo →</a>`,
         legalNotice: `Aviso legal`,
         privacyLink: `Privacidade`,
         consentText: `Li e aceito a <a href="privacidad.html" target="_blank">política de privacidade</a> (em espanhol): só vou usar os seus dados para responder a você.`,
         pageTitle: `Preparação para o DELE A2, B1, B2 e C1 online | Spanish with Jordi`,
         backLink: `← Voltar ao início`,
-        heroEyebrow: `Preparação oficial para o DELE`,
+        heroEyebrow: `Preparação para o DELE com examinador credenciado`,
         targetBadge: `🎯 Objetivo: prova de maio`,
         avatarAlt: `Jordi, professor de espanhol`,
         heroH1: `Passe no DELE de primeira!`,
