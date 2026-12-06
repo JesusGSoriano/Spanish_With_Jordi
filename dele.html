@@ -348,7 +348,6 @@
     font-size: 14px;
     line-height: 1.55;
     color: var(--ink);
-    flex-grow: 1;
   }
   .testi .who {
     font-weight: 700;
@@ -393,7 +392,9 @@
   .testi-track {
     position: relative;
     display: flex;
-    align-items: stretch;
+    align-items: flex-start;
+    transition: height 0.35s ease;
+    overflow-y: hidden;
     gap: 16px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -1412,6 +1413,7 @@
       function paintDots() {
         var c = current();
         dots.forEach(function (d, i) { d.classList.toggle('active', i === c); });
+        track.style.height = slides[c].offsetHeight + 'px';
       }
       function stopAutoplay() {
         if (autoplay) { clearInterval(autoplay); autoplay = null; }
@@ -1430,6 +1432,10 @@
       track.addEventListener('scroll', function () { requestAnimationFrame(paintDots); });
       track.addEventListener('touchstart', stopAutoplay, { passive: true });
       track.addEventListener('mouseenter', stopAutoplay);
+
+      if (window.ResizeObserver) { var ro = new ResizeObserver(function () { paintDots(); }); for (var s = 0; s < slides.length; s++) ro.observe(slides[s]); }
+
+      window.addEventListener('resize', paintDots);
 
       paintDots();
       autoplay = setInterval(function () { go(current() + 1); }, 7000);
