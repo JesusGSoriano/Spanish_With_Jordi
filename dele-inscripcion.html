@@ -383,6 +383,8 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .trial-note { margin: 0 0 10px; padding: 9px 12px; border-radius: 10px; background: rgba(92, 107, 59, 0.10); color: #40492A; font-size: 13px; line-height: 1.45; text-align: center; }
+  .trial-note strong { font-size: 14px; }
 </style>
 </head>
 <body>
@@ -415,6 +417,7 @@
       </ul>
       <div class="price" id="coursePrice"></div>
       <p class="one-off" id="courseOneOff" style="display:none"></p>
+      <p class="trial-note" data-i18n-html="trialNote"><strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.</p>
       <p class="friend-promo" data-i18n-html="friendPromo">👫 ¿Vienes con un amigo?<br>15€ menos el primer mes cada uno. <strong>Pídeme el código.</strong></p>
       <a href="#" id="stripeBtn" class="pay-btn" data-i18n="payBtn">Quiero inscribirme ahora →</a>
       <a href="#" id="stripeOneOffBtn" class="pay-btn pay-btn-alt" style="display:none"></a>
@@ -526,6 +529,7 @@
 
     var translations = {
       es: {
+        trialNote: `<strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.`,
         legalNotice: `Aviso legal`,
         privacyLink: `Privacidad`,
         consentText: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>: solo usaré tus datos para responderte.`,
@@ -581,6 +585,7 @@
         dudasThanksText: `Te contesto lo antes posible.`,
       },
       en: {
+        trialNote: `<strong>First week as a trial</strong><br>If it's not for you, I'll give you your money back.`,
         legalNotice: `Legal notice`,
         privacyLink: `Privacy`,
         consentText: `I have read and accept the <a href="privacidad.html" target="_blank">privacy policy</a> (in Spanish): I will only use your details to reply to you.`,
@@ -636,6 +641,7 @@
         dudasThanksText: `I'll get back to you as soon as possible.`,
       },
       fr: {
+        trialNote: `<strong>Première semaine d'essai</strong><br>Si ça ne te convient pas, je te rembourse.`,
         legalNotice: `Mentions légales`,
         privacyLink: `Confidentialité`,
         consentText: `J'ai lu et j'accepte la <a href="privacidad.html" target="_blank">politique de confidentialité</a> (en espagnol) : je n'utiliserai tes données que pour te répondre.`,
@@ -691,6 +697,7 @@
         dudasThanksText: `Je vous réponds dès que possible.`,
       },
       it: {
+        trialNote: `<strong>Prima settimana di prova</strong><br>Se non ti convince, ti restituisco i soldi.`,
         legalNotice: `Note legali`,
         privacyLink: `Privacy`,
         consentText: `Ho letto e accetto l'<a href="privacidad.html" target="_blank">informativa sulla privacy</a> (in spagnolo): userò i tuoi dati solo per risponderti.`,
@@ -746,6 +753,7 @@
         dudasThanksText: `Ti rispondo il prima possibile.`,
       },
       pt: {
+        trialNote: `<strong>Primeira semana de teste</strong><br>Se não gostar, eu devolvo o seu dinheiro.`,
         legalNotice: `Aviso legal`,
         privacyLink: `Privacidade`,
         consentText: `Li e aceito a <a href="privacidad.html" target="_blank">política de privacidade</a> (em espanhol): só vou usar os seus dados para responder a você.`,

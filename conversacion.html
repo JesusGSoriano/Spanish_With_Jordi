@@ -379,7 +379,7 @@
   .testi-track {
     position: relative;
     display: flex;
-    align-items: center;
+    align-items: stretch;
     gap: 16px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -982,6 +982,8 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .trial-note { margin: 0 0 10px; padding: 9px 12px; border-radius: 10px; background: rgba(92, 107, 59, 0.10); color: #40492A; font-size: 13px; line-height: 1.45; text-align: center; }
+  .trial-note strong { font-size: 14px; }
   .faq-sec { padding: 48px 20px 44px; }
   .faq-list { max-width: 720px; margin: 26px auto 0; display: grid; gap: 12px; }
   .faq-list details { background: #fff; border: 1px solid rgba(90, 63, 40, 0.12); border-radius: 14px; padding: 0 20px; box-shadow: 0 2px 8px rgba(90, 63, 40, 0.06); transition: box-shadow 0.2s; }
@@ -1043,6 +1045,7 @@
           <li data-i18n="liReducidos">Grupos de 3 a 5 personas</li>
           <li data-i18n="liOnline">100% online</li>
         </ul>
+        <p class="trial-note" data-i18n-html="trialNote"><strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.</p>
         <a href="https://buy.stripe.com/eVqbJ3eb1h0abk6aAK3ZK0g" class="price-box">
           <div class="amount" data-i18n="plan1Price">49€/mes</div>
           <div class="note" data-i18n="plan1Note">1 hora a la semana</div>
@@ -1218,6 +1221,7 @@
         <details><summary data-i18n="faq2Q">¿Se graban las clases?</summary><p data-i18n-html="faq2A">No. Son conversaciones en directo y sin grabar, para que hables con confianza y sin miedo a equivocarte.</p></details>
         <details><summary data-i18n="faq3Q">¿Y si un día no puedo ir?</summary><p data-i18n-html="faq3A">No pasa nada: cada semana hay un tema nuevo, así que la semana siguiente sigues sin problema.</p></details>
         <details><summary data-i18n="faq4Q">¿Cómo se paga?</summary><p data-i18n-html="faq4A">Con una <strong>suscripción mensual</strong>: te apuntas con tarjeta y el pago se cobra automáticamente cada mes.</p></details>
+        <details><summary data-i18n="trialQ">¿Y si empiezo y no me convence?</summary><p data-i18n-html="trialA">La <strong>primera semana es de prueba</strong>: si decides no seguir, te devuelvo lo que hayas pagado. Solo tienes que escribirme antes de que termine esa primera semana.</p></details>
         <details><summary data-i18n="faq5Q">¿Puedo dejarlo cuando quiera?</summary><p data-i18n-html="faq5A">Sí, no hay permanencia. Solo tienes que cancelar la suscripción antes del siguiente cobro.</p></details>
         <details><summary data-i18n="faq6Q">¿Tengo que comprar libros o material?</summary><p data-i18n-html="faq6A">No. Todo el material está incluido en el precio.</p></details>
         <details><summary data-i18n="faq7Q">¿Cómo sé si el grupo es de mi nivel?</summary><p data-i18n-html="faq7A">El grupo es para los niveles <strong>A2 y B1</strong>. Si no lo tienes claro, haz la <a href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">prueba de nivel gratis</a> o <a href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20me%20gustar%C3%ADa%20hacer%20la%20videollamada%20gratis%20de%2015%20minutos%20%3A%29" target="_blank" rel="noopener">escríbeme por WhatsApp</a> y hacemos una <strong>videollamada de 15 minutos, gratis y sin compromiso</strong>. Así te digo si el grupo es para ti.</p></details>
@@ -1411,6 +1415,9 @@
 
     var translations = {
       es: {
+        trialNote: `<strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.`,
+        trialQ: `¿Y si empiezo y no me convence?`,
+        trialA: `La <strong>primera semana es de prueba</strong>: si decides no seguir, te devuelvo lo que hayas pagado. Solo tienes que escribirme antes de que termine esa primera semana.`,
         faqTitle: `Preguntas frecuentes`,
         faq1Q: `¿Por dónde son las clases?`,
         faq1A: `Por <strong>Google Meet</strong>. Puedes conectarte desde el ordenador, la tablet o el móvil: solo necesitas una buena conexión a internet.`,
@@ -1520,6 +1527,9 @@
         footer: `© 2026 Spanish with Jordi · Español conversacional online`
       },
       en: {
+        trialNote: `<strong>First week as a trial</strong><br>If it's not for you, I'll give you your money back.`,
+        trialQ: `What if I start and it's not for me?`,
+        trialA: `The <strong>first week is a trial</strong>: if you decide not to continue, I'll refund what you've paid. Just message me before the end of that first week.`,
         faqTitle: `Frequently asked questions`,
         faq1Q: `Where do the classes take place?`,
         faq1A: `On <strong>Google Meet</strong>. You can join from your computer, tablet or phone: all you need is a good internet connection.`,
@@ -1629,6 +1639,9 @@
         footer: `© 2026 Spanish with Jordi · Online conversational Spanish`
       },
       fr: {
+        trialNote: `<strong>Première semaine d'essai</strong><br>Si ça ne te convient pas, je te rembourse.`,
+        trialQ: `Et si je commence et que ça ne me convient pas ?`,
+        trialA: `La <strong>première semaine est une semaine d'essai</strong> : si tu décides de ne pas continuer, je te rembourse ce que tu as payé. Il suffit de m'écrire avant la fin de cette première semaine.`,
         faqTitle: `Questions fréquentes`,
         faq1Q: `Où se déroulent les cours ?`,
         faq1A: `Sur <strong>Google Meet</strong>. Tu peux te connecter depuis ton ordinateur, ta tablette ou ton téléphone : il te faut juste une bonne connexion internet.`,
@@ -1738,6 +1751,9 @@
         footer: `© 2026 Spanish with Jordi · Espagnol conversationnel en ligne`
       },
       it: {
+        trialNote: `<strong>Prima settimana di prova</strong><br>Se non ti convince, ti restituisco i soldi.`,
+        trialQ: `E se inizio e non mi convince?`,
+        trialA: `La <strong>prima settimana è di prova</strong>: se decidi di non continuare, ti restituisco quello che hai pagato. Basta scrivermi prima della fine di quella prima settimana.`,
         faqTitle: `Domande frequenti`,
         faq1Q: `Dove si svolgono le lezioni?`,
         faq1A: `Su <strong>Google Meet</strong>. Puoi collegarti dal computer, dal tablet o dal telefono: ti serve solo una buona connessione a internet.`,
@@ -1847,6 +1863,9 @@
         footer: `© 2026 Spanish with Jordi · Spagnolo conversazionale online`
       },
       pt: {
+        trialNote: `<strong>Primeira semana de teste</strong><br>Se não gostar, eu devolvo o seu dinheiro.`,
+        trialQ: `E se eu começar e não gostar?`,
+        trialA: `A <strong>primeira semana é de teste</strong>: se você decidir não continuar, eu devolvo o que você pagou. É só me avisar antes do fim dessa primeira semana.`,
         faqTitle: `Perguntas frequentes`,
         faq1Q: `Onde são as aulas?`,
         faq1A: `No <strong>Google Meet</strong>. Você pode entrar pelo computador, tablet ou celular: só precisa de uma boa conexão à internet.`,

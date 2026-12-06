@@ -393,7 +393,7 @@
   .testi-track {
     position: relative;
     display: flex;
-    align-items: center;
+    align-items: stretch;
     gap: 16px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -981,6 +981,8 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .trial-note { margin: 0 0 10px; padding: 9px 12px; border-radius: 10px; background: rgba(92, 107, 59, 0.10); color: #40492A; font-size: 13px; line-height: 1.45; text-align: center; }
+  .trial-note strong { font-size: 14px; }
   .faq-sec { padding: 48px 20px 44px; }
   .faq-list { max-width: 720px; margin: 26px auto 0; display: grid; gap: 12px; }
   .faq-list details { background: #fff; border: 1px solid rgba(90, 63, 40, 0.12); border-radius: 14px; padding: 0 20px; box-shadow: 0 2px 8px rgba(90, 63, 40, 0.06); transition: box-shadow 0.2s; }
@@ -1043,6 +1045,7 @@
           <li data-i18n="liOnline">100% online</li>
           <li data-i18n="a2Duration">Del 9 de marzo al 20 de mayo</li>
         </ul>
+        <p class="trial-note" data-i18n-html="trialNote"><strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.</p>
         <a href="dele-inscripcion.html?nivel=A2" class="price-box">
           <div class="amount" data-i18n="a2Price">129€/mes</div>
           <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
@@ -1062,6 +1065,7 @@
           <li data-i18n="liOnline">100% online</li>
           <li data-i18n="b1Duration">Del 1 de febrero al 19 de mayo</li>
         </ul>
+        <p class="trial-note" data-i18n-html="trialNote"><strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.</p>
         <a href="dele-inscripcion.html?nivel=B1" class="price-box">
           <div class="amount" data-i18n="b1Price">139€/mes</div>
           <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
@@ -1081,6 +1085,7 @@
           <li data-i18n="liOnline">100% online</li>
           <li data-i18n="b2Duration">Del 2 de febrero al 20 de mayo</li>
         </ul>
+        <p class="trial-note" data-i18n-html="trialNote"><strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.</p>
         <a href="dele-inscripcion.html?nivel=B2" class="price-box">
           <div class="amount" data-i18n="b2Price">149€/mes</div>
           <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
@@ -1279,6 +1284,7 @@
         <details><summary data-i18n="faq2Q">¿Y si un día no puedo ir a clase?</summary><p data-i18n-html="faq2A">No pasa nada. Todas las clases se graban y las subo a <strong>Google Classroom</strong>, para que puedas verlas cuando quieras.</p></details>
         <details><summary data-i18n="faq3Q">¿Cómo se paga?</summary><p data-i18n-html="faq3A">Con una <strong>suscripción mensual</strong>: te apuntas con tarjeta y el pago se cobra automáticamente cada mes.</p></details>
         <details><summary data-i18n="faq4Q">¿Puedo dejarlo cuando quiera?</summary><p data-i18n-html="faq4A">Sí, no hay permanencia. Solo tienes que cancelar la suscripción antes del siguiente cobro.</p></details>
+        <details><summary data-i18n="trialQ">¿Y si empiezo y no me convence?</summary><p data-i18n-html="trialA">La <strong>primera semana es de prueba</strong>: si decides no seguir, te devuelvo lo que hayas pagado. Solo tienes que escribirme antes de que termine esa primera semana.</p></details>
         <details><summary data-i18n="faq5Q">¿Tengo que comprar libros o material?</summary><p data-i18n-html="faq5A">No. Todo el material está incluido en el precio.</p></details>
         <details><summary data-i18n="faq6Q">¿El precio incluye el examen?</summary><p data-i18n-html="faq6A">No. La inscripción al DELE se paga aparte al Instituto Cervantes. Te explico cómo hacerla en <a href="blog/dele-2027-fechas-inscripcion.html#inscripcion">esta guía paso a paso</a>.</p></details>
         <details><summary data-i18n="faq7Q">¿Y si el grupo no se llena?</summary><p data-i18n-html="faq7A">El curso empieza igualmente, aunque seamos pocos. Y el grupo sigue abierto: si alguien se une más tarde, tiene todas las clases anteriores grabadas.</p></details>
@@ -1431,6 +1437,9 @@
 
     var translations = {
       es: {
+        trialNote: `<strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.`,
+        trialQ: `¿Y si empiezo y no me convence?`,
+        trialA: `La <strong>primera semana es de prueba</strong>: si decides no seguir, te devuelvo lo que hayas pagado. Solo tienes que escribirme antes de que termine esa primera semana.`,
         faqTitle: `Preguntas frecuentes`,
         faq1Q: `¿Por dónde son las clases?`,
         faq1A: `Por <strong>Google Meet</strong>. Puedes conectarte desde el ordenador, la tablet o el móvil: solo necesitas una buena conexión a internet.`,
@@ -1540,6 +1549,9 @@
         footer: `© 2026 Spanish with Jordi · Preparación DELE online`
       },
       en: {
+        trialNote: `<strong>First week as a trial</strong><br>If it's not for you, I'll give you your money back.`,
+        trialQ: `What if I start and it's not for me?`,
+        trialA: `The <strong>first week is a trial</strong>: if you decide not to continue, I'll refund what you've paid. Just message me before the end of that first week.`,
         faqTitle: `Frequently asked questions`,
         faq1Q: `Where do the classes take place?`,
         faq1A: `On <strong>Google Meet</strong>. You can join from your computer, tablet or phone: all you need is a good internet connection.`,
@@ -1649,6 +1661,9 @@
         footer: `© 2026 Spanish with Jordi · Online DELE exam prep`
       },
       fr: {
+        trialNote: `<strong>Première semaine d'essai</strong><br>Si ça ne te convient pas, je te rembourse.`,
+        trialQ: `Et si je commence et que ça ne me convient pas ?`,
+        trialA: `La <strong>première semaine est une semaine d'essai</strong> : si tu décides de ne pas continuer, je te rembourse ce que tu as payé. Il suffit de m'écrire avant la fin de cette première semaine.`,
         faqTitle: `Questions fréquentes`,
         faq1Q: `Où se déroulent les cours ?`,
         faq1A: `Sur <strong>Google Meet</strong>. Tu peux te connecter depuis ton ordinateur, ta tablette ou ton téléphone : il te faut juste une bonne connexion internet.`,
@@ -1758,6 +1773,9 @@
         footer: `© 2026 Spanish with Jordi · Préparation DELE en ligne`
       },
       it: {
+        trialNote: `<strong>Prima settimana di prova</strong><br>Se non ti convince, ti restituisco i soldi.`,
+        trialQ: `E se inizio e non mi convince?`,
+        trialA: `La <strong>prima settimana è di prova</strong>: se decidi di non continuare, ti restituisco quello che hai pagato. Basta scrivermi prima della fine di quella prima settimana.`,
         faqTitle: `Domande frequenti`,
         faq1Q: `Dove si svolgono le lezioni?`,
         faq1A: `Su <strong>Google Meet</strong>. Puoi collegarti dal computer, dal tablet o dal telefono: ti serve solo una buona connessione a internet.`,
@@ -1867,6 +1885,9 @@
         footer: `© 2026 Spanish with Jordi · Preparazione DELE online`
       },
       pt: {
+        trialNote: `<strong>Primeira semana de teste</strong><br>Se não gostar, eu devolvo o seu dinheiro.`,
+        trialQ: `E se eu começar e não gostar?`,
+        trialA: `A <strong>primeira semana é de teste</strong>: se você decidir não continuar, eu devolvo o que você pagou. É só me avisar antes do fim dessa primeira semana.`,
         faqTitle: `Perguntas frequentes`,
         faq1Q: `Onde são as aulas?`,
         faq1A: `No <strong>Google Meet</strong>. Você pode entrar pelo computador, tablet ou celular: só precisa de uma boa conexão à internet.`,
