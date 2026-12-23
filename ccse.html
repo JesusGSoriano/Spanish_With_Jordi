@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulacro CCSE gratis: test de nacionalidad española online | Spanish with Jordi</title>
+<meta name="description" content="Simulacro gratis del examen CCSE para la nacionalidad española con las 300 preguntas oficiales del Instituto Cervantes: 25 preguntas, 45 minutos, nota al momento y repaso de tus errores.">
+<link rel="canonical" href="https://spanishwithjordi.es/ccse.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spanish with Jordi">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Simulacro CCSE gratis: test de nacionalidad española online">
+<meta property="og:description" content="Practica el examen CCSE con las preguntas oficiales del Instituto Cervantes: 25 preguntas, 45 minutos y tu nota al momento.">
+<meta property="og:url" content="https://spanishwithjordi.es/ccse.html">
+<meta property="og:image" content="https://spanishwithjordi.es/jordi_preview.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="favicon.png?v=2">
+<style>
+  :root {
+    --cream: #F7EFDC;
+    --cream-dark: #EFE1BE;
+    --olive: #5C6B3B;
+    --olive-dark: #40492A;
+    --terracotta: #D9822E;
+    --terracotta-dark: #B5691F;
+    --brown: #5A3F28;
+    --ink: #3A3122;
+    --ok: #3E7B3A;
+    --ok-bg: #E3EFD9;
+    --ko: #B23A2B;
+    --ko-bg: #F6DED8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; color: var(--olive-dark); margin: 0; }
+  a { color: inherit; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+  [hidden] { display: none !important; }
+
+  /* HERO */
+  .hero { text-align: center; padding: 60px 20px 26px; }
+  .back { display: inline-block; margin-bottom: 14px; font-size: 13px; font-weight: 700; color: var(--olive-dark); text-decoration: none; }
+  .eyebrow { display: inline-block; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terracotta-dark); font-weight: 700; margin-bottom: 12px; }
+  .hero h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin-bottom: 16px; }
+  .lead { max-width: 560px; margin: 0 auto; font-size: 17px; color: #5A5340; }
+  .facts { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 22px 0 0; padding: 0; list-style: none; }
+  .facts li { background: #fff; border: 1px solid rgba(90, 63, 40, 0.12); border-radius: 12px; padding: 10px 16px; min-width: 120px; box-shadow: 0 2px 8px rgba(90, 63, 40, 0.06); }
+  .facts strong { display: block; font-family: Georgia, serif; font-size: 24px; color: var(--terracotta-dark); line-height: 1.1; }
+  .facts span { font-size: 13px; color: #6b6252; }
+
+  /* PANEL */
+  .panel { background: #fff; border-radius: 18px; box-shadow: 0 8px 26px rgba(90, 63, 40, 0.13); padding: 28px 24px; margin: 10px auto 34px; max-width: 680px; }
+  .panel h2 { font-size: 24px; margin-bottom: 8px; text-align: center; }
+  .panel > p { text-align: center; color: #5A5340; margin: 0 auto 18px; max-width: 520px; }
+  .btn { display: inline-block; border: none; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 16px; padding: 14px 26px; border-radius: 10px; text-decoration: none; text-align: center; transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s; }
+  .btn-main { background: var(--terracotta); color: #fff; box-shadow: 0 6px 16px rgba(217, 130, 46, 0.35); }
+  .btn-main:hover { background: var(--terracotta-dark); transform: translateY(-2px); }
+  .btn-alt { background: var(--cream-dark); color: var(--olive-dark); }
+  .btn-alt:hover { background: #E6D3A6; }
+  .btn-ghost { background: transparent; color: var(--olive-dark); border: 1px solid rgba(64, 73, 42, 0.3); font-size: 14px; padding: 10px 16px; }
+  .btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .free-note { text-align: center; font-size: 13px; color: #6b6252; margin: 16px auto 0; max-width: 460px; }
+  .tareas { display: grid; gap: 10px; margin-top: 20px; }
+  .tarea-btn { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--cream); border: 1px solid rgba(90, 63, 40, 0.14); border-radius: 12px; padding: 13px 16px; font: inherit; color: var(--ink); cursor: pointer; }
+  .tarea-btn:hover { border-color: var(--terracotta); }
+  .tarea-btn b { color: var(--olive-dark); }
+  .tarea-btn small { flex: none; color: #8a7f68; font-size: 12px; }
+
+  /* QUIZ */
+  .quiz-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .quiz-count { font-weight: 700; color: var(--olive-dark); font-size: 14px; }
+  .timer { font-variant-numeric: tabular-nums; font-weight: 700; background: var(--olive-dark); color: #fff; border-radius: 999px; padding: 5px 14px; font-size: 15px; }
+  .timer.low { background: var(--ko); }
+  .bar { height: 6px; background: var(--cream-dark); border-radius: 99px; overflow: hidden; margin-bottom: 18px; }
+  .bar div { height: 100%; width: 0; background: var(--terracotta); transition: width 0.25s; }
+  .q-tarea { display: inline-block; font-size: 12px; font-weight: 700; color: var(--terracotta-dark); background: #FBEBD6; border-radius: 8px; padding: 4px 10px; margin-bottom: 10px; }
+  .panel > .q-text { font-size: 20px; font-family: Georgia, serif; color: var(--ink); margin: 0 0 18px; line-height: 1.4; text-align: left; max-width: none; }
+  .opts { display: grid; gap: 10px; }
+  .opt { display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; background: var(--cream); border: 2px solid transparent; border-radius: 12px; padding: 13px 14px; font: inherit; font-size: 16px; color: var(--ink); cursor: pointer; transition: border-color 0.15s, background 0.15s; }
+  .opt:hover { border-color: rgba(217, 130, 46, 0.5); }
+  .opt .l { flex: none; width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--olive-dark); font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  .opt.sel { border-color: var(--terracotta); background: #FBEBD6; }
+  .opt.sel .l { background: var(--terracotta); color: #fff; }
+  .opt.ok { border-color: var(--ok); background: var(--ok-bg); }
+  .opt.ok .l { background: var(--ok); color: #fff; }
+  .opt.ko { border-color: var(--ko); background: var(--ko-bg); }
+  .opt.ko .l { background: var(--ko); color: #fff; }
+  .opt:disabled { cursor: default; }
+  .panel > .feedback { text-align: left; max-width: none; margin: 14px 0 0; font-weight: 700; min-height: 24px; }
+  .feedback.ok { color: var(--ok); }
+  .feedback.ko { color: var(--ko); }
+  .quiz-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(36px, 1fr)); gap: 6px; margin-top: 22px; }
+  .grid button { height: 36px; border-radius: 8px; border: 1px solid rgba(90, 63, 40, 0.18); background: #fff; font: inherit; font-size: 13px; font-weight: 700; color: #8a7f68; cursor: pointer; }
+  .grid button.done { background: var(--olive); border-color: var(--olive); color: #fff; }
+  .grid button.cur { outline: 2px solid var(--terracotta); outline-offset: 1px; }
+  .finish-row { text-align: center; margin-top: 20px; }
+
+  /* RESULTS */
+  .score { text-align: center; }
+  .score .num { font-family: Georgia, serif; font-size: 58px; color: var(--olive-dark); line-height: 1; }
+  .score .num small { font-size: 26px; color: #8a7f68; }
+  .verdict { display: inline-block; margin: 12px 0 6px; padding: 6px 18px; border-radius: 999px; font-weight: 700; letter-spacing: 0.08em; color: #fff; }
+  .verdict.ok { background: var(--ok); }
+  .verdict.ko { background: var(--ko); }
+  .score p { color: #5A5340; margin: 6px auto 0; max-width: 460px; }
+  .by-tarea { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 6px; }
+  .by-tarea li { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; padding: 8px 12px; background: var(--cream); border-radius: 8px; }
+  .by-tarea b { flex: none; color: var(--olive-dark); }
+  .review h3 { font-size: 20px; margin: 26px 0 12px; }
+  .rev { border-left: 4px solid var(--ko); background: var(--cream); border-radius: 0 10px 10px 0; padding: 12px 14px; margin-bottom: 10px; font-size: 15px; }
+  .rev p { margin: 0 0 4px; }
+  .rev .qt { font-weight: 700; color: var(--ink); }
+  .rev .yours { color: var(--ko); }
+  .rev .right { color: var(--ok); font-weight: 700; }
+
+  /* CTA A2 */
+  .a2-cta { background: var(--olive-dark); color: var(--cream); border-radius: 18px; padding: 26px 22px; margin: 26px 0 0; text-align: center; }
+  .a2-cta h3 { color: var(--cream); font-size: 22px; margin-bottom: 8px; }
+  .a2-cta p { color: #D9D6C4; margin: 0 auto 16px; max-width: 480px; font-size: 15px; }
+  .a2-links { display: grid; gap: 10px; max-width: 420px; margin: 0 auto; }
+  .a2-links a { display: block; background: var(--cream); color: var(--olive-dark); text-decoration: none; border-radius: 12px; padding: 12px 16px; font-weight: 700; }
+  .a2-links a span { display: block; }
+  .a2-links a span + span { font-weight: 400; font-size: 13px; color: #6b6252; }
+  .a2-links a:hover { background: #fff; }
+
+  /* GATE */
+  .gate-form { max-width: 420px; margin: 0 auto; }
+  .gate-form label.f { display: block; font-weight: 700; font-size: 13px; color: var(--olive-dark); margin-bottom: 6px; }
+  .gate-form input[type=email] { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid rgba(90, 63, 40, 0.25); font: inherit; font-size: 16px; margin-bottom: 14px; }
+  .consent { display: flex; gap: 9px; align-items: flex-start; font-size: 13px; line-height: 1.45; margin: 0 0 12px; cursor: pointer; }
+  .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
+  .gate-form .btn { width: 100%; margin-top: 6px; }
+
+  /* INFO */
+  .info { padding: 6px 0 40px; }
+  .info h2 { font-size: 24px; text-align: center; margin-bottom: 14px; }
+  .info p, .info li { color: #5A5340; font-size: 15px; }
+  .info ul { padding-left: 20px; }
+  .source { font-size: 13px; color: #8a7f68; border-top: 1px solid rgba(90, 63, 40, 0.15); padding-top: 14px; margin-top: 22px; }
+  .source a { color: var(--terracotta-dark); }
+
+  footer.legal { text-align: center; font-size: 12px; color: #A99E86; padding: 22px 24px 30px; background: var(--olive-dark); }
+  .legal-links a { color: inherit; }
+
+  .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 9998; width: 56px; height: 56px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); transition: transform 0.15s ease; }
+  .wa-float:hover { transform: scale(1.08); }
+  .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+
+
+  @media (max-width: 520px) {
+    .panel { padding: 22px 16px; border-radius: 14px; }
+    .panel > .q-text { font-size: 18px; }
+    .facts li { min-width: 0; flex: 1; padding: 8px 6px; }
+    .facts strong { font-size: 20px; }
+    .facts span { font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+
+  <section class="hero">
+    <a class="back" href="index.html" data-i18n="backLink">← Volver al inicio</a><br>
+    <span class="eyebrow" data-i18n="eyebrow">Examen de nacionalidad española</span>
+    <h1 data-i18n="h1">Simulacro del CCSE gratis</h1>
+    <p class="lead" data-i18n="lead">Practica con las preguntas oficiales del Instituto Cervantes, en las mismas condiciones que el día del examen. Al terminar ves tu nota y repasas tus errores.</p>
+    <ul class="facts">
+      <li><strong>25</strong><span data-i18n="factQ">preguntas</span></li>
+      <li><strong>45</strong><span data-i18n="factMin">minutos</span></li>
+      <li><strong>15</strong><span data-i18n="factPass">aciertos para aprobar</span></li>
+    </ul>
+  </section>
+
+  <div class="wrap">
+
+    <!-- INICIO -->
+    <div class="panel" id="vHome">
+      <h2 data-i18n="homeTitle">¿Empezamos?</h2>
+      <p data-i18n="homeText">El simulacro tiene 25 preguntas al azar de las 5 tareas del examen, con el mismo reparto que el examen real.</p>
+      <div class="btn-row">
+        <button type="button" class="btn btn-main" id="startExam" data-i18n="startExam">Empezar simulacro</button>
+        <button type="button" class="btn btn-alt" id="showTareas" data-i18n="startPractice">Practicar por tareas</button>
+      </div>
+      <div class="tareas" id="tareaList" hidden></div>
+      <p class="free-note" id="freeNote" data-i18n="freeNote">El primer simulacro es gratis y sin registro. Para seguir practicando, solo te pediré tu email una vez.</p>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="panel" id="vGate" hidden>
+      <h2 data-i18n="gateTitle">¿Seguimos practicando?</h2>
+      <p data-i18n="gateText">Ya has hecho tu simulacro gratis. Déjame tu email y tendrás simulacros ilimitados y la práctica por tareas, también gratis.</p>
+      <form class="gate-form" id="gateForm">
+        <label class="f" for="gateEmail" data-i18n="gateEmail">Tu email</label>
+        <input type="email" id="gateEmail" required autocomplete="email">
+        <label class="consent"><input type="checkbox" required> <span data-i18n-html="gatePrivacy">He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>.</span></label>
+        <label class="consent"><input type="checkbox" id="gateNews"> <span data-i18n="gateNews">Quiero recibir por email información sobre los cursos de DELE A2 para la nacionalidad (puedes darte de baja cuando quieras).</span></label>
+        <button type="submit" class="btn btn-main" data-i18n="gateBtn">Desbloquear gratis</button>
+      </form>
+      <div class="finish-row"><button type="button" class="btn btn-ghost" data-go="home" data-i18n="cancel">Volver</button></div>
+    </div>
+
+    <!-- PREGUNTAS -->
+    <div class="panel" id="vQuiz" hidden>
+      <div class="quiz-top">
+        <span class="quiz-count" id="qCount"></span>
+        <span class="timer" id="timer" hidden>45:00</span>
+      </div>
+      <div class="bar"><div id="bar"></div></div>
+      <span class="q-tarea" id="qTarea"></span>
+      <p class="q-text" id="qText"></p>
+      <div class="opts" id="opts"></div>
+      <p class="feedback" id="feedback" hidden></p>
+      <div class="quiz-nav">
+        <button type="button" class="btn btn-ghost" id="prevBtn" data-i18n="prev">← Anterior</button>
+        <button type="button" class="btn btn-main" id="nextBtn" data-i18n="next">Siguiente →</button>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="finish-row"><button type="button" class="btn btn-ghost" id="finishBtn" data-i18n="finish">Terminar y corregir</button></div>
+    </div>
+
+    <!-- RESULTADO -->
+    <div class="panel" id="vResult" hidden>
+      <div class="score">
+        <div class="num" id="rNum"></div>
+        <div class="verdict" id="rVerdict"></div>
+        <p id="rMsg"></p>
+      </div>
+      <ul class="by-tarea" id="rTareas"></ul>
+      <div class="review">
+        <h3 data-i18n="reviewTitle">Repasa tus errores</h3>
+        <div id="rReview"></div>
+      </div>
+      <div class="btn-row" style="margin-top:20px">
+        <button type="button" class="btn btn-main" id="againBtn" data-i18n="again">Hacer otro simulacro</button>
+        <button type="button" class="btn btn-alt" data-go="home" data-i18n="backStart">Volver al menú</button>
+      </div>
+
+      <div class="a2-cta">
+        <h3 data-i18n="a2Title">El CCSE es solo la mitad 😉</h3>
+        <p data-i18n="a2Text">Para la nacionalidad también necesitas el DELE A2, salvo si eres de un país donde el español es lengua oficial. Te preparo en grupos reducidos, con un examinador acreditado.</p>
+        <div class="a2-links">
+          <a href="dele-marzo.html"><span data-i18n="a2MarchTitle">A2 Exprés · examen de marzo</span><span data-i18n="a2MarchText">Martes y jueves, de 16:30 a 17:30. ¡Aún hay plazas!</span></a>
+          <a href="dele.html#cursos"><span data-i18n="a2MayTitle">DELE A2 · examen de mayo</span><span data-i18n="a2MayText">Martes y jueves, de 16:00 a 17:30. Empezamos el 9 de marzo.</span></a>
+        </div>
+      </div>
+    </div>
+
+    <section class="info">
+      <h2 data-i18n="infoTitle">¿Cómo es el examen CCSE?</h2>
+      <p data-i18n-html="infoP1">La prueba de <strong>Conocimientos Constitucionales y Socioculturales de España (CCSE)</strong> es uno de los requisitos para conseguir la nacionalidad española por residencia. La organiza el Instituto Cervantes y todas las preguntas salen de un manual público de 300 preguntas.</p>
+      <ul>
+        <li data-i18n-html="infoL1"><strong>25 preguntas</strong> tipo test (verdadero/falso o tres opciones).</li>
+        <li data-i18n-html="infoL2"><strong>45 minutos</strong> para contestarlas.</li>
+        <li data-i18n-html="infoL3">Apruebas con <strong>15 respuestas correctas</strong>.</li>
+        <li data-i18n-html="infoL4">5 tareas: Gobierno y participación (10 preguntas), derechos y deberes (3), territorio y geografía (3), cultura e historia (3) y sociedad española (6).</li>
+      </ul>
+      <p data-i18n-html="infoP2">Además del CCSE, para la nacionalidad necesitas el <strong>DELE A2</strong> o superior. Si quieres saber cómo es, lee <a href="blog/dele-a2-nacionalidad-espanola.html">mi guía del DELE A2 para la nacionalidad</a>.</p>
+      <p class="source" data-i18n-html="source">Las preguntas son las del <a href="https://cervantes.org/sites/public/produccion/files/2026-10/manual-preparacion-prueba-ccse-2026.pdf" target="_blank" rel="noopener">Manual de preparación de la prueba CCSE 2026</a> del Instituto Cervantes. Este simulador es una herramienta independiente: no está vinculado al Instituto Cervantes.</p>
+    </section>
+
+  </div>
+
+  <!-- Envío silencioso al formulario de Google -->
+  <iframe name="dudas_iframe" id="dudas_iframe" style="display:none;"></iframe>
+  <form id="dudasGform"
+        action="https://docs.google.com/forms/d/e/1FAIpQLScMv5Tm5l31CUkk5w17WnYIB-g1LlPQHKOgNLi4W872bhERLw/formResponse"
+        method="POST" target="dudas_iframe" style="display:none;">
+    <input type="text" name="entry.609687656" id="g-duda">
+    <input type="text" name="entry.174317246" id="g-contacto">
+  </form>
+
+  <footer class="legal">
+    <span data-i18n="footer">© 2026 Spanish with Jordi · Preparación DELE online</span>
+    <span class="legal-links">· <a href="aviso-legal.html" data-i18n="legalNotice">Aviso legal</a> · <a href="privacidad.html" data-i18n="privacyLink">Privacidad</a></span>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/34656679262?text=Hola%20Jordi%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20tus%20clases%20%3A%29" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="ccse-preguntas.js"></script>
+  <script>
+    var translations = {
+      es: {
+        pageTitle: `Simulacro CCSE gratis: test de nacionalidad española online | Spanish with Jordi`,
+        backLink: `← Volver al inicio`,
+        eyebrow: `Examen de nacionalidad española`,
+        h1: `Simulacro del CCSE gratis`,
+        lead: `Practica con las preguntas oficiales del Instituto Cervantes, en las mismas condiciones que el día del examen. Al terminar ves tu nota y repasas tus errores.`,
+        factQ: `preguntas`,
+        factMin: `minutos`,
+        factPass: `aciertos para aprobar`,
+        homeTitle: `¿Empezamos?`,
+        homeText: `El simulacro tiene 25 preguntas al azar de las 5 tareas del examen, con el mismo reparto que el examen real.`,
+        startExam: `Empezar simulacro`,
+        startPractice: `Practicar por tareas`,
+        freeNote: `El primer simulacro es gratis y sin registro. Para seguir practicando, solo te pediré tu email una vez.`,
+        gateTitle: `¿Seguimos practicando?`,
+        gateText: `Ya has hecho tu simulacro gratis. Déjame tu email y tendrás simulacros ilimitados y la práctica por tareas, también gratis.`,
+        gateEmail: `Tu email`,
+        gatePrivacy: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>.`,
+        gateNews: `Quiero recibir por email información sobre los cursos de DELE A2 para la nacionalidad (puedes darte de baja cuando quieras).`,
+        gateBtn: `Desbloquear gratis`,
+        cancel: `Volver`,
+        prev: `← Anterior`,
+        next: `Siguiente →`,
+        finish: `Terminar y corregir`,
+        qOf: `Pregunta {n} de {t}`,
+        tarea: `Tarea {n}`,
+        nQuestions: `{n} preguntas`,
+        confirmLeft: `Te quedan {n} preguntas sin contestar. ¿Quieres corregir ya?`,
+        timeUp: `¡Se acabó el tiempo! Vamos a ver cómo te ha ido.`,
+        correct: `¡Correcto!`,
+        wrong: `Incorrecto. La respuesta correcta es la {x}`,
+        pass: `APTO`,
+        fail: `NO APTO`,
+        passMsg: `¡Enhorabuena! Con este resultado aprobarías el CCSE.`,
+        failMsg: `Para aprobar necesitas 15 aciertos. ¡Sigue practicando, que lo vas a conseguir!`,
+        practiceMsg: `Has acertado el {p}% de las preguntas de esta tarea.`,
+        reviewTitle: `Repasa tus errores`,
+        reviewNone: `¡Ninguno! Lo has acertado todo. 🎉`,
+        yourAnswer: `Tu respuesta:`,
+        noAnswer: `sin contestar`,
+        rightAnswer: `Respuesta correcta:`,
+        again: `Hacer otro simulacro`,
+        againPractice: `Practicar otra vez`,
+        backStart: `Volver al menú`,
+        a2Title: `El CCSE es solo la mitad 😉`,
+        a2Text: `Para la nacionalidad también necesitas el DELE A2, salvo si eres de un país donde el español es lengua oficial. Te preparo en grupos reducidos, con un examinador acreditado.`,
+        a2MarchTitle: `A2 Exprés · examen de marzo`,
+        a2MarchText: `Martes y jueves, de 16:30 a 17:30. ¡Aún hay plazas!`,
+        a2MayTitle: `DELE A2 · examen de mayo`,
+        a2MayText: `Martes y jueves, de 16:00 a 17:30. Empezamos el 9 de marzo.`,
+        infoTitle: `¿Cómo es el examen CCSE?`,
+        infoP1: `La prueba de <strong>Conocimientos Constitucionales y Socioculturales de España (CCSE)</strong> es uno de los requisitos para conseguir la nacionalidad española por residencia. La organiza el Instituto Cervantes y todas las preguntas salen de un manual público de 300 preguntas.`,
+        infoL1: `<strong>25 preguntas</strong> tipo test (verdadero/falso o tres opciones).`,
+        infoL2: `<strong>45 minutos</strong> para contestarlas.`,
+        infoL3: `Apruebas con <strong>15 respuestas correctas</strong>.`,
+        infoL4: `5 tareas: Gobierno y participación (10 preguntas), derechos y deberes (3), territorio y geografía (3), cultura e historia (3) y sociedad española (6).`,
+        infoP2: `Además del CCSE, para la nacionalidad necesitas el <strong>DELE A2</strong> o superior. Si quieres saber cómo es, lee <a href="blog/dele-a2-nacionalidad-espanola.html">mi guía del DELE A2 para la nacionalidad</a>.`,
+        source: `Las preguntas son las del <a href="https://cervantes.org/sites/public/produccion/files/2026-10/manual-preparacion-prueba-ccse-2026.pdf" target="_blank" rel="noopener">Manual de preparación de la prueba CCSE 2026</a> del Instituto Cervantes. Este simulador es una herramienta independiente: no está vinculado al Instituto Cervantes.`,
+        footer: `© 2026 Spanish with Jordi · Preparación DELE online`,
+        legalNotice: `Aviso legal`,
+        privacyLink: `Privacidad`,
+        t1: `Gobierno, legislación y participación ciudadana`,
+        t2: `Derechos y deberes fundamentales`,
+        t3: `Organización territorial de España. Geografía física y política`,
+        t4: `Cultura e historia de España`,
+        t5: `Sociedad española`
+      }
+    };
+
+    /* ---------- SIMULADOR ---------- */
+    var EXAM_SPLIT = { 1: 10, 2: 3, 3: 3, 4: 3, 5: 6 };
+    var EXAM_SECONDS = 45 * 60;
+    var PASS_MARK = 15;
+    var LETTERS = ['a', 'b', 'c'];
+    var dict = translations.es;
+    var S = null;          // estado de la prueba en curso
+    var timerId = null;
+    var lastView = 'home';
+    var pending = null;    // lo que quería hacer antes de pedir el email
+
+    function T(key, vars) {
+      var s = dict[key] !== undefined ? dict[key] : translations.es[key];
+      if (vars) for (var k in vars) s = s.split('{' + k + '}').join(vars[k]);
+      return s;
+    }
+    function $(id) { return document.getElementById(id); }
+    function tareaOf(q) { return Math.floor(q.id / 1000); }
+    function shuffle(a) {
+      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; }
+      return a;
+    }
+    function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+    function show(view) {
+      ['home', 'gate', 'quiz', 'result'].forEach(function (v) {
+        $('v' + v.charAt(0).toUpperCase() + v.slice(1)).hidden = v !== view;
+      });
+      lastView = view;
+      var p = $('v' + view.charAt(0).toUpperCase() + view.slice(1));
+      var top = p.getBoundingClientRect().top + window.pageYOffset - 70;
+      if (window.pageYOffset > top || view !== 'home') window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+
+    function freeUsed() { return store('ccseFreeUsed') === '1' && store('ccseUnlocked') !== '1'; }
+
+    function begin(mode, tarea) {
+      if (freeUsed()) { pending = { mode: mode, tarea: tarea }; show('gate'); return; }
+      var qs;
+      if (mode === 'exam') {
+        qs = [];
+        for (var t = 1; t <= 5; t++) {
+          var pool = CCSE_Q.filter(function (q) { return tareaOf(q) === t; });
+          qs = qs.concat(shuffle(pool).slice(0, EXAM_SPLIT[t]));
+        }
+      } else {
+        qs = shuffle(CCSE_Q.filter(function (q) { return tareaOf(q) === tarea; }));
+      }
+      S = { mode: mode, tarea: tarea, qs: qs, ans: qs.map(function () { return null; }), i: 0, start: Date.now(), done: false };
+      clearInterval(timerId);
+      $('timer').hidden = mode !== 'exam';
+      if (mode === 'exam') { tick(); timerId = setInterval(tick, 1000); }
+      renderGrid();
+      renderQ();
+      show('quiz');
+    }
+
+    function left() { return Math.max(0, EXAM_SECONDS - Math.floor((Date.now() - S.start) / 1000)); }
+    function tick() {
+      var s = left();
+      var el = $('timer');
+      el.textContent = Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
+      el.classList.toggle('low', s <= 300);
+      if (s <= 0) { clearInterval(timerId); alert(T('timeUp')); finish(); }
+    }
+
+    function answered() { return S.ans.filter(function (a) { return a !== null; }).length; }
+
+    function renderQ() {
+      var q = S.qs[S.i];
+      var a = S.ans[S.i];
+      var practice = S.mode === 'practice';
+      $('qCount').textContent = T('qOf', { n: S.i + 1, t: S.qs.length });
+      $('qTarea').textContent = T('tarea', { n: tareaOf(q) }) + ' · ' + T('t' + tareaOf(q));
+      $('qText').textContent = q.t;
+      $('bar').style.width = (answered() / S.qs.length * 100) + '%';
+      var box = $('opts');
+      box.innerHTML = '';
+      q.o.forEach(function (txt, k) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'opt';
+        b.innerHTML = '<span class="l">' + LETTERS[k] + '</span><span></span>';
+        b.lastChild.textContent = txt;
+        if (practice && a !== null) {
+          b.disabled = true;
+          if (k === q.a) b.classList.add('ok');
+          else if (k === a) b.classList.add('ko');
+        } else if (a === k) b.classList.add('sel');
+        b.addEventListener('click', function () { choose(k); });
+        box.appendChild(b);
+      });
+      var fb = $('feedback');
+      fb.hidden = !(practice && a !== null);
+      if (!fb.hidden) {
+        fb.className = 'feedback ' + (a === q.a ? 'ok' : 'ko');
+        fb.textContent = a === q.a ? T('correct') : T('wrong', { x: LETTERS[q.a] + ') ' + q.o[q.a] });
+      }
+      $('prevBtn').style.visibility = S.i > 0 ? 'visible' : 'hidden';
+      $('nextBtn').style.visibility = S.i < S.qs.length - 1 ? 'visible' : 'hidden';
+      $('grid').hidden = practice;
+      var cells = $('grid').children;
+      for (var c = 0; c < cells.length; c++) {
+        cells[c].classList.toggle('done', S.ans[c] !== null);
+        cells[c].classList.toggle('cur', c === S.i);
+      }
+    }
+
+    function renderGrid() {
+      var g = $('grid');
+      g.innerHTML = '';
+      S.qs.forEach(function (q, n) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = n + 1;
+        b.addEventListener('click', function () { S.i = n; renderQ(); });
+        g.appendChild(b);
+      });
+    }
+
+    function choose(k) {
+      if (S.mode === 'practice') {
+        if (S.ans[S.i] !== null) return;
+        S.ans[S.i] = k;
+        if (answered() >= 25) store('ccseFreeUsed', '1');
+        renderQ();
+        return;
+      }
+      S.ans[S.i] = k;
+      renderQ();
+      if (S.i < S.qs.length - 1) setTimeout(function () { if (S && !S.done) { S.i++; renderQ(); } }, 350);
+    }
+
+    function finish() {
+      if (!S || S.done) return;
+      S.done = true;
+      clearInterval(timerId);
+      if (S.mode === 'exam') store('ccseFreeUsed', '1');
+      renderResult();
+      show('result');
+    }
+
+    function renderResult() {
+      var exam = S.mode === 'exam';
+      var idx = [];
+      S.qs.forEach(function (q, n) { if (!exam && S.ans[n] === null) return; idx.push(n); });
+      var ok = idx.filter(function (n) { return S.ans[n] === S.qs[n].a; }).length;
+      var total = idx.length;
+      $('rNum').innerHTML = ok + '<small>/' + total + '</small>';
+      var v = $('rVerdict');
+      if (exam) {
+        var pass = ok >= PASS_MARK;
+        v.hidden = false;
+        v.className = 'verdict ' + (pass ? 'ok' : 'ko');
+        v.textContent = pass ? T('pass') : T('fail');
+        $('rMsg').textContent = pass ? T('passMsg') : T('failMsg');
+      } else {
+        v.hidden = true;
+        $('rMsg').textContent = T('practiceMsg', { p: total ? Math.round(ok / total * 100) : 0 });
+      }
+      var ul = $('rTareas');
+      ul.innerHTML = '';
+      ul.hidden = !exam;
+      if (exam) {
+        for (var t = 1; t <= 5; t++) {
+          var tn = idx.filter(function (n) { return tareaOf(S.qs[n]) === t; });
+          var tok = tn.filter(function (n) { return S.ans[n] === S.qs[n].a; }).length;
+          var li = document.createElement('li');
+          li.innerHTML = '<span></span><b>' + tok + '/' + tn.length + '</b>';
+          li.firstChild.textContent = T('tarea', { n: t }) + ' · ' + T('t' + t);
+          ul.appendChild(li);
+        }
+      }
+      var rv = $('rReview');
+      rv.innerHTML = '';
+      var wrong = idx.filter(function (n) { return S.ans[n] !== S.qs[n].a; });
+      if (!wrong.length) { var p0 = document.createElement('p'); p0.textContent = T('reviewNone'); rv.appendChild(p0); }
+      wrong.forEach(function (n) {
+        var q = S.qs[n];
+        var d = document.createElement('div');
+        d.className = 'rev';
+        d.innerHTML = '<p class="qt"></p><p class="yours"></p><p class="right"></p>';
+        d.children[0].textContent = q.t;
+        d.children[1].textContent = T('yourAnswer') + ' ' + (S.ans[n] === null ? T('noAnswer') : LETTERS[S.ans[n]] + ') ' + q.o[S.ans[n]]);
+        d.children[2].textContent = T('rightAnswer') + ' ' + LETTERS[q.a] + ') ' + q.o[q.a];
+        rv.appendChild(d);
+      });
+      $('againBtn').textContent = exam ? T('again') : T('againPractice');
+    }
+
+    $('startExam').addEventListener('click', function () { begin('exam'); });
+    $('showTareas').addEventListener('click', function () { $('tareaList').hidden = !$('tareaList').hidden; });
+    $('prevBtn').addEventListener('click', function () { if (S.i > 0) { S.i--; renderQ(); } });
+    $('nextBtn').addEventListener('click', function () { if (S.i < S.qs.length - 1) { S.i++; renderQ(); } });
+    $('finishBtn').addEventListener('click', function () {
+      var rest = S.qs.length - answered();
+      if (S.mode === 'exam' && rest > 0 && !confirm(T('confirmLeft', { n: rest }))) return;
+      finish();
+    });
+    $('againBtn').addEventListener('click', function () { begin(S.mode, S.tarea); });
+    document.querySelectorAll('[data-go="home"]').forEach(function (b) {
+      b.addEventListener('click', function () { clearInterval(timerId); show('home'); });
+    });
+
+    function renderTareas() {
+      var box = $('tareaList');
+      box.innerHTML = '';
+      for (var t = 1; t <= 5; t++) {
+        var n = CCSE_Q.filter(function (q) { return tareaOf(q) === t; }).length;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tarea-btn';
+        b.innerHTML = '<span><b></b><br><span></span></span><small></small>';
+        b.querySelector('b').textContent = T('tarea', { n: t });
+        b.querySelector('span span').textContent = T('t' + t);
+        b.querySelector('small').textContent = T('nQuestions', { n: n });
+        b.addEventListener('click', (function (tt) { return function () { begin('practice', tt); }; })(t));
+        box.appendChild(b);
+      }
+    }
+
+    $('gateForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = $('gateEmail').value.trim();
+      var news = $('gateNews').checked;
+      $('g-duda').value = 'CCSE · desbloqueo de simulacros · Quiere info de cursos DELE A2: ' + (news ? 'SÍ' : 'NO') + '';
+      $('g-contacto').value = email;
+      $('dudasGform').submit();
+      store('ccseUnlocked', '1');
+      var p = pending || { mode: 'exam' };
+      pending = null;
+      begin(p.mode, p.tarea);
+    });
+
+    function refreshTexts() {
+      renderTareas();
+      $('freeNote').hidden = store('ccseUnlocked') === '1';
+      if (S && lastView === 'quiz') renderQ();
+      if (S && lastView === 'result') renderResult();
+    }
+
+    /* Textos (la página va solo en español) */
+    document.querySelectorAll('[data-i18n]').forEach(function (el) { el.textContent = dict[el.getAttribute('data-i18n')]; });
+    document.querySelectorAll('[data-i18n-html]').forEach(function (el) { el.innerHTML = dict[el.getAttribute('data-i18n-html')]; });
+    refreshTexts();
+  </script>
+
+</body>
+</html>
