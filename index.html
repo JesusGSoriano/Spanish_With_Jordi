@@ -325,16 +325,6 @@
     font-size: 24px;
     margin: 0 0 22px;
   }
-  .blog-cards {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 18px;
-    max-width: 940px;
-    margin: 0 auto;
-  }
-  @media (min-width: 640px) {
-    .blog-cards { grid-template-columns: 1fr 1fr; }
-  }
   .blog-home .path-card {
     text-decoration: none;
     color: inherit;
@@ -345,8 +335,10 @@
     font-size: 20px;
     margin: 0 0 8px;
   }
-  .blog-home .path-card.latest { grid-column: 1 / -1; position: relative; border: 2px solid var(--terracotta); background: #fff; }
-  .latest-label { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--terracotta); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 14px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 10px rgba(217, 130, 46, 0.3); }
+  .blog-carousel .testi-track .path-card { flex: 0 0 100%; scroll-snap-align: center; }
+  .blog-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 14px; }
+  .blog-badges .start-badge { margin-bottom: 0; }
+  .latest-pill { display: inline-block; background: #F6E3CC; color: #B5691F; font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px; }
   .blog-home .read-more {
     font-weight: 700;
     color: var(--terracotta-dark);
@@ -638,27 +630,31 @@
 
     <div class="blog-home">
       <h2 data-i18n="blogTitle">Aprende con el blog</h2>
-      <div class="blog-cards">
-      <a class="path-card latest" href="blog/examen-ccse-nacionalidad.html" data-href-en="blog/en/ccse-exam-spanish-citizenship.html" data-href-fr="blog/fr/examen-ccse-nationalite-espagnole.html" data-href-it="blog/it/esame-ccse-cittadinanza-spagnola.html" data-href-pt="blog/pt/exame-ccse-cidadania-espanhola.html">
-        <span class="latest-label" data-i18n="blogLatest">Última publicación</span>
-        <span class="start-badge">CCSE</span>
-        <h3 data-i18n="blogPost3Title">Examen CCSE 2027: cómo es, fechas y simulacro gratis</h3>
-        <p data-i18n="blogPost3Text">Las 5 tareas, las fechas de 2027, el precio, cómo prepararlo y un simulacro gratis con las preguntas oficiales.</p>
-        <span class="read-more" data-i18n="blogRead">Leer →</span>
-      </a>
-      <a class="path-card" href="blog/dele-a2-nacionalidad-espanola.html" data-href-en="blog/en/dele-a2-spanish-citizenship.html" data-href-fr="blog/fr/dele-a2-nationalite-espagnole.html" data-href-it="blog/it/dele-a2-cittadinanza-spagnola.html" data-href-pt="blog/pt/dele-a2-cidadania-espanhola.html">
-        <span class="start-badge">DELE A2</span>
-        <h3 data-i18n="blogPost2Title">DELE A2 para la nacionalidad española: guía completa 2027</h3>
-        <p data-i18n="blogPost2Text">Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.</p>
-        <span class="read-more" data-i18n="blogRead">Leer →</span>
-      </a>
-      <a class="path-card" href="blog/dele-2027-fechas-inscripcion.html" data-href-en="blog/en/dele-2027-dates-registration.html" data-href-fr="blog/fr/dele-2027-dates-inscription.html" data-href-it="blog/it/dele-2027-date-iscrizione.html" data-href-pt="blog/pt/dele-2027-datas-inscricao.html">
-        <span class="start-badge">DELE</span>
-        <h3 data-i18n="blogPostTitle">DELE 2027: fechas, plazos y cómo inscribirte</h3>
-        <p data-i18n="blogPostText">Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.</p>
-        <span class="read-more" data-i18n="blogRead">Leer →</span>
-      </a>
+      <div class="testi-carousel blog-carousel">
+        <button type="button" class="testi-arrow prev" aria-label="Anterior">‹</button>
+        <div class="testi-track">
+          <a class="path-card" href="blog/examen-ccse-nacionalidad.html" data-href-en="blog/en/ccse-exam-spanish-citizenship.html" data-href-fr="blog/fr/examen-ccse-nationalite-espagnole.html" data-href-it="blog/it/esame-ccse-cittadinanza-spagnola.html" data-href-pt="blog/pt/exame-ccse-cidadania-espanhola.html">
+            <span class="blog-badges"><span class="start-badge">CCSE</span><span class="latest-pill" data-i18n="blogLatest">Última publicación</span></span>
+            <h3 data-i18n="blogPost3Title">Examen CCSE 2027: cómo es, fechas y simulacro gratis</h3>
+            <p data-i18n="blogPost3Text">Las 5 tareas, las fechas de 2027, el precio, cómo prepararlo y un simulacro gratis con las preguntas oficiales.</p>
+            <span class="read-more" data-i18n="blogRead">Leer →</span>
+          </a>
+          <a class="path-card" href="blog/dele-a2-nacionalidad-espanola.html" data-href-en="blog/en/dele-a2-spanish-citizenship.html" data-href-fr="blog/fr/dele-a2-nationalite-espagnole.html" data-href-it="blog/it/dele-a2-cittadinanza-spagnola.html" data-href-pt="blog/pt/dele-a2-cidadania-espanhola.html">
+            <span class="start-badge">DELE A2</span>
+            <h3 data-i18n="blogPost2Title">DELE A2 para la nacionalidad española: guía completa 2027</h3>
+            <p data-i18n="blogPost2Text">Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.</p>
+            <span class="read-more" data-i18n="blogRead">Leer →</span>
+          </a>
+          <a class="path-card" href="blog/dele-2027-fechas-inscripcion.html" data-href-en="blog/en/dele-2027-dates-registration.html" data-href-fr="blog/fr/dele-2027-dates-inscription.html" data-href-it="blog/it/dele-2027-date-iscrizione.html" data-href-pt="blog/pt/dele-2027-datas-inscricao.html">
+            <span class="start-badge">DELE</span>
+            <h3 data-i18n="blogPostTitle">DELE 2027: fechas, plazos y cómo inscribirte</h3>
+            <p data-i18n="blogPostText">Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.</p>
+            <span class="read-more" data-i18n="blogRead">Leer →</span>
+          </a>
+        </div>
+        <button type="button" class="testi-arrow next" aria-label="Siguiente">›</button>
       </div>
+      <div class="testi-dots"></div>
       <a class="all-posts" href="blog/" data-i18n="blogAll">Ver todos los artículos</a>
     </div>
 
