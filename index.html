@@ -345,6 +345,8 @@
     font-size: 20px;
     margin: 0 0 8px;
   }
+  .blog-home .path-card.latest { grid-column: 1 / -1; position: relative; border: 2px solid var(--terracotta); background: #fff; }
+  .latest-label { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--terracotta); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 14px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 10px rgba(217, 130, 46, 0.3); }
   .blog-home .read-more {
     font-weight: 700;
     color: var(--terracotta-dark);
@@ -637,6 +639,13 @@
     <div class="blog-home">
       <h2 data-i18n="blogTitle">Aprende con el blog</h2>
       <div class="blog-cards">
+      <a class="path-card latest" href="blog/examen-ccse-nacionalidad.html" data-href-en="blog/en/ccse-exam-spanish-citizenship.html" data-href-fr="blog/fr/examen-ccse-nationalite-espagnole.html" data-href-it="blog/it/esame-ccse-cittadinanza-spagnola.html" data-href-pt="blog/pt/exame-ccse-cidadania-espanhola.html">
+        <span class="latest-label" data-i18n="blogLatest">Última publicación</span>
+        <span class="start-badge">CCSE</span>
+        <h3 data-i18n="blogPost3Title">Examen CCSE 2027: cómo es, fechas y simulacro gratis</h3>
+        <p data-i18n="blogPost3Text">Las 5 tareas, las fechas de 2027, el precio, cómo prepararlo y un simulacro gratis con las preguntas oficiales.</p>
+        <span class="read-more" data-i18n="blogRead">Leer →</span>
+      </a>
       <a class="path-card" href="blog/dele-a2-nacionalidad-espanola.html" data-href-en="blog/en/dele-a2-spanish-citizenship.html" data-href-fr="blog/fr/dele-a2-nationalite-espagnole.html" data-href-it="blog/it/dele-a2-cittadinanza-spagnola.html" data-href-pt="blog/pt/dele-a2-cidadania-espanhola.html">
         <span class="start-badge">DELE A2</span>
         <h3 data-i18n="blogPost2Title">DELE A2 para la nacionalidad española: guía completa 2027</h3>
@@ -758,6 +767,9 @@
         testiTitle: `Lo que dicen mis alumnos`,
         blogAll: `Ver todos los artículos`,
         blogPostTitle: `DELE 2027: fechas, plazos y cómo inscribirte`,
+        blogLatest: `Última publicación`,
+        blogPost3Title: `Examen CCSE 2027: cómo es, fechas y simulacro gratis`,
+        blogPost3Text: `Las 5 tareas, las fechas de 2027, el precio, cómo prepararlo y un simulacro gratis con las preguntas oficiales.`,
         blogPost2Title: `DELE A2 para la nacionalidad española: guía completa 2027`,
         blogPostText: `Todas las convocatorias de 2027, qué fecha te conviene según tu nivel y cómo inscribirte paso a paso.`,
         blogPost2Text: `Quién lo necesita, quién está exento, cómo es el examen, el CCSE y consejos de examinador para aprobar a la primera.`,
@@ -802,6 +814,9 @@
         testiTitle: `What my students say`,
         blogAll: `See all articles`,
         blogPostTitle: `DELE 2027: exam dates, deadlines and how to register`,
+        blogLatest: `Latest post`,
+        blogPost3Title: `CCSE exam 2027: what it's like, dates and a free mock exam`,
+        blogPost3Text: `The 5 parts, the 2027 dates, the price, how to prepare and a free mock exam with the official questions.`,
         blogPost2Title: `DELE A2 for Spanish citizenship: the complete 2027 guide`,
         blogPostText: `All the 2027 exam sessions, which date suits your level and how to register, step by step.`,
         blogPost2Text: `Who needs it, who is exempt, what the exam is like, the CCSE and an examiner's tips to pass first time.`,
@@ -846,6 +861,9 @@
         testiTitle: `Ce que disent mes élèves`,
         blogAll: `Voir tous les articles`,
         blogPostTitle: `DELE 2027 : dates, délais et comment s'inscrire`,
+        blogLatest: `Dernier article`,
+        blogPost3Title: `Examen CCSE 2027 : comment il se déroule, dates et examen blanc gratuit`,
+        blogPost3Text: `Les 5 épreuves, les dates de 2027, le prix, comment le préparer et un examen blanc gratuit avec les questions officielles.`,
         blogPost2Title: `DELE A2 pour la nationalité espagnole : le guide complet 2027`,
         blogPostText: `Toutes les sessions 2027, la date qui convient à votre niveau et comment vous inscrire, étape par étape.`,
         blogPost2Text: `Qui en a besoin, qui en est dispensé, comment se déroule l'examen, le CCSE et les conseils d'un examinateur pour réussir du premier coup.`,
@@ -890,6 +908,9 @@
         testiTitle: `Cosa dicono i miei studenti`,
         blogAll: `Vedi tutti gli articoli`,
         blogPostTitle: `DELE 2027: date, scadenze e come iscriversi`,
+        blogLatest: `Ultimo articolo`,
+        blogPost3Title: `Esame CCSE 2027: com'è, date e simulazione gratis`,
+        blogPost3Text: `Le 5 prove, le date del 2027, il prezzo, come prepararlo e una simulazione gratis con le domande ufficiali.`,
         blogPost2Title: `DELE A2 per la cittadinanza spagnola: la guida completa 2027`,
         blogPostText: `Tutte le sessioni del 2027, la data giusta per il tuo livello e come iscriverti, passo dopo passo.`,
         blogPost2Text: `Chi ne ha bisogno, chi è esente, com'è l'esame, il CCSE e i consigli di un esaminatore per superarlo al primo colpo.`,
@@ -934,6 +955,9 @@
         testiTitle: `O que dizem os meus alunos`,
         blogAll: `Ver todos os artigos`,
         blogPostTitle: `DELE 2027: datas, prazos e como se inscrever`,
+        blogLatest: `Última publicação`,
+        blogPost3Title: `Exame CCSE 2027: como é, datas e simulado grátis`,
+        blogPost3Text: `As 5 tarefas, as datas de 2027, o preço, como se preparar e um simulado grátis com as perguntas oficiais.`,
         blogPost2Title: `DELE A2 para a cidadania espanhola: guia completo 2027`,
         blogPostText: `Todas as datas de 2027, qual delas combina com o seu nível e como se inscrever, passo a passo.`,
         blogPost2Text: `Quem precisa, quem está dispensado, como é a prova, o CCSE e dicas de examinador para passar de primeira.`,
