@@ -871,6 +871,14 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .ccse-banner { position: relative; overflow: hidden; display: flex; align-items: center; gap: 16px; max-width: 640px; margin: 0 auto 30px; padding: 22px 20px 18px; border-radius: 16px; background: linear-gradient(135deg, #40492A, #5C6B3B); color: #D9D6C4; text-decoration: none; text-align: left; box-shadow: 0 8px 22px rgba(64, 73, 42, 0.25); transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .ccse-banner::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(to right, #AA151B 0 25%, #F1BF00 25% 75%, #AA151B 75% 100%); }
+  .ccse-banner:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(64, 73, 42, 0.32); }
+  .ccse-ico { flex: none; width: 52px; height: 52px; border-radius: 50%; background: rgba(247, 239, 220, 0.14); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+  .ccse-txt { flex: 1; font-size: 14px; line-height: 1.45; }
+  .ccse-txt strong { display: block; font-family: Georgia, 'Times New Roman', serif; font-size: 18px; color: #fff; margin-bottom: 3px; }
+  .ccse-go { flex: none; background: #D9822E; color: #fff; font-weight: 700; font-size: 14px; padding: 10px 16px; border-radius: 999px; white-space: nowrap; }
+  @media (max-width: 560px) { .ccse-banner { flex-wrap: wrap; } .ccse-txt { flex-basis: calc(100% - 68px); } .ccse-go { width: 100%; text-align: center; } }
   .trial-note { margin: 0 0 10px; padding: 9px 12px; border-radius: 10px; background: rgba(92, 107, 59, 0.10); color: #40492A; font-size: 13px; line-height: 1.45; text-align: center; }
   .trial-note strong { font-size: 14px; }
   .faq-sec { padding: 48px 20px 44px; }
@@ -946,6 +954,14 @@
 
     </div>
 
+  </div>
+
+  <div class="wrap" style="padding-top: 34px;">
+    <a class="ccse-banner" href="ccse.html">
+      <span class="ccse-ico" aria-hidden="true">🏛️</span>
+      <span class="ccse-txt"><strong data-i18n="ccseBanTitle">¿Vas a pedir la nacionalidad?</strong><span data-i18n="ccseBanText">Practica gratis el examen CCSE con las preguntas oficiales: 25 preguntas, 45 minutos y tu nota al momento.</span></span>
+      <span class="ccse-go" data-i18n="ccseBanBtn">Hacer el simulacro →</span>
+    </a>
   </div>
 
   <div class="wrap testimonios">
@@ -1220,6 +1236,9 @@
         ctaInscribirme: `Inscribirme →`,
         friendPromo: `👫 ¿Vienes con un amigo?<br>15€ menos el primer mes cada uno. <strong>Pídeme el código.</strong>`,
         levelTest: `Si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí`,
+        ccseBanTitle: `¿Vas a pedir la nacionalidad?`,
+        ccseBanText: `Practica gratis el examen CCSE con las preguntas oficiales: 25 preguntas, 45 minutos y tu nota al momento.`,
+        ccseBanBtn: `Hacer el simulacro →`,
         ccseLink: `Simulacro CCSE gratis`,
         examTitle: `Convocatoria de marzo`,
         febMonth: `Marzo 2027`,
@@ -1294,6 +1313,9 @@
         ctaInscribirme: `Enroll →`,
         friendPromo: `👫 Coming with a friend?<br>15€ off the first month for each of you. <strong>Ask me for the code.</strong>`,
         levelTest: `Don't know your level?<br class="br-narrow"> Take the free test here`,
+        ccseBanTitle: `Applying for Spanish citizenship?`,
+        ccseBanText: `Practise the CCSE exam for free with the official questions: 25 questions, 45 minutes and your score straight away.`,
+        ccseBanBtn: `Take the mock exam →`,
         ccseLink: `Free CCSE mock exam`,
         examTitle: `March exam sitting`,
         febMonth: `March 2027`,
@@ -1368,6 +1390,9 @@
         ctaInscribirme: `M'inscrire →`,
         friendPromo: `👫 Vous venez avec un ami ?<br>15€ de moins sur le premier mois pour chacun. <strong>Demandez-moi le code.</strong>`,
         levelTest: `Si vous ne connaissez pas votre niveau,<br class="br-narrow"> faites le test gratuit ici`,
+        ccseBanTitle: `Vous demandez la nationalité espagnole ?`,
+        ccseBanText: `Entraînez-vous gratuitement à l'examen CCSE avec les questions officielles : 25 questions, 45 minutes et votre note immédiatement.`,
+        ccseBanBtn: `Faire l'examen blanc →`,
         ccseLink: `Examen blanc CCSE gratuit`,
         examTitle: `Session de mars`,
         febMonth: `Mars 2027`,
@@ -1442,6 +1467,9 @@
         ctaInscribirme: `Iscrivimi →`,
         friendPromo: `👫 Vieni con un amico?<br>15€ in meno sul primo mese a testa. <strong>Chiedimi il codice.</strong>`,
         levelTest: `Se non conosci il tuo livello,<br class="br-narrow"> fai il test gratuito qui`,
+        ccseBanTitle: `Chiedi la cittadinanza spagnola?`,
+        ccseBanText: `Esercitati gratis per l'esame CCSE con le domande ufficiali: 25 domande, 45 minuti e il tuo voto subito.`,
+        ccseBanBtn: `Fai la simulazione →`,
         ccseLink: `Simulazione CCSE gratis`,
         examTitle: `Sessione di marzo`,
         febMonth: `Marzo 2027`,
@@ -1516,6 +1544,9 @@
         ctaInscribirme: `Quero me inscrever →`,
         friendPromo: `👫 Vai vir com um amigo?<br>15€ de desconto no primeiro mês para cada um. <strong>É só me pedir o código.</strong>`,
         levelTest: `Se você não sabe o seu nível,<br class="br-narrow"> faça o teste grátis aqui`,
+        ccseBanTitle: `Vai pedir a nacionalidade espanhola?`,
+        ccseBanText: `Pratique de graça para o exame CCSE com as perguntas oficiais: 25 perguntas, 45 minutos e sua nota na hora.`,
+        ccseBanBtn: `Fazer o simulado →`,
         ccseLink: `Simulado CCSE grátis`,
         examTitle: `Prova de março`,
         febMonth: `Março de 2027`,

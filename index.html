@@ -376,7 +376,6 @@
     text-decoration: none;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
   }
-  .level-test.ccse-link { margin-top: -14px; border-style: solid; border-color: rgba(90, 63, 40, 0.18); }
   .level-test:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(217, 130, 46, 0.2); }
 
   footer.legal {
@@ -504,6 +503,14 @@
   .dudas-form .consent input, .consent input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; accent-color: #40492A; cursor: pointer; }
   .consent a { color: inherit; text-decoration: underline; }
   .legal-links a { color: inherit; }
+  .ccse-banner { position: relative; overflow: hidden; display: flex; align-items: center; gap: 16px; max-width: 640px; margin: 0 auto 30px; padding: 22px 20px 18px; border-radius: 16px; background: linear-gradient(135deg, #40492A, #5C6B3B); color: #D9D6C4; text-decoration: none; text-align: left; box-shadow: 0 8px 22px rgba(64, 73, 42, 0.25); transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .ccse-banner::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(to right, #AA151B 0 25%, #F1BF00 25% 75%, #AA151B 75% 100%); }
+  .ccse-banner:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(64, 73, 42, 0.32); }
+  .ccse-ico { flex: none; width: 52px; height: 52px; border-radius: 50%; background: rgba(247, 239, 220, 0.14); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+  .ccse-txt { flex: 1; font-size: 14px; line-height: 1.45; }
+  .ccse-txt strong { display: block; font-family: Georgia, 'Times New Roman', serif; font-size: 18px; color: #fff; margin-bottom: 3px; }
+  .ccse-go { flex: none; background: #D9822E; color: #fff; font-weight: 700; font-size: 14px; padding: 10px 16px; border-radius: 999px; white-space: nowrap; }
+  @media (max-width: 560px) { .ccse-banner { flex-wrap: wrap; } .ccse-txt { flex-basis: calc(100% - 68px); } .ccse-go { width: 100%; text-align: center; } }
 </style>
 </head>
 <body>
@@ -554,8 +561,10 @@
       <span data-i18n-html="levelTest">Y si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí</span>
     </a>
 
-    <a class="level-test ccse-link" href="ccse.html">
-      <span data-i18n-html="ccseLink">📝 ¿Vas a pedir la nacionalidad?<br class="br-narrow"> Haz gratis el simulacro del CCSE</span>
+    <a class="ccse-banner" href="ccse.html">
+      <span class="ccse-ico" aria-hidden="true">🏛️</span>
+      <span class="ccse-txt"><strong data-i18n="ccseBanTitle">¿Vas a pedir la nacionalidad?</strong><span data-i18n="ccseBanText">Practica gratis el examen CCSE con las preguntas oficiales: 25 preguntas, 45 minutos y tu nota al momento.</span></span>
+      <span class="ccse-go" data-i18n="ccseBanBtn">Hacer el simulacro →</span>
     </a>
 
     <div class="testimonios">
@@ -737,7 +746,9 @@
         convText: `Grupos de conversación A2/B1 y B2/C1 para ganar fluidez y perder el miedo a hablar. Dos horas a la semana, los viernes.`,
         convBtn: `Ver grupos`,
         levelTest: `Y si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí`,
-        ccseLink: `📝 ¿Vas a pedir la nacionalidad?<br class="br-narrow"> Haz gratis el simulacro del CCSE`,
+        ccseBanTitle: `¿Vas a pedir la nacionalidad?`,
+        ccseBanText: `Practica gratis el examen CCSE con las preguntas oficiales: 25 preguntas, 45 minutos y tu nota al momento.`,
+        ccseBanBtn: `Hacer el simulacro →`,
         testiPassed: `Aprobó el DELE B2`,
         testiGeneral: `Clases de español general`,
         testiWaitA2: `Esperando resultados del DELE A2`,
@@ -779,7 +790,9 @@
         convText: `A2/B1 and B2/C1 conversation groups to gain fluency and lose your fear of speaking. Two hours a week, on Fridays.`,
         convBtn: `See groups`,
         levelTest: `Don't know your level?<br class="br-narrow"> Take the free test here`,
-        ccseLink: `📝 Applying for Spanish citizenship?<br class="br-narrow"> Try the free CCSE mock exam`,
+        ccseBanTitle: `Applying for Spanish citizenship?`,
+        ccseBanText: `Practise the CCSE exam for free with the official questions: 25 questions, 45 minutes and your score straight away.`,
+        ccseBanBtn: `Take the mock exam →`,
         testiPassed: `Passed the DELE B2`,
         testiGeneral: `General Spanish classes`,
         testiWaitA2: `Awaiting DELE A2 results`,
@@ -821,7 +834,9 @@
         convText: `Groupes de conversation A2/B1 et B2/C1 pour gagner en aisance et perdre la peur de parler. Deux heures par semaine, le vendredi.`,
         convBtn: `Voir les groupes`,
         levelTest: `Et si vous ne connaissez pas votre niveau,<br class="br-narrow"> faites le test gratuit ici`,
-        ccseLink: `📝 Vous demandez la nationalité espagnole ?<br class="br-narrow"> Faites l'examen blanc du CCSE gratuit`,
+        ccseBanTitle: `Vous demandez la nationalité espagnole ?`,
+        ccseBanText: `Entraînez-vous gratuitement à l'examen CCSE avec les questions officielles : 25 questions, 45 minutes et votre note immédiatement.`,
+        ccseBanBtn: `Faire l'examen blanc →`,
         testiPassed: `A réussi le DELE B2`,
         testiGeneral: `Cours d'espagnol général`,
         testiWaitA2: `En attente des résultats du DELE A2`,
@@ -863,7 +878,9 @@
         convText: `Gruppi di conversazione A2/B1 e B2/C1 per acquistare scioltezza e perdere la paura di parlare. Due ore a settimana, il venerdì.`,
         convBtn: `Vedi i gruppi`,
         levelTest: `E se non conosci il tuo livello,<br class="br-narrow"> fai il test gratuito qui`,
-        ccseLink: `📝 Chiedi la cittadinanza spagnola?<br class="br-narrow"> Fai gratis la simulazione del CCSE`,
+        ccseBanTitle: `Chiedi la cittadinanza spagnola?`,
+        ccseBanText: `Esercitati gratis per l'esame CCSE con le domande ufficiali: 25 domande, 45 minuti e il tuo voto subito.`,
+        ccseBanBtn: `Fai la simulazione →`,
         testiPassed: `Ha superato il DELE B2`,
         testiGeneral: `Lezioni di spagnolo generale`,
         testiWaitA2: `In attesa dei risultati del DELE A2`,
@@ -905,7 +922,9 @@
         convText: `Grupos de conversação A2/B1 e B2/C1 para ganhar fluência e perder o medo de falar. Duas horas por semana, às sextas.`,
         convBtn: `Ver grupos`,
         levelTest: `E se você não sabe o seu nível,<br class="br-narrow"> faça o teste grátis aqui`,
-        ccseLink: `📝 Vai pedir a nacionalidade espanhola?<br class="br-narrow"> Faça grátis o simulado do CCSE`,
+        ccseBanTitle: `Vai pedir a nacionalidade espanhola?`,
+        ccseBanText: `Pratique de graça para o exame CCSE com as perguntas oficiais: 25 perguntas, 45 minutos e sua nota na hora.`,
+        ccseBanBtn: `Fazer o simulado →`,
         testiPassed: `Aprovado no DELE B2`,
         testiGeneral: `Aulas de espanhol geral`,
         testiWaitA2: `Aguardando o resultado do DELE A2`,
