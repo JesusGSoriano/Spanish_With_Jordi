@@ -190,13 +190,13 @@
         <button type="button" class="btn btn-alt" id="showTareas" data-i18n="startPractice">Practicar por tareas</button>
       </div>
       <div class="tareas" id="tareaList" hidden></div>
-      <p class="free-note" id="freeNote" data-i18n="freeNote">El primer simulacro es gratis y sin registro. Para seguir practicando, solo te pediré tu email una vez.</p>
+      <p class="free-note" id="freeNote" data-i18n="freeNote">Puedes hacer un simulacro completo o 25 preguntas de práctica gratis y sin registro. Para seguir practicando, solo te pediré tu email una vez.</p>
     </div>
 
     <!-- EMAIL -->
     <div class="panel" id="vGate" hidden>
       <h2 data-i18n="gateTitle">¿Seguimos practicando?</h2>
-      <p data-i18n="gateText">Ya has hecho tu simulacro gratis. Déjame tu email y tendrás simulacros ilimitados y la práctica por tareas, también gratis.</p>
+      <p data-i18n="gateText">Ya has usado tu práctica gratis. Déjame tu email y tendrás simulacros ilimitados y las 300 preguntas por tareas, también gratis.</p>
       <form class="gate-form" id="gateForm">
         <label class="f" for="gateEmail" data-i18n="gateEmail">Tu email</label>
         <input type="email" id="gateEmail" required autocomplete="email">
@@ -302,9 +302,9 @@
         homeText: `El simulacro tiene 25 preguntas al azar de las 5 tareas del examen, con el mismo reparto que el examen real.`,
         startExam: `Empezar simulacro`,
         startPractice: `Practicar por tareas`,
-        freeNote: `El primer simulacro es gratis y sin registro. Para seguir practicando, solo te pediré tu email una vez.`,
+        freeNote: `Puedes hacer un simulacro completo o 25 preguntas de práctica gratis y sin registro. Para seguir practicando, solo te pediré tu email una vez.`,
         gateTitle: `¿Seguimos practicando?`,
-        gateText: `Ya has hecho tu simulacro gratis. Déjame tu email y tendrás simulacros ilimitados y la práctica por tareas, también gratis.`,
+        gateText: `Ya has usado tu práctica gratis. Déjame tu email y tendrás simulacros ilimitados y las 300 preguntas por tareas, también gratis.`,
         gateEmail: `Tu email`,
         gatePrivacy: `He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>.`,
         gateNews: `Quiero recibir por email información sobre los cursos de DELE A2 para la nacionalidad (puedes darte de baja cuando quieras).`,
@@ -362,6 +362,7 @@
     var EXAM_SPLIT = { 1: 10, 2: 3, 3: 3, 4: 3, 5: 6 };
     var EXAM_SECONDS = 45 * 60;
     var PASS_MARK = 15;
+    var FREE_PRACTICE = 25; // preguntas de práctica gratis antes de pedir el email
     var LETTERS = ['a', 'b', 'c'];
     var dict = translations.es;
     var S = null;          // estado de la prueba en curso
@@ -482,7 +483,11 @@
       if (S.mode === 'practice') {
         if (S.ans[S.i] !== null) return;
         S.ans[S.i] = k;
-        if (answered() >= 25) store('ccseFreeUsed', '1');
+        if (store('ccseUnlocked') !== '1') {
+          var used = (parseInt(store('ccsePracticeN'), 10) || 0) + 1;
+          store('ccsePracticeN', String(used));
+          if (used >= FREE_PRACTICE) store('ccseFreeUsed', '1');
+        }
         renderQ();
         return;
       }
@@ -551,7 +556,11 @@
     $('startExam').addEventListener('click', function () { begin('exam'); });
     $('showTareas').addEventListener('click', function () { $('tareaList').hidden = !$('tareaList').hidden; });
     $('prevBtn').addEventListener('click', function () { if (S.i > 0) { S.i--; renderQ(); } });
-    $('nextBtn').addEventListener('click', function () { if (S.i < S.qs.length - 1) { S.i++; renderQ(); } });
+    $('nextBtn').addEventListener('click', function () {
+      if (S.i >= S.qs.length - 1) return;
+      if (S.mode === 'practice' && freeUsed()) { pending = { resume: true }; show('gate'); return; }
+      S.i++; renderQ();
+    });
     $('finishBtn').addEventListener('click', function () {
       var rest = S.qs.length - answered();
       if (S.mode === 'exam' && rest > 0 && !confirm(T('confirmLeft', { n: rest }))) return;
@@ -583,12 +592,13 @@
       e.preventDefault();
       var email = $('gateEmail').value.trim();
       var news = $('gateNews').checked;
-      $('g-duda').value = 'CCSE · desbloqueo de simulacros · Quiere info de cursos DELE A2: ' + (news ? 'SÍ' : 'NO') + '';
+      $('g-duda').value = 'CCSE · desbloqueo del simulador · Quiere info de cursos DELE A2: ' + (news ? 'SÍ' : 'NO') + '';
       $('g-contacto').value = email;
       $('dudasGform').submit();
       store('ccseUnlocked', '1');
       var p = pending || { mode: 'exam' };
       pending = null;
+      if (p.resume && S && !S.done) { if (S.i < S.qs.length - 1) S.i++; renderQ(); show('quiz'); return; }
       begin(p.mode, p.tarea);
     });
 
