@@ -105,6 +105,14 @@
           <span class="read">Ler →</span>
         </a>
       </div>
+      <div class="post-stack" data-post="ccse">
+        <a class="post-card on" data-lang="es" lang="es" href="examen-ccse-nacionalidad.html">
+          <span class="card-top"><span class="tag">CCSE</span><span class="card-num">03</span></span>
+          <h2>Examen CCSE 2027: cómo es, fechas y simulacro gratis</h2>
+          <p>Las 5 tareas, las fechas de 2027, el precio, cómo prepararlo y un simulacro gratis con las preguntas oficiales.</p>
+          <span class="read">Leer →</span>
+        </a>
+      </div>
     </div>
   </div>
 
@@ -135,8 +143,9 @@
         seg.style.setProperty('--i', i);
         btns.forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-lang') === lang ? 'true' : 'false'); });
         document.querySelectorAll('.post-stack').forEach(function (stack) {
+          var cardLang = stack.querySelector('.post-card[data-lang="' + lang + '"]') ? lang : 'es';
           stack.querySelectorAll('.post-card').forEach(function (card) {
-            var on = card.getAttribute('data-lang') === lang;
+            var on = card.getAttribute('data-lang') === cardLang;
             card.classList.toggle('on', on);
             if (on && animate) { card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap'); }
           });
