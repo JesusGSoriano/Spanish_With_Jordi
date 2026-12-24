@@ -878,6 +878,10 @@
     border-radius: 999px;
     vertical-align: 1px;
   }
+  .week-more { flex: 0 0 calc(50% - 8px); scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 22px; border-radius: 16px; border: 2px dashed rgba(217, 130, 46, 0.55); background: #FBF4E6; }
+  .week-more strong { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; color: #40492A; margin-bottom: 8px; }
+  .week-more p { margin: 0; font-size: 14px; line-height: 1.5; color: #5A5340; }
+  @media (max-width: 560px) { .week-more { flex-basis: 84%; } }
   .wc-gram { display: block; margin-top: 5px; font-size: 13px; color: #6b6252; }
   [data-until][hidden], .prog-section[hidden] { display: none !important; }
   .prog-section + .prog-section { margin-top: 34px; }
@@ -1292,6 +1296,10 @@
           <div class="week-head">Semana</div>
           <div class="week-class"><span class="wc-day" data-date="2027-03-19">Viernes</span><span class="wc-topic" data-i18n="pv08">Las Fallas y las fiestas de primavera 🔥</span><span class="wc-gram" data-i18n="pv08g">Contar una tradición</span></div>
         </div>
+        <div class="week-more">
+          <strong data-i18n="progMoreTitle">Y seguimos… ✨</strong>
+          <p data-i18n="progMoreText">El grupo no tiene fecha de fin: cada viernes hay un tema nuevo y puedes unirte cuando quieras.</p>
+        </div>
       </div>
       <button type="button" class="prog-arrow next" aria-label="Siguiente">›</button>
     </div>
@@ -1565,6 +1573,8 @@
         progTitle: `Próximas clases: lunes y miércoles`,
         progSubtitle: `Grupo A2/B1, hasta el 27 de enero. El lunes, el tema de la semana; el miércoles, la clase Plus para seguir practicándolo.`,
         progSubtitleFri: `Grupo A2/B1. Cada viernes, un tema nuevo: en la primera hora lo trabajamos y en la segunda lo ponemos en práctica.`,
+        progMoreTitle: `Y seguimos… ✨`,
+        progMoreText: `El grupo no tiene fecha de fin: cada viernes hay un tema nuevo y puedes unirte cuando quieras.`,
         progTitleFri: `Próximas clases: viernes`,
         g0Level: `A2/B1 · Lunes y miércoles`,
         g0Tagline: `Último mes: hasta el 27 de enero`,
@@ -1707,6 +1717,8 @@
         progTitle: `Upcoming classes: Mondays & Wednesdays`,
         progSubtitle: `A2/B1 group, until January 27. On Monday, the topic of the week; on Wednesday, the Plus class to keep practising it.`,
         progSubtitleFri: `A2/B1 group. Every Friday, a new topic: in the first hour we work on it and in the second we put it into practice.`,
+        progMoreTitle: `And we keep going… ✨`,
+        progMoreText: `The group has no end date: there's a new topic every Friday and you can join whenever you like.`,
         progTitleFri: `Upcoming classes: Fridays`,
         g0Level: `A2/B1 · Mondays & Wednesdays`,
         g0Tagline: `Last month: until January 27`,
@@ -1849,6 +1861,8 @@
         progTitle: `Prochains cours : lundi et mercredi`,
         progSubtitle: `Groupe A2/B1, jusqu'au 27 janvier. Le lundi, le thème de la semaine ; le mercredi, le cours Plus pour continuer à le pratiquer.`,
         progSubtitleFri: `Groupe A2/B1. Chaque vendredi, un nouveau thème : la première heure, on le travaille et la deuxième, on le met en pratique.`,
+        progMoreTitle: `Et on continue… ✨`,
+        progMoreText: `Le groupe n'a pas de date de fin : chaque vendredi, un nouveau thème, et vous pouvez nous rejoindre quand vous voulez.`,
         progTitleFri: `Prochains cours : vendredi`,
         g0Level: `A2/B1 · Lundi et mercredi`,
         g0Tagline: `Dernier mois : jusqu'au 27 janvier`,
@@ -1991,6 +2005,8 @@
         progTitle: `Prossime lezioni: lunedì e mercoledì`,
         progSubtitle: `Gruppo A2/B1, fino al 27 gennaio. Il lunedì, il tema della settimana; il mercoledì, la lezione Plus per continuare a praticarlo.`,
         progSubtitleFri: `Gruppo A2/B1. Ogni venerdì un tema nuovo: nella prima ora lo lavoriamo e nella seconda lo mettiamo in pratica.`,
+        progMoreTitle: `E andiamo avanti… ✨`,
+        progMoreText: `Il gruppo non ha una data di fine: ogni venerdì c'è un tema nuovo e puoi unirti quando vuoi.`,
         progTitleFri: `Prossime lezioni: venerdì`,
         g0Level: `A2/B1 · Lunedì e mercoledì`,
         g0Tagline: `Ultimo mese: fino al 27 gennaio`,
@@ -2133,6 +2149,8 @@
         progTitle: `Próximas aulas: segundas e quartas`,
         progSubtitle: `Grupo A2/B1, até 27 de janeiro. Na segunda, o tema da semana; na quarta, a aula Plus para continuar praticando.`,
         progSubtitleFri: `Grupo A2/B1. Toda sexta, um tema novo: na primeira hora trabalhamos o tema e na segunda colocamos em prática.`,
+        progMoreTitle: `E seguimos… ✨`,
+        progMoreText: `O grupo não tem data para acabar: toda sexta tem um tema novo e você pode entrar quando quiser.`,
         progTitleFri: `Próximas aulas: sextas`,
         g0Level: `A2/B1 · Segundas e quartas`,
         g0Tagline: `Último mês: até 27 de janeiro`,
