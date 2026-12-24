@@ -878,6 +878,9 @@
     border-radius: 999px;
     vertical-align: 1px;
   }
+  .wc-gram { display: block; margin-top: 5px; font-size: 13px; color: #6b6252; }
+  [data-until][hidden], .prog-section[hidden] { display: none !important; }
+  .prog-section + .prog-section { margin-top: 34px; }
   .wc-topic { display: block; margin-top: 4px; font-size: 17px; font-weight: 700; color: #40492A; line-height: 1.3; }
   .prog-arrow {
     position: absolute;
@@ -1027,7 +1030,7 @@
     <div class="section-title">
       <h2 data-i18n="gruposTitle">Elige tu grupo</h2>
       <div class="divider"></div>
-      <p class="cursos-subtitle" data-i18n="gruposSubtitle">Dos horas a la semana, los viernes: tiempo de sobra para hablar.</p>
+      <p class="cursos-subtitle" data-i18n="gruposSubtitle">Grupos reducidos, en directo y con un tema nuevo cada semana.</p>
       <a class="level-test" href="https://forms.gle/KLJH7u2iUeWmRHWD9" target="_blank" rel="noopener">
         <span data-i18n-html="levelTest">Si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí</span>
       </a>
@@ -1035,13 +1038,37 @@
 
     <div class="courses">
 
-      <div class="card">
+      <div class="card" data-until="2027-01-27">
         <div class="icon">☕</div>
-        <h3 data-i18n="g1Level">Grupo A2/B1</h3>
+        <h3 data-i18n="g0Level">A2/B1 · Lunes y miércoles</h3>
+        <div class="tagline" data-i18n="g0Tagline">Último mes: hasta el 27 de enero</div>
+        <ul>
+          <li data-i18n="g0Clase">Lunes de 20:00 a 21:00 (hora de Madrid)</li>
+          <li data-i18n="g0Extra">Miércoles de 20:00 a 21:00 (solo plan Plus)</li>
+          <li data-i18n="liReducidos">Grupos de 3 a 5 personas</li>
+          <li data-i18n="liOnline">100% online</li>
+        </ul>
+        <p class="trial-note" data-i18n-html="trialNote"><strong>Primera semana de prueba</strong><br>Si no te convence, te devuelvo el dinero.</p>
+        <a href="https://buy.stripe.com/eVqbJ3eb1h0abk6aAK3ZK0g" class="price-box">
+          <div class="amount" data-i18n="plan1Price">49€/mes</div>
+          <div class="note" data-i18n="plan1Note">1 hora a la semana</div>
+          <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
+        </a>
+        <a href="https://buy.stripe.com/fZu3cx2sjcJUag2bEO3ZK0d" class="price-box">
+          <div class="amount" data-i18n="plan2Price">89€/mes</div>
+          <div class="note" data-i18n="g0PlusNote">Plus: 2 horas a la semana</div>
+          <div class="cta-label" data-i18n="ctaInscribirme">Inscribirme →</div>
+        </a>
+        <p class="card-promo" data-i18n-html="friendPromo">¿Vienes con un amigo? 👫<br>Tenéis descuento los dos.<br><strong>Avísame y te mando el código.</strong></p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🥘</div>
+        <h3 data-i18n="g1Level">A2/B1 · Viernes</h3>
         <div class="tagline" data-i18n="g1Tagline">Pierde el miedo a hablar</div>
         <ul>
           <li data-i18n="g1Clase">Viernes de 19:00 a 21:00 (hora de Madrid)</li>
-          <li data-i18n="g1Fin">Nuevo horario desde el 29 de enero</li>
+          <li data-i18n="g1Fin">Empezamos el 29 de enero</li>
           <li data-i18n="liReducidos">Grupos de 3 a 5 personas</li>
           <li data-i18n="liOnline">100% online</li>
         </ul>
@@ -1156,11 +1183,11 @@
     </div>
   </div>
 
-  <div class="wrap" id="programa">
+  <div class="wrap prog-section" id="programa">
     <div class="section-title">
-      <h2 data-i18n="progTitle">Próximas clases</h2>
+      <h2 data-i18n="progTitle">Próximas clases: lunes y miércoles</h2>
       <div class="divider"></div>
-      <p class="cursos-subtitle" data-i18n="progSubtitle">Grupo A2/B1. Cada viernes, un tema nuevo: en la primera hora lo trabajamos y en la segunda lo ponemos en práctica.</p>
+      <p class="cursos-subtitle" data-i18n="progSubtitle">Grupo A2/B1, hasta el 27 de enero. El lunes, el tema de la semana; el miércoles, la clase Plus para seguir practicándolo.</p>
     </div>
     <div class="prog-carousel">
       <button type="button" class="prog-arrow prev" aria-label="Anterior">‹</button>
@@ -1199,6 +1226,71 @@
           <div class="week-head">Semana del 28 de diciembre</div>
           <div class="week-class"><span class="wc-day" data-date="2026-12-28">Lunes 28</span><span class="wc-topic" data-i18n="prog13">El Día de los Inocentes 😜</span></div>
           <div class="week-class plus"><span class="wc-day" data-date="2026-12-30">Miércoles 30</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog14">Nochevieja y propósitos 🥂</span></div>
+        </div>
+        <div class="week" data-start="2027-01-04" data-end="2027-01-04">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-01-04">Lunes 4</span><span class="wc-topic" data-i18n="prog15">Los Reyes Magos 👑</span></div>
+        </div>
+        <div class="week" data-start="2027-01-11" data-end="2027-01-13">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-01-11">Lunes 11</span><span class="wc-topic" data-i18n="prog16">El trabajo de mis sueños 💼</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2027-01-13">Miércoles</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog17">Una entrevista de trabajo 🤝</span></div>
+        </div>
+        <div class="week" data-start="2027-01-18" data-end="2027-01-20">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-01-18">Lunes 18</span><span class="wc-topic" data-i18n="prog18">En el médico 🩺</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2027-01-20">Miércoles</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog19">Consejos para estar bien 🍏</span></div>
+        </div>
+        <div class="week" data-start="2027-01-25" data-end="2027-01-27">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-01-25">Lunes 25</span><span class="wc-topic" data-i18n="prog20">Series, pelis y libros 🎬</span></div>
+          <div class="week-class plus"><span class="wc-day" data-date="2027-01-27">Miércoles</span><span class="wc-plus">Plus</span><span class="wc-topic" data-i18n="prog21">Despedida: lo mejor del curso 🎉</span></div>
+        </div>
+      </div>
+      <button type="button" class="prog-arrow next" aria-label="Siguiente">›</button>
+    </div>
+  </div>
+
+  <div class="wrap prog-section" id="programa-viernes">
+    <div class="section-title">
+      <h2 data-i18n="progTitleFri">Próximas clases: viernes</h2>
+      <div class="divider"></div>
+      <p class="cursos-subtitle" data-i18n="progSubtitleFri">Grupo A2/B1. Cada viernes, un tema nuevo: en la primera hora lo trabajamos y en la segunda lo ponemos en práctica.</p>
+    </div>
+    <div class="prog-carousel">
+      <button type="button" class="prog-arrow prev" aria-label="Anterior">‹</button>
+      <div class="prog-track">
+        <div class="week" data-start="2027-01-29" data-end="2027-01-29">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-01-29">Viernes</span><span class="wc-topic" data-i18n="pv01">Nuevo grupo: nos presentamos 👋</span><span class="wc-gram" data-i18n="pv01g">Presente y gustos</span></div>
+        </div>
+        <div class="week" data-start="2027-02-05" data-end="2027-02-05">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-02-05">Viernes</span><span class="wc-topic" data-i18n="pv02">Carnaval y disfraces 🎭</span><span class="wc-gram" data-i18n="pv02g">Pretérito: «¿Qué hiciste?»</span></div>
+        </div>
+        <div class="week" data-start="2027-02-12" data-end="2027-02-12">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-02-12">Viernes</span><span class="wc-topic" data-i18n="pv03">Amor y amistad 💌</span><span class="wc-gram" data-i18n="pv03g">Describir a alguien: ser y estar</span></div>
+        </div>
+        <div class="week" data-start="2027-02-19" data-end="2027-02-19">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-02-19">Viernes</span><span class="wc-topic" data-i18n="pv04">Tecnología y redes sociales 📱</span><span class="wc-gram" data-i18n="pv04g">Comparar: «más… que», «menos… que»</span></div>
+        </div>
+        <div class="week" data-start="2027-02-26" data-end="2027-02-26">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-02-26">Viernes</span><span class="wc-topic" data-i18n="pv05">Mi barrio y mi ciudad 🏙️</span><span class="wc-gram" data-i18n="pv05g">Hay y está, dar indicaciones</span></div>
+        </div>
+        <div class="week" data-start="2027-03-05" data-end="2027-03-05">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-03-05">Viernes</span><span class="wc-topic" data-i18n="pv06">Deporte y tiempo libre ⚽</span><span class="wc-gram" data-i18n="pv06g">Frecuencia: «suelo…», «nunca…»</span></div>
+        </div>
+        <div class="week" data-start="2027-03-12" data-end="2027-03-12">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-03-12">Viernes</span><span class="wc-topic" data-i18n="pv07">Planes de futuro ✨</span><span class="wc-gram" data-i18n="pv07g">«Voy a…», «cuando tenga…»</span></div>
+        </div>
+        <div class="week" data-start="2027-03-19" data-end="2027-03-19">
+          <div class="week-head">Semana</div>
+          <div class="week-class"><span class="wc-day" data-date="2027-03-19">Viernes</span><span class="wc-topic" data-i18n="pv08">Las Fallas y las fiestas de primavera 🔥</span><span class="wc-gram" data-i18n="pv08g">Contar una tradición</span></div>
         </div>
       </div>
       <button type="button" class="prog-arrow next" aria-label="Siguiente">›</button>
@@ -1255,7 +1347,8 @@
         <label for="reservaGrupo" data-i18n="reservaGrupoLabel">¿Qué grupo?</label>
         <select id="reservaGrupo" required>
           <option value="" data-i18n="reservaGrupoElige">Elige un grupo</option>
-          <option value="A2/B1" data-i18n="g1Level">Grupo A2/B1</option>
+          <option value="A2/B1 viernes" data-i18n="g1Level">A2/B1 · Viernes</option>
+          <option value="A2/B1 lunes y miércoles" data-i18n="g0Level" data-until="2027-01-27">A2/B1 · Lunes y miércoles</option>
           <option value="B2/C1" data-i18n="g2Level">Grupo B2/C1</option>
           <option value="No lo sé" data-i18n="reservaGrupoNoSe">No sé mi nivel</option>
         </select>
@@ -1443,13 +1536,13 @@
         heroLead: `Gana fluidez y pierde el miedo a hablar<br class="br-wide"> en un grupo reducido y cercano.<br class="br-wide"> Clases siempre en directo y 100% online.`,
         heroCta: `Ver grupos`,
         gruposTitle: `Elige tu grupo`,
-        gruposSubtitle: `Dos horas a la semana, los viernes: tiempo de sobra para hablar.`,
+        gruposSubtitle: `Grupos reducidos, en directo y con un tema nuevo cada semana.`,
         levelTest: `Si no sabes tu nivel,<br class="br-narrow"> haz la prueba gratis aquí`,
-        g1Level: `Grupo A2/B1`,
+        g1Level: `A2/B1 · Viernes`,
         g1Tagline: `Pierde el miedo a hablar`,
         g1Clase: `Viernes de 19:00 a 21:00 (hora de Madrid)`,
         g1Extra: `Viernes de 20:00 a 21:00 (solo plan Plus)`,
-        g1Fin: `Nuevo horario desde el 29 de enero`,
+        g1Fin: `Empezamos el 29 de enero`,
         g2Level: `Grupo B2/C1`,
         g2Tagline: `Habla con soltura y matices`,
         g2Clase: `Lista de espera: abrimos el grupo en cuanto haya suficientes personas`,
@@ -1469,8 +1562,38 @@
         step1Text: `Cada semana elegimos un tema de conversación y una estructura gramatical en la que nos vamos a fijar. Unos minutos de explicación y el resto del tiempo, ¡a hablar!`,
         step2Title: `La segunda hora ➕`,
         step2Text: `Después de una pausa, seguimos: más tiempo para hablar, para poner en práctica lo de la semana y para corregir tus errores.`,
-        progTitle: `Próximas clases`,
-        progSubtitle: `Grupo A2/B1. Cada viernes, un tema nuevo: en la primera hora lo trabajamos y en la segunda lo ponemos en práctica.`,
+        progTitle: `Próximas clases: lunes y miércoles`,
+        progSubtitle: `Grupo A2/B1, hasta el 27 de enero. El lunes, el tema de la semana; el miércoles, la clase Plus para seguir practicándolo.`,
+        progSubtitleFri: `Grupo A2/B1. Cada viernes, un tema nuevo: en la primera hora lo trabajamos y en la segunda lo ponemos en práctica.`,
+        progTitleFri: `Próximas clases: viernes`,
+        g0Level: `A2/B1 · Lunes y miércoles`,
+        g0Tagline: `Último mes: hasta el 27 de enero`,
+        g0Clase: `Lunes de 20:00 a 21:00 (hora de Madrid)`,
+        g0Extra: `Miércoles de 20:00 a 21:00 (solo plan Plus)`,
+        g0PlusNote: `Plus: 2 horas a la semana`,
+        prog15: `Los Reyes Magos 👑`,
+        prog16: `El trabajo de mis sueños 💼`,
+        prog17: `Una entrevista de trabajo 🤝`,
+        prog18: `En el médico 🩺`,
+        prog19: `Consejos para estar bien 🍏`,
+        prog20: `Series, pelis y libros 🎬`,
+        prog21: `Despedida: lo mejor del curso 🎉`,
+        pv01: `Nuevo grupo: nos presentamos 👋`,
+        pv01g: `Presente y gustos`,
+        pv02: `Carnaval y disfraces 🎭`,
+        pv02g: `Pretérito: «¿Qué hiciste?»`,
+        pv03: `Amor y amistad 💌`,
+        pv03g: `Describir a alguien: ser y estar`,
+        pv04: `Tecnología y redes sociales 📱`,
+        pv04g: `Comparar: «más… que», «menos… que»`,
+        pv05: `Mi barrio y mi ciudad 🏙️`,
+        pv05g: `Hay y está, dar indicaciones`,
+        pv06: `Deporte y tiempo libre ⚽`,
+        pv06g: `Frecuencia: «suelo…», «nunca…»`,
+        pv07: `Planes de futuro ✨`,
+        pv07g: `«Voy a…», «cuando tenga…»`,
+        pv08: `Las Fallas y las fiestas de primavera 🔥`,
+        pv08g: `Contar una tradición`,
         prog01: `Comida y sobremesa 🍽️`,
         prog02: `Comemos fuera 🍝`,
         prog03: `El viaje que salió fatal ✈️`,
@@ -1555,13 +1678,13 @@
         heroLead: `Gain fluency and lose your fear of speaking<br class="br-wide"> in a small, friendly group.<br class="br-wide"> Always live classes, 100% online.`,
         heroCta: `See groups`,
         gruposTitle: `Choose your group`,
-        gruposSubtitle: `Two hours a week, on Fridays: plenty of time to talk.`,
+        gruposSubtitle: `Small live groups, with a new topic every week.`,
         levelTest: `Don't know your level?<br class="br-narrow"> Take the free test here`,
-        g1Level: `A2/B1 group`,
+        g1Level: `A2/B1 · Fridays`,
         g1Tagline: `Lose your fear of speaking`,
         g1Clase: `Fridays, 19:00-21:00 (Madrid time)`,
         g1Extra: `Fridays, 20:00-21:00 (Plus plan only)`,
-        g1Fin: `New schedule from January 29`,
+        g1Fin: `Starts on January 29`,
         g2Level: `B2/C1 group`,
         g2Tagline: `Speak fluently and with nuance`,
         g2Clase: `Waiting list: the group opens as soon as there are enough people`,
@@ -1581,8 +1704,38 @@
         step1Text: `Every week we pick a conversation topic and a grammar structure to focus on. A few minutes of explanation and the rest of the time, we talk!`,
         step2Title: `The second hour ➕`,
         step2Text: `After a short break, we carry on: more time to speak, to put the week's grammar into practice and to correct your mistakes.`,
-        progTitle: `Upcoming classes`,
-        progSubtitle: `A2/B1 group. Every Friday, a new topic: in the first hour we work on it and in the second we put it into practice.`,
+        progTitle: `Upcoming classes: Mondays & Wednesdays`,
+        progSubtitle: `A2/B1 group, until January 27. On Monday, the topic of the week; on Wednesday, the Plus class to keep practising it.`,
+        progSubtitleFri: `A2/B1 group. Every Friday, a new topic: in the first hour we work on it and in the second we put it into practice.`,
+        progTitleFri: `Upcoming classes: Fridays`,
+        g0Level: `A2/B1 · Mondays & Wednesdays`,
+        g0Tagline: `Last month: until January 27`,
+        g0Clase: `Mondays, 20:00-21:00 (Madrid time)`,
+        g0Extra: `Wednesdays, 20:00-21:00 (Plus plan only)`,
+        g0PlusNote: `Plus: 2 hours a week`,
+        prog15: `The Three Kings 👑`,
+        prog16: `My dream job 💼`,
+        prog17: `A job interview 🤝`,
+        prog18: `At the doctor's 🩺`,
+        prog19: `Tips for staying well 🍏`,
+        prog20: `Series, films and books 🎬`,
+        prog21: `Goodbye: the best of the course 🎉`,
+        pv01: `New group: let's introduce ourselves 👋`,
+        pv01g: `Present tense and likes`,
+        pv02: `Carnival and costumes 🎭`,
+        pv02g: `Past tense: «¿Qué hiciste?»`,
+        pv03: `Love and friendship 💌`,
+        pv03g: `Describing someone: ser and estar`,
+        pv04: `Technology and social media 📱`,
+        pv04g: `Comparing: «más… que», «menos… que»`,
+        pv05: `My neighbourhood and my city 🏙️`,
+        pv05g: `Hay and está, giving directions`,
+        pv06: `Sport and free time ⚽`,
+        pv06g: `Frequency: «suelo…», «nunca…»`,
+        pv07: `Future plans ✨`,
+        pv07g: `«Voy a…», «cuando tenga…»`,
+        pv08: `The Fallas and spring festivals 🔥`,
+        pv08g: `Describing a tradition`,
         prog01: `Food and table talk 🍽️`,
         prog02: `Eating out 🍝`,
         prog03: `The trip that went wrong ✈️`,
@@ -1667,13 +1820,13 @@
         heroLead: `Gagnez en aisance et perdez la peur de parler<br class="br-wide"> dans un petit groupe convivial.<br class="br-wide"> Cours toujours en direct, 100 % en ligne.`,
         heroCta: `Voir les groupes`,
         gruposTitle: `Choisissez votre groupe`,
-        gruposSubtitle: `Deux heures par semaine, le vendredi : largement le temps de parler.`,
+        gruposSubtitle: `Des petits groupes en direct, avec un nouveau thème chaque semaine.`,
         levelTest: `Si vous ne connaissez pas votre niveau,<br class="br-narrow"> faites le test gratuit ici`,
-        g1Level: `Groupe A2/B1`,
+        g1Level: `A2/B1 · Vendredi`,
         g1Tagline: `Perdez la peur de parler`,
         g1Clase: `Vendredi de 19h00 à 21h00 (heure de Madrid)`,
         g1Extra: `Vendredi de 20h00 à 21h00 (formule Plus uniquement)`,
-        g1Fin: `Nouvel horaire à partir du 29 janvier`,
+        g1Fin: `On commence le 29 janvier`,
         g2Level: `Groupe B2/C1`,
         g2Tagline: `Parlez avec aisance et nuance`,
         g2Clase: `Liste d'attente : le groupe ouvre dès qu'il y a assez de personnes`,
@@ -1693,8 +1846,38 @@
         step1Text: `Chaque semaine, nous choisissons un thème de conversation et une structure grammaticale sur laquelle nous concentrer. Quelques minutes d'explication et le reste du temps, on parle !`,
         step2Title: `La deuxième heure ➕`,
         step2Text: `Après une petite pause, on continue : plus de temps pour parler, pour mettre en pratique la grammaire de la semaine et pour corriger vos erreurs.`,
-        progTitle: `Prochains cours`,
-        progSubtitle: `Groupe A2/B1. Chaque vendredi, un nouveau thème : la première heure, on le travaille et la deuxième, on le met en pratique.`,
+        progTitle: `Prochains cours : lundi et mercredi`,
+        progSubtitle: `Groupe A2/B1, jusqu'au 27 janvier. Le lundi, le thème de la semaine ; le mercredi, le cours Plus pour continuer à le pratiquer.`,
+        progSubtitleFri: `Groupe A2/B1. Chaque vendredi, un nouveau thème : la première heure, on le travaille et la deuxième, on le met en pratique.`,
+        progTitleFri: `Prochains cours : vendredi`,
+        g0Level: `A2/B1 · Lundi et mercredi`,
+        g0Tagline: `Dernier mois : jusqu'au 27 janvier`,
+        g0Clase: `Lundi de 20h00 à 21h00 (heure de Madrid)`,
+        g0Extra: `Mercredi de 20h00 à 21h00 (formule Plus uniquement)`,
+        g0PlusNote: `Plus : 2 heures par semaine`,
+        prog15: `Les Rois mages 👑`,
+        prog16: `Le travail de mes rêves 💼`,
+        prog17: `Un entretien d'embauche 🤝`,
+        prog18: `Chez le médecin 🩺`,
+        prog19: `Des conseils pour être en forme 🍏`,
+        prog20: `Séries, films et livres 🎬`,
+        prog21: `Au revoir : le meilleur du cours 🎉`,
+        pv01: `Nouveau groupe : on se présente 👋`,
+        pv01g: `Présent et goûts`,
+        pv02: `Carnaval et déguisements 🎭`,
+        pv02g: `Passé : «¿Qué hiciste?»`,
+        pv03: `Amour et amitié 💌`,
+        pv03g: `Décrire quelqu'un : ser et estar`,
+        pv04: `Technologie et réseaux sociaux 📱`,
+        pv04g: `Comparer : «más… que», «menos… que»`,
+        pv05: `Mon quartier et ma ville 🏙️`,
+        pv05g: `Hay et está, indiquer le chemin`,
+        pv06: `Sport et temps libre ⚽`,
+        pv06g: `Fréquence : «suelo…», «nunca…»`,
+        pv07: `Projets d'avenir ✨`,
+        pv07g: `«Voy a…», «cuando tenga…»`,
+        pv08: `Les Fallas et les fêtes du printemps 🔥`,
+        pv08g: `Raconter une tradition`,
         prog01: `Repas et discussions à table 🍽️`,
         prog02: `On mange dehors 🍝`,
         prog03: `Le voyage qui a mal tourné ✈️`,
@@ -1779,13 +1962,13 @@
         heroLead: `Acquista scioltezza e perdi la paura di parlare<br class="br-wide"> in un gruppo piccolo e accogliente.<br class="br-wide"> Lezioni sempre dal vivo, 100% online.`,
         heroCta: `Vedi i gruppi`,
         gruposTitle: `Scegli il tuo gruppo`,
-        gruposSubtitle: `Due ore a settimana, il venerdì: tutto il tempo per parlare.`,
+        gruposSubtitle: `Piccoli gruppi dal vivo, con un tema nuovo ogni settimana.`,
         levelTest: `Se non conosci il tuo livello,<br class="br-narrow"> fai il test gratuito qui`,
-        g1Level: `Gruppo A2/B1`,
+        g1Level: `A2/B1 · Venerdì`,
         g1Tagline: `Perdi la paura di parlare`,
         g1Clase: `Venerdì dalle 19:00 alle 21:00 (ora di Madrid)`,
         g1Extra: `Venerdì dalle 20:00 alle 21:00 (solo piano Plus)`,
-        g1Fin: `Nuovo orario dal 29 gennaio`,
+        g1Fin: `Si parte il 29 gennaio`,
         g2Level: `Gruppo B2/C1`,
         g2Tagline: `Parla con scioltezza e sfumature`,
         g2Clase: `Lista d'attesa: apriamo il gruppo appena ci sono abbastanza persone`,
@@ -1805,8 +1988,38 @@
         step1Text: `Ogni settimana scegliamo un tema di conversazione e una struttura grammaticale su cui concentrarci. Qualche minuto di spiegazione e il resto del tempo, si parla!`,
         step2Title: `La seconda ora ➕`,
         step2Text: `Dopo una pausa, continuiamo: più tempo per parlare, per mettere in pratica la grammatica della settimana e per correggere i tuoi errori.`,
-        progTitle: `Prossime lezioni`,
-        progSubtitle: `Gruppo A2/B1. Ogni venerdì un tema nuovo: nella prima ora lo lavoriamo e nella seconda lo mettiamo in pratica.`,
+        progTitle: `Prossime lezioni: lunedì e mercoledì`,
+        progSubtitle: `Gruppo A2/B1, fino al 27 gennaio. Il lunedì, il tema della settimana; il mercoledì, la lezione Plus per continuare a praticarlo.`,
+        progSubtitleFri: `Gruppo A2/B1. Ogni venerdì un tema nuovo: nella prima ora lo lavoriamo e nella seconda lo mettiamo in pratica.`,
+        progTitleFri: `Prossime lezioni: venerdì`,
+        g0Level: `A2/B1 · Lunedì e mercoledì`,
+        g0Tagline: `Ultimo mese: fino al 27 gennaio`,
+        g0Clase: `Lunedì dalle 20:00 alle 21:00 (ora di Madrid)`,
+        g0Extra: `Mercoledì dalle 20:00 alle 21:00 (solo piano Plus)`,
+        g0PlusNote: `Plus: 2 ore a settimana`,
+        prog15: `I Re Magi 👑`,
+        prog16: `Il lavoro dei miei sogni 💼`,
+        prog17: `Un colloquio di lavoro 🤝`,
+        prog18: `Dal medico 🩺`,
+        prog19: `Consigli per stare bene 🍏`,
+        prog20: `Serie, film e libri 🎬`,
+        prog21: `Saluti: il meglio del corso 🎉`,
+        pv01: `Nuovo gruppo: ci presentiamo 👋`,
+        pv01g: `Presente e gusti`,
+        pv02: `Carnevale e costumi 🎭`,
+        pv02g: `Passato: «¿Qué hiciste?»`,
+        pv03: `Amore e amicizia 💌`,
+        pv03g: `Descrivere qualcuno: ser e estar`,
+        pv04: `Tecnologia e social network 📱`,
+        pv04g: `Confrontare: «más… que», «menos… que»`,
+        pv05: `Il mio quartiere e la mia città 🏙️`,
+        pv05g: `Hay ed está, dare indicazioni`,
+        pv06: `Sport e tempo libero ⚽`,
+        pv06g: `Frequenza: «suelo…», «nunca…»`,
+        pv07: `Progetti per il futuro ✨`,
+        pv07g: `«Voy a…», «cuando tenga…»`,
+        pv08: `Le Fallas e le feste di primavera 🔥`,
+        pv08g: `Raccontare una tradizione`,
         prog01: `Cibo e chiacchiere a tavola 🍽️`,
         prog02: `Mangiamo fuori 🍝`,
         prog03: `Il viaggio andato storto ✈️`,
@@ -1891,13 +2104,13 @@
         heroLead: `Ganhe fluência e perca o medo de falar<br class="br-wide"> em um grupo pequeno e acolhedor.<br class="br-wide"> Aulas sempre ao vivo e 100% online.`,
         heroCta: `Ver grupos`,
         gruposTitle: `Escolha o seu grupo`,
-        gruposSubtitle: `Duas horas por semana, às sextas: tempo de sobra para falar.`,
+        gruposSubtitle: `Grupos reduzidos, ao vivo e com um tema novo toda semana.`,
         levelTest: `Se você não sabe o seu nível,<br class="br-narrow"> faça o teste grátis aqui`,
-        g1Level: `Grupo A2/B1`,
+        g1Level: `A2/B1 · Sextas`,
         g1Tagline: `Perca o medo de falar`,
         g1Clase: `Sextas, das 19h às 21h (horário de Madri)`,
         g1Extra: `Sextas, das 20h às 21h (só no plano Plus)`,
-        g1Fin: `Novo horário a partir de 29 de janeiro`,
+        g1Fin: `Começamos em 29 de janeiro`,
         g2Level: `Grupo B2/C1`,
         g2Tagline: `Fale com desenvoltura e nuances`,
         g2Clase: `Lista de espera: abrimos o grupo assim que houver pessoas suficientes`,
@@ -1917,8 +2130,38 @@
         step1Text: `Toda semana escolhemos um tema de conversa e uma estrutura gramatical para trabalhar. Alguns minutos de explicação e, no resto do tempo, é hora de falar!`,
         step2Title: `A segunda hora ➕`,
         step2Text: `Depois de uma pausa, continuamos: mais tempo para falar, para praticar o conteúdo da semana e para corrigir os seus erros.`,
-        progTitle: `Próximas aulas`,
-        progSubtitle: `Grupo A2/B1. Toda sexta, um tema novo: na primeira hora trabalhamos o tema e na segunda colocamos em prática.`,
+        progTitle: `Próximas aulas: segundas e quartas`,
+        progSubtitle: `Grupo A2/B1, até 27 de janeiro. Na segunda, o tema da semana; na quarta, a aula Plus para continuar praticando.`,
+        progSubtitleFri: `Grupo A2/B1. Toda sexta, um tema novo: na primeira hora trabalhamos o tema e na segunda colocamos em prática.`,
+        progTitleFri: `Próximas aulas: sextas`,
+        g0Level: `A2/B1 · Segundas e quartas`,
+        g0Tagline: `Último mês: até 27 de janeiro`,
+        g0Clase: `Segundas, das 20h às 21h (horário de Madri)`,
+        g0Extra: `Quartas, das 20h às 21h (só no plano Plus)`,
+        g0PlusNote: `Plus: 2 horas por semana`,
+        prog15: `Os Reis Magos 👑`,
+        prog16: `O trabalho dos meus sonhos 💼`,
+        prog17: `Uma entrevista de emprego 🤝`,
+        prog18: `No médico 🩺`,
+        prog19: `Dicas para ficar bem 🍏`,
+        prog20: `Séries, filmes e livros 🎬`,
+        prog21: `Despedida: o melhor do curso 🎉`,
+        pv01: `Grupo novo: vamos nos apresentar 👋`,
+        pv01g: `Presente e gostos`,
+        pv02: `Carnaval e fantasias 🎭`,
+        pv02g: `Pretérito: «¿Qué hiciste?»`,
+        pv03: `Amor e amizade 💌`,
+        pv03g: `Descrever alguém: ser e estar`,
+        pv04: `Tecnologia e redes sociais 📱`,
+        pv04g: `Comparar: «más… que», «menos… que»`,
+        pv05: `Meu bairro e minha cidade 🏙️`,
+        pv05g: `Hay e está, dar direções`,
+        pv06: `Esporte e tempo livre ⚽`,
+        pv06g: `Frequência: «suelo…», «nunca…»`,
+        pv07: `Planos para o futuro ✨`,
+        pv07g: `«Voy a…», «cuando tenga…»`,
+        pv08: `As Fallas e as festas da primavera 🔥`,
+        pv08g: `Contar uma tradição`,
         prog01: `Comida e conversa à mesa 🍽️`,
         prog02: `Comendo fora 🍝`,
         prog03: `A viagem que deu tudo errado ✈️`,
@@ -1984,7 +2227,6 @@
       function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
       var now = new Date();
       var today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-      var visibles = 0;
       document.querySelectorAll('.prog-track .week').forEach(function (w) {
         var start = parse(w.getAttribute('data-start'));
         w.querySelector('.week-head').textContent = prefix + dm.format(start);
@@ -1994,29 +2236,28 @@
         });
         var pasada = w.getAttribute('data-end') < today;
         w.hidden = pasada;
-        if (!pasada) visibles++;
       });
-      var sec = document.getElementById('programa');
-      if (sec) sec.hidden = visibles === 0;
+      document.querySelectorAll('.prog-section').forEach(function (sec) { sec.hidden = !sec.querySelector('.week:not([hidden])'); });
+      document.querySelectorAll('[data-until]').forEach(function (el) { el.hidden = el.getAttribute('data-until') < today; });
       updateProgArrows();
     }
 
     function updateProgArrows() {
-      var track = document.querySelector('.prog-track');
-      if (!track) return;
-      var prev = document.querySelector('.prog-arrow.prev');
-      var next = document.querySelector('.prog-arrow.next');
-      prev.disabled = track.scrollLeft <= 2;
-      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      document.querySelectorAll('.prog-carousel').forEach(function (c) {
+        var track = c.querySelector('.prog-track');
+        c.querySelector('.prog-arrow.prev').disabled = track.scrollLeft <= 2;
+        c.querySelector('.prog-arrow.next').disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      });
     }
 
     (function () {
-      var track = document.querySelector('.prog-track');
-      if (!track) return;
-      function step() { var w = track.querySelector('.week:not([hidden])'); return w ? w.offsetWidth + 16 : 300; }
-      document.querySelector('.prog-arrow.prev').addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
-      document.querySelector('.prog-arrow.next').addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
-      track.addEventListener('scroll', updateProgArrows, { passive: true });
+      document.querySelectorAll('.prog-carousel').forEach(function (c) {
+        var track = c.querySelector('.prog-track');
+        function step() { var w = track.querySelector('.week:not([hidden])'); return w ? w.offsetWidth + 16 : 300; }
+        c.querySelector('.prog-arrow.prev').addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+        c.querySelector('.prog-arrow.next').addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+        track.addEventListener('scroll', updateProgArrows, { passive: true });
+      });
       window.addEventListener('resize', updateProgArrows);
     })();
 
